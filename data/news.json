@@ -1,20 +1,48 @@
 {
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T09:36:25.159032+01:00",
-  "updatedAtLabel": "29.11.2026, 09:36 Uhr",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T08:53:37.546669+01:00",
+  "updatedAtLabel": "30.11.2026, 08:53 Uhr",
   "ai": false,
   "topStories": [
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "headline": "The best Cyber Monday deals you can already shop",
+      "takeaway": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked …",
+      "topic": "Monday",
+      "tags": [
+        "Monday",
+        "Cyber",
+        "already",
+        "deals"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+        },
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/"
+        },
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+        }
+      ]
+    },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
       "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
-      "headline": "Niedersachsen: Ministerpräsident Olaf Lies attackiert VW im Tarifstreit",
+      "headline": "VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit",
       "takeaway": "Niedersachsen hält ein Fünftel der Stimmrechte bei Volkswagen. Entsprechend genießen die Worte des Ministerpräsidenten einiges Gewicht. Und was Olaf Lies nun in Richtung Wolfsburg loswurde, hat es in …",
       "topic": "Ministerpräsident",
       "tags": [
         "Ministerpräsident",
-        "Niedersachsen",
         "Tarifstreit",
+        "Volkswagen",
         "Olaf"
       ],
       "sources": [
@@ -27,73 +55,53 @@
           "url": "https://www.zeit.de/wirtschaft/2026-11/tarifkonflikt-vw-olaf-lies-tarifvertraege-sparprogramm-gamechanger-gxe"
         },
         {
-          "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html"
-        },
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-ministerpraesident-olaf-lies-kritisiert-umgang-im-tarifstreit-a-693a44e4-4205-4275-ad38-ea09cd87eee1#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/f35-tarnkappenjet-rheinmetall-stellt-in-weeze-erstes-rumpfmittelteil-fertig/100273642.html",
+      "headline": "Rüstung: Rheinmetall stellt in Weeze erstes Bauteil für Tarnkappen-Jet her",
+      "takeaway": "Die Bundeswehr rüstet mit dem F35-Jet auf. Ein Bauteil kommt aus Deutschland. Im niederrheinischen Weeze wird darum auch der Verteidigungsminister erwartet.",
+      "topic": "Tarnkappen-Jet",
+      "tags": [
+        "Tarnkappen-Jet",
+        "Rheinmetall",
+        "Rüstung",
+        "Bauteil"
+      ],
+      "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/autohersteller-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs/100273514.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "faz",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/nach-tankrabatt-spritpreisdeckel-nimmt-gestalt-an-accg-201726134.html",
-      "headline": "Statt Tankrabatt: Spritpreisdeckel soll ab 4. Januar gelten",
-      "takeaway": "Die Preisgrenze soll schon zu Jahresbeginn greifen und könnte länger dauern. Die Mineralölwirtschaft warnt vor Engpässen. Der SPD dürften die zugestandenen Margen aber noch immer zu hoch sein.",
-      "topic": "Spritpreisdeckel",
-      "tags": [
-        "Spritpreisdeckel",
-        "Tankrabatt",
-        "Januar",
-        "Statt"
-      ],
-      "sources": [
-        {
-          "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/nach-tankrabatt-spritpreisdeckel-nimmt-gestalt-an-accg-201726134.html"
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/f35-tarnkappenjet-rheinmetall-stellt-in-weeze-erstes-rumpfmittelteil-fertig/100273642.html"
         },
         {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Spritpreisdeckel-soll-ab-4-Januar-gelten-id31588911.html"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/luftverteidigung-rheinmetall-fertigt-erstes-bauteil-fuer-tarnkappen-flugzeug/100273637.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/auto/volkswagen-indien-vw-stellt-im-zollstreit-irrefuehrende-behauptungen-auf/100273515.html",
-      "headline": "Autozölle: Indien wirft Volkswagen im Zollstreit irreführende Behauptungen vor",
-      "takeaway": "Volkswagen soll in Indien fast fertige Autos als Einzelteile importiert haben. So soll der Autobauer sich Zölle in Milliardenhöhe gespart haben.",
-      "topic": "Behauptungen",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss",
+      "headline": "Arbeitsminister Alexander Schweitzer: Ökonomen zerpflücken Rentenkonzept",
+      "takeaway": "Mit seinem Entwurf für eine Rentenreform hat Arbeitsminister Schweitzer für Verdruss in der Union gesorgt. Ökonomen stören sich weniger an seiner Vorgehensweise – dafür umso mehr an den Vorschlägen …",
+      "topic": "Arbeitsminister",
       "tags": [
-        "Behauptungen",
-        "Volkswagen",
-        "Zollstreit",
-        "Autozölle"
+        "Arbeitsminister",
+        "Rentenkonzept",
+        "Schweitzer",
+        "Alexander"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/auto/volkswagen-indien-vw-stellt-im-zollstreit-irrefuehrende-behauptungen-auf/100273515.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/deutschland/haushaltsdebatte-im-bundestag-rentenstreit-schweitzer-froh-ueber-jeden-vorschlag/100273141.html",
-      "headline": "Rentenreform: Schweitzer-Plan sorgt für Koalitionsstreit",
-      "takeaway": "Arbeitsminister Schweitzer legt Gesetzentwurf zur Rentenreform vor: Die Union übt deutliche Kritik, besonders am Erhalt der abschlagsfreien Frührente.",
-      "topic": "Koalitionsstreit",
-      "tags": [
-        "Koalitionsstreit",
-        "Schweitzer-Plan",
-        "Rentenreform",
-        "sorgt"
-      ],
-      "sources": [
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss"
+        },
         {
           "src": "wiwo",
           "url": "https://www.wiwo.de/politik/deutschland/haushaltsdebatte-im-bundestag-rentenstreit-schweitzer-froh-ueber-jeden-vorschlag/100273141.html"
@@ -102,232 +110,249 @@
     },
     {
       "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/parlamentswahl-spanien-waehlt-umfragen-deuten-auf-rechtsruck-hin/100273494.html",
-      "headline": "Parlamentswahl: Spanien wählt – Umfragen deuten auf Rechtsruck hin",
-      "takeaway": "Nach Jahren an der Macht steht Spaniens Regierungschef Sánchez vor einer ungewissen Zukunft. Die Parlamentswahl könnte einen Machtwechsel einleiten. Umfragen zufolge dürfte Spanien nach rechts rücken.",
-      "topic": "Parlamentswahl",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html",
+      "headline": "Nächstes Gespräch erst im Juni?: Opec+ erzielt keine Einigung über Fördermengen für 2027",
+      "takeaway": "Die Opec+ will die Fördermengen erstmals anhand von möglichen Kapazitäten der teilnehmenden Länder festlegen. Doch die Verhandlungen dazu sind kompliziert, das Vorhaben scheitert. Wie viel im Jahr …",
+      "topic": "Fördermengen",
       "tags": [
-        "Parlamentswahl",
-        "Rechtsruck",
-        "Umfragen",
-        "Spanien"
+        "Fördermengen",
+        "Nächstes",
+        "Gespräch",
+        "Einigung"
       ],
       "sources": [
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/parlamentswahl-spanien-waehlt-umfragen-deuten-auf-rechtsruck-hin/100273494.html"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/oel-opec-scheitert-an-einigung-ueber-foerdermengen-fuer-2027-a-2b0c8714-e50e-4850-b1a4-d3a6693b251f#ref=rss"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/rente-spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-entwurf/100273512.html",
-      "headline": "Rente: SPD-Chef Klingbeil wirbt für Schweitzers Renten-Entwurf",
-      "takeaway": "Der Gesetzentwurf des Sozialministers zur Rentenreform stößt auf Kritik in der Union. Der Vizekanzler nennt die Pläne dagegen einen „klugen Kompromiss“.",
-      "topic": "Renten-Entwurf",
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "headline": "Jensen Huang scheduled to testify before Congress this week",
+      "takeaway": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees …",
+      "topic": "Congress",
       "tags": [
-        "Renten-Entwurf",
-        "Schweitzers",
-        "Klingbeil",
-        "SPD-Chef"
+        "Congress",
+        "Jensen",
+        "Huang",
+        "scheduled"
       ],
       "sources": [
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/rente-spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-entwurf/100273512.html"
+          "src": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/claude-sabotage-anthropic-fehler-1775914/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Sabotiert Claude bestimmte Projekte? Anthropic widerspricht, räumt aber Fehler ein",
+      "takeaway": "Mehrere Entwickler:innen werfen Anthropic vor, den KI-Chatbot Claude so trainiert zu haben, dass dieser bestimmte Projekte sabotiert. Der KI-Anbieter widerspricht den Vorwürfen, muss aber in einem …",
+      "topic": "Sabotiert",
+      "tags": [
+        "Sabotiert",
+        "Anthropic",
+        "Projekte",
+        "Claude"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/claude-sabotage-anthropic-fehler-1775914/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-11/gummi-indonesien-lieferung-eu-entwaldungsverordnung-2027-reifen-knappheit",
-      "headline": "Gummi aus Indonesien: Werden bald die Reifen knapp?",
-      "takeaway": "Die EU verlangt ab Januar einen Nachweis, woher der Kautschuk stammt. Den Preis zahlen Autofahrer in Europa – und Kleinbauern auf Sumatra.",
-      "topic": "Indonesien",
+      "url": "https://www.zeit.de/wirtschaft/2026-11/knds-ruestungskonzern-bewerber-jobs-florian-hohenwarter-gxe",
+      "headline": "Rüstungsindustrie: Rüstungskonzern KNDS rechnet bis Jahresende mit 100.000 Bewerbungen",
+      "takeaway": "Das Rüstungsunternehmen KNDS meldet einen deutlichen Anstieg an Bewerbungen. Bis Jahresende rechne man mit 100.000 Bewerbungen – nach jeweils etwa 4.000 in den Vorjahren.",
+      "topic": "Rüstungsindustrie",
       "tags": [
-        "Indonesien",
-        "Reifen",
-        "Gummi",
-        "knapp"
+        "Rüstungsindustrie",
+        "Rüstungskonzern",
+        "Bewerbungen",
+        "Jahresende"
       ],
       "sources": [
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-11/gummi-indonesien-lieferung-eu-entwaldungsverordnung-2027-reifen-knappheit"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
-      "headline": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
-      "takeaway": "Many are returning to Leonida’s violent underworld with less spare time and more worries about its family-unfriendly themes After putting his kids to bed last Thursday, Chris Ailey went on a crime …",
-      "topic": "GTA",
-      "tags": [
-        "GTA",
-        "struggling",
-        "over-40s",
-        "gamers"
-      ],
-      "sources": [
+          "url": "https://www.zeit.de/wirtschaft/2026-11/knds-ruestungskonzern-bewerber-jobs-florian-hohenwarter-gxe"
+        },
         {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/breakpoint-creepy-functions/",
-      "headline": "Breakpoint: Creepy Functions",
-      "takeaway": "Alt genug? – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Andrey K Misstrauen gegenüber staatlichen Überwachungsfunktionen ist eine demokratische Notwendigkeit. Manche Werkzeuge sollte man dem …",
-      "topic": "Breakpoint",
-      "tags": [
-        "Breakpoint",
-        "Functions",
-        "Creepy"
-      ],
-      "sources": [
-        {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/breakpoint-creepy-functions/"
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/industrie/knds-ruestungskonzern-verzeichnet-starken-anstieg-an-bewerbungen-a-56f343a0-7c19-4081-b799-3bb163a7a77a#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-      "headline": "Independent shops pin hopes on Christmas events",
-      "takeaway": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
-      "topic": "Independent",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/deutschland/freidemokraten-fdp-kippt-brandmauer-bei-abstimmungen/100273573.html",
+      "headline": "Freidemokraten: FDP kippt Brandmauer bei Abstimmungen",
+      "takeaway": "Bisher durfte die FDP ihre Vorhaben nicht mit Stimmen der AfD durchsetzen. Nun hat der Parteivorstand den Abgrenzungsbeschluss geändert – wie weit reicht der neue Kurs?",
+      "topic": "Freidemokraten",
       "tags": [
-        "Independent",
-        "Christmas",
-        "events",
-        "shops"
+        "Freidemokraten",
+        "Abstimmungen",
+        "Brandmauer",
+        "FDP"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/freidemokraten-fdp-kippt-brandmauer-bei-abstimmungen/100273573.html"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/narzisstische-zuege-chef-umgang-tipps-1727221/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Wenn der Chef narzisstische Züge zeigt: So bleibst du professionell",
-      "takeaway": "Die Arbeit kann schnell zur Last werden, wenn Vorgesetzte stark narzisstisch agieren. Doch es gibt Methoden, damit umzugehen. Auch, indem man versteht, was Narz weiterlesen auf t3n.de",
-      "topic": "Wenn",
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/konjunktur/infrastrukturprojekt-investitionsbank-gibt-enbw-milliardenkredit-fuer-suedlink-bau/100273649.html",
+      "headline": "Infrastrukturprojekt: Investitionsbank gibt EnBW Milliardenkredit für Suedlink-Bau",
+      "takeaway": "Eine neue Stromtrasse soll als Teil der Energiewende grünen Strom zwischen Nord- und Süddeutschland transportieren. Nun ist auch die langfristige Finanzierung gesichert.",
+      "topic": "Infrastrukturprojekt",
       "tags": [
-        "Wenn",
-        "Chef",
-        "Züge",
-        "narzisstische"
+        "Infrastrukturprojekt",
+        "Investitionsbank",
+        "Milliardenkredit",
+        "Suedlink-Bau"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/narzisstische-zuege-chef-umgang-tipps-1727221/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/konjunktur/infrastrukturprojekt-investitionsbank-gibt-enbw-milliardenkredit-fuer-suedlink-bau/100273649.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "faz",
+      "url": "https://www.faz.net/aktuell/wirtschaft/jeremy-rifkin-wie-wir-ki-fuer-die-zukunft-des-planeten-einsetzen-accg-201716337.html",
+      "headline": "Substanz oder Prozess?: Wie wir Künstliche Intelligenz für die Zukunft des Planeten einsetzen",
+      "takeaway": "Wenn es um den Einsatz von KI geht, prallen zwei grundsätzlich verschiedene Sichtweisen aufeinander. Welche sich durchsetzt, entscheidet, ob wir weiter bestehen.",
+      "topic": "Intelligenz",
+      "tags": [
+        "Intelligenz",
+        "Künstliche",
+        "Substanz",
+        "Planeten"
+      ],
+      "sources": [
+        {
+          "src": "faz",
+          "url": "https://www.faz.net/aktuell/wirtschaft/jeremy-rifkin-wie-wir-ki-fuer-die-zukunft-des-planeten-einsetzen-accg-201716337.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/das-blade-runner-universum-was-philip-k-dick-schon-1968-ueber-unsere-zukunft-schrieb-2611-188064.html",
-      "headline": "Das Blade-Runner-Universum: Was Philip K. Dick schon 1968 über unsere Zukunft schrieb",
-      "takeaway": "Zwei Kultfilme, mehrere Serien und ein wegweisender Roman: Zum Start von Blade Runner 2099 blicken wir auf die Ursprünge des Universums zurück. Von Peter Osteried ( Blade Runner , Film )",
-      "topic": "Blade-Runner-Universum",
+      "url": "https://www.golem.de/news/verbraucherzentrale-niedersachsen-abmahnungen-gegen-openai-und-anthropic-wegen-rechtswidriger-ki-abos-2611-215793.html",
+      "headline": "Verbraucherzentrale Niedersachsen: Abmahnungen gegen OpenAI und Anthropic wegen rechtswidriger ...",
+      "takeaway": "Unvollständige Preisangaben und einseitige Preiserhöhungen: Unter anderem deswegen bekommen OpenAI und Anthropic juristischen Ärger. ( OpenAI , KI )",
+      "topic": "Verbraucherzentrale",
       "tags": [
-        "Blade-Runner-Universum",
-        "Zukunft",
-        "Philip",
-        "Dick"
+        "Verbraucherzentrale",
+        "Niedersachsen",
+        "Abmahnungen",
+        "Anthropic"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/das-blade-runner-universum-was-philip-k-dick-schon-1968-ueber-unsere-zukunft-schrieb-2611-188064.html"
+          "url": "https://www.golem.de/news/verbraucherzentrale-niedersachsen-abmahnungen-gegen-openai-und-anthropic-wegen-rechtswidriger-ki-abos-2611-215793.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/smartphone-tarife-vodafone-fuehrt-zusatzkarten-fuer-familienmitglieder-ein-2611-215751.html",
+      "headline": "Smartphone-Tarife: Vodafone führt Zusatzkarten für Familienmitglieder ein",
+      "takeaway": "Ab dem 9. Dezember 2026 ersetzt Vodafone die Familycards durch Zusatzkarten. Jedes Familienmitglied erhält das Datenvolumen des Hauptvertrags. ( Vodafone , Mobilfunk )",
+      "topic": "Familienmitglieder",
+      "tags": [
+        "Familienmitglieder",
+        "Smartphone-Tarife",
+        "Zusatzkarten",
+        "Vodafone"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/smartphone-tarife-vodafone-fuehrt-zusatzkarten-fuer-familienmitglieder-ein-2611-215751.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/schwarzes-loch-stern-explosion-neues-szenario-1775342/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Wenn Sterne explodieren: Forscher entdecken neues Szenario für Schwarze Löcher",
-      "takeaway": "Der Großteil aller Materie im Kosmos bleibt für Teleskope dunkel und gibt der Physik seit Jahrzehnten Rätsel auf. Nun zeigen Berechnungen aus den USA, wie sich versteckte Überreste aus der Frühzeit …",
-      "topic": "Forscher",
+      "url": "https://t3n.de/news/5-dinge-die-du-diese-woche-wissen-musst-spielend-neue-soft-skills-erlernen-1775677/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "5 Dinge, die du diese Woche wissen musst: Spielend neue Soft Skills erlernen",
+      "takeaway": "Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um Soft Skills und Videospiele, neue Regeln für ChatGPT, einen neuen Browser, eine Falle für Claude …",
+      "topic": "Spielend",
       "tags": [
-        "Forscher",
-        "Szenario",
-        "Schwarze",
-        "Sterne"
+        "Spielend",
+        "Skills",
+        "Dinge",
+        "Woche"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/schwarzes-loch-stern-explosion-neues-szenario-1775342/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
-      "headline": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
-      "takeaway": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight …",
-      "topic": "Bargain",
-      "tags": [
-        "Bargain",
-        "Vinted",
-        "addicted",
-        "hunting"
-      ],
-      "sources": [
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted"
+          "url": "https://t3n.de/news/5-dinge-die-du-diese-woche-wissen-musst-spielend-neue-soft-skills-erlernen-1775677/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "wired",
-      "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
-      "headline": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-      "takeaway": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
-      "topic": "Herman",
+      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "headline": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "takeaway": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "topic": "Friends",
       "tags": [
-        "Herman",
-        "Miller",
-        "Friday",
-        "Office"
+        "Friends",
+        "Dealer",
+        "Inside",
+        "Being"
       ],
       "sources": [
         {
           "src": "wired",
-          "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/"
+          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "SAP: 10.000 Stellen weg – aber auch weniger?",
-    "dateLabel": "Folge vom 27.11. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2254-sap-10-000-stellen-weg-aber-auch-weniger",
+    "title": "Regierung: Der Streit um die Rente eskaliert / Spanien: Rechtsbündnis gewinnt bei Wahlen",
+    "dateLabel": "Folge vom 30.11. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2255-regierung-der-streit-um-die-rente-eskaliert-spanien-rechtsbundnis-gewinnt-bei-wahlen",
     "takeaways": [
-      "Der Softwarekonzern steht unter Druck durch KI.",
-      "Ein großes Jobabbau-Programm soll helfen – am Ende könnten dennoch mehr Menschen als bisher im Unternehmen arbeiten.",
-      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
+      "Plastiksteuer, Zuckersteuer, kalte Progression?",
+      "Das war alles nichts gegen den Streit, den die SPD nun bei der Rente beschwört.",
+      "Das liegt auch an einer spektakulären Wendehals-Geschichte."
     ]
   }
 }

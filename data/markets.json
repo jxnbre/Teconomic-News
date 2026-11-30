@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T00:57:07.874522+01:00",
-  "updatedAtLabel": "30.11.2026, 00:57 Uhr",
+  "updatedAt": "2026-11-30T08:53:21.482192+01:00",
+  "updatedAtLabel": "30.11.2026, 08:53 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -12,51 +12,51 @@
   },
   "quotes": {
     "btc": {
-      "price": "54.780 €",
+      "price": "54.553 €",
       "change": {
-        "week": 0.49,
-        "month": -18.3,
-        "year": -30.04
+        "week": -0.87,
+        "month": -18.66,
+        "year": -29.92
       },
       "asOf": "2026-11-30",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.511,64 €",
+      "price": "1.522,01 €",
       "change": {
-        "week": -1.25,
-        "month": -20.68,
-        "year": -41.35
+        "week": -1.23,
+        "month": -19.89,
+        "year": -40.93
       },
       "asOf": "2026-11-30",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "65,17 €",
+      "price": "65,57 €",
       "change": {
-        "week": 2.61,
-        "month": -15.93,
-        "year": -44.43
+        "week": 2.21,
+        "month": -15.03,
+        "year": -43.12
       },
       "asOf": "2026-11-30",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,8581 €",
+      "price": "0,8621 €",
       "change": {
-        "week": 1.79,
-        "month": -14.01,
-        "year": -54.8
+        "week": 1.0,
+        "month": -11.84,
+        "year": -53.64
       },
       "asOf": "2026-11-30",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "506,69 €",
+      "price": "507,07 €",
       "change": {
-        "week": 1.38,
-        "month": -17.41,
-        "year": -32.69
+        "week": 0.52,
+        "month": -17.6,
+        "year": -32.77
       },
       "asOf": "2026-11-30",
       "src": "CoinGecko"
@@ -66,7 +66,7 @@
       "change": {
         "week": -0.3,
         "month": -1.55,
-        "year": -5.08
+        "year": -5.14
       },
       "asOf": "2026-11-27",
       "src": "EZB"
@@ -76,7 +76,7 @@
       "change": {
         "week": -0.28,
         "month": -0.09,
-        "year": -5.15
+        "year": -4.98
       },
       "asOf": "2026-11-27",
       "src": "EZB"
@@ -86,7 +86,7 @@
       "change": {
         "week": -0.72,
         "month": -0.7,
-        "year": -1.79
+        "year": -2.01
       },
       "asOf": "2026-11-27",
       "src": "EZB"
@@ -96,7 +96,7 @@
       "change": {
         "week": 0.57,
         "month": 0.94,
-        "year": 1.63
+        "year": 2.14
       },
       "asOf": "2026-11-27",
       "src": "EZB"
@@ -182,13 +182,13 @@
       "src": "Yahoo"
     },
     "nikkei": {
-      "price": "58.711 Pkt.",
+      "price": "60.071 Pkt.",
       "change": {
-        "week": -1.23,
-        "month": -7.2,
-        "year": 17.03
+        "week": 6.44,
+        "month": -6.07,
+        "year": 21.84
       },
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "src": "Yahoo"
     },
     "adidas": {
@@ -832,13 +832,13 @@
       "src": "Yahoo"
     },
     "samsung": {
-      "price": "179.100 ₩",
+      "price": "191.700 ₩",
       "change": {
-        "week": -2.18,
-        "month": -22.8,
-        "year": 73.04
+        "week": 8.0,
+        "month": -14.8,
+        "year": 90.18
       },
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "src": "Yahoo"
     },
     "tsm": {
