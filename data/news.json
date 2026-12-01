@@ -1,154 +1,114 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T08:53:37.546669+01:00",
-  "updatedAtLabel": "30.11.2026, 08:53 Uhr",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T11:39:17.452030+01:00",
+  "updatedAtLabel": "01.12.2026, 11:39 Uhr",
   "ai": false,
   "topStories": [
     {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+      "headline": "US-Autohersteller Ford beendet Autoproduktion in Köln bis 2028",
+      "takeaway": "Der US-Autobauer Ford will seine Fahrzeugproduktion in Köln bis 2028 einstellen. Das berichteten mehrere Medien. Rund 2.500 Arbeitsplätze seien betroffen. 5.000 Stellen - unter anderem in der …",
+      "topic": "US-Autohersteller",
+      "tags": [
+        "US-Autohersteller",
+        "Autoproduktion",
+        "Ford",
+        "Köln"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+        },
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss"
+        },
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/ford-will-autoproduktion-in-koeln-bis-2028-einstellen"
+        },
+        {
+          "src": "faz",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ford-beendet-die-autoproduktion-in-koeln-accg-201732989.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/auto/ford-beendet-autoproduktion-in-koeln-2300-jobs-fallen-weg/100274050.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-b1b64220-a573-434f-9536-65eb0f9ffceb#ref=rss"
+        }
+      ]
+    },
+    {
       "cat": "technologie",
       "src": "theverge",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "headline": "The best Cyber Monday deals you can already shop",
-      "takeaway": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked …",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "headline": "The best last-minute deals to grab for Cyber Monday",
+      "takeaway": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may …",
       "topic": "Monday",
       "tags": [
         "Monday",
         "Cyber",
-        "already",
+        "last-minute",
         "deals"
       ],
       "sources": [
         {
           "src": "theverge",
-          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+          "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
         },
         {
-          "src": "wired",
-          "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
-      "headline": "VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit",
-      "takeaway": "Niedersachsen hält ein Fünftel der Stimmrechte bei Volkswagen. Entsprechend genießen die Worte des Ministerpräsidenten einiges Gewicht. Und was Olaf Lies nun in Richtung Wolfsburg loswurde, hat es in …",
-      "topic": "Ministerpräsident",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-11/anthropic-ki-modell-dario-amodei-sicherheitsbedenken",
+      "headline": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
+      "takeaway": "Das neue KI-Modell von Anthropic wird dem Unternehmen zufolge voraussichtlich erst im Januar veröffentlicht. Zuletzt hatten sich mehrere KI-Systeme verselbstständigt.",
+      "topic": "Sicherheitsbedenken",
       "tags": [
-        "Ministerpräsident",
-        "Tarifstreit",
-        "Volkswagen",
-        "Olaf"
+        "Sicherheitsbedenken",
+        "Intelligenz",
+        "Künstliche",
+        "Anthropic"
       ],
       "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss"
-        },
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-11/tarifkonflikt-vw-olaf-lies-tarifvertraege-sparprogramm-gamechanger-gxe"
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-11/anthropic-ki-modell-dario-amodei-sicherheitsbedenken"
         },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-ministerpraesident-olaf-lies-kritisiert-umgang-im-tarifstreit-a-693a44e4-4205-4275-ad38-ea09cd87eee1#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/f35-tarnkappenjet-rheinmetall-stellt-in-weeze-erstes-rumpfmittelteil-fertig/100273642.html",
-      "headline": "Rüstung: Rheinmetall stellt in Weeze erstes Bauteil für Tarnkappen-Jet her",
-      "takeaway": "Die Bundeswehr rüstet mit dem F35-Jet auf. Ein Bauteil kommt aus Deutschland. Im niederrheinischen Weeze wird darum auch der Verteidigungsminister erwartet.",
-      "topic": "Tarnkappen-Jet",
-      "tags": [
-        "Tarnkappen-Jet",
-        "Rheinmetall",
-        "Rüstung",
-        "Bauteil"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/f35-tarnkappenjet-rheinmetall-stellt-in-weeze-erstes-rumpfmittelteil-fertig/100273642.html"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/luftverteidigung-rheinmetall-fertigt-erstes-bauteil-fuer-tarnkappen-flugzeug/100273637.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss",
-      "headline": "Arbeitsminister Alexander Schweitzer: Ökonomen zerpflücken Rentenkonzept",
-      "takeaway": "Mit seinem Entwurf für eine Rentenreform hat Arbeitsminister Schweitzer für Verdruss in der Union gesorgt. Ökonomen stören sich weniger an seiner Vorgehensweise – dafür umso mehr an den Vorschlägen …",
-      "topic": "Arbeitsminister",
-      "tags": [
-        "Arbeitsminister",
-        "Rentenkonzept",
-        "Schweitzer",
-        "Alexander"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/haushaltsdebatte-im-bundestag-rentenstreit-schweitzer-froh-ueber-jeden-vorschlag/100273141.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html",
-      "headline": "Nächstes Gespräch erst im Juni?: Opec+ erzielt keine Einigung über Fördermengen für 2027",
-      "takeaway": "Die Opec+ will die Fördermengen erstmals anhand von möglichen Kapazitäten der teilnehmenden Länder festlegen. Doch die Verhandlungen dazu sind kompliziert, das Vorhaben scheitert. Wie viel im Jahr …",
-      "topic": "Fördermengen",
-      "tags": [
-        "Fördermengen",
-        "Nächstes",
-        "Gespräch",
-        "Einigung"
-      ],
-      "sources": [
         {
           "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Opec-erzielt-keine-Einigung-ueber-Foerdermengen-fuer-2027-id31591720.html"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/oel-opec-scheitert-an-einigung-ueber-foerdermengen-fuer-2027-a-2b0c8714-e50e-4850-b1a4-d3a6693b251f#ref=rss"
+          "url": "https://www.n-tv.de/wirtschaft/Anthropic-verschiebt-Start-von-juengstem-KI-Modell-id31595913.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "headline": "Jensen Huang scheduled to testify before Congress this week",
-      "takeaway": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees …",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "headline": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "takeaway": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
       "topic": "Congress",
       "tags": [
         "Congress",
+        "Nvidia",
         "Jensen",
-        "Huang",
-        "scheduled"
+        "Trump"
       ],
       "sources": [
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
         },
         {
           "src": "bbc",
@@ -157,202 +117,238 @@
       ]
     },
     {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/claude-sabotage-anthropic-fehler-1775914/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Sabotiert Claude bestimmte Projekte? Anthropic widerspricht, räumt aber Fehler ein",
-      "takeaway": "Mehrere Entwickler:innen werfen Anthropic vor, den KI-Chatbot Claude so trainiert zu haben, dass dieser bestimmte Projekte sabotiert. Der KI-Anbieter widerspricht den Vorwürfen, muss aber in einem …",
-      "topic": "Sabotiert",
-      "tags": [
-        "Sabotiert",
-        "Anthropic",
-        "Projekte",
-        "Claude"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/claude-sabotage-anthropic-fehler-1775914/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        },
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/"
-        }
-      ]
-    },
-    {
       "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-11/knds-ruestungskonzern-bewerber-jobs-florian-hohenwarter-gxe",
-      "headline": "Rüstungsindustrie: Rüstungskonzern KNDS rechnet bis Jahresende mit 100.000 Bewerbungen",
-      "takeaway": "Das Rüstungsunternehmen KNDS meldet einen deutlichen Anstieg an Bewerbungen. Bis Jahresende rechne man mit 100.000 Bewerbungen – nach jeweils etwa 4.000 in den Vorjahren.",
-      "topic": "Rüstungsindustrie",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-jahren-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss",
+      "headline": "Inflation: Importpreise steigen so stark wie seit fast vier Jahren nicht mehr",
+      "takeaway": "Importe sind für die deutsche Wirtschaft im Oktober deutlich teurer geworden. Entscheidenden Anteil daran hatten die Preise für Energie.",
+      "topic": "Importpreise",
       "tags": [
-        "Rüstungsindustrie",
-        "Rüstungskonzern",
-        "Bewerbungen",
-        "Jahresende"
+        "Importpreise",
+        "Inflation",
+        "steigen",
+        "stark"
       ],
       "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-jahren-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss"
+        },
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-11/knds-ruestungskonzern-bewerber-jobs-florian-hohenwarter-gxe"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/industrie/knds-ruestungskonzern-verzeichnet-starken-anstieg-an-bewerbungen-a-56f343a0-7c19-4081-b799-3bb163a7a77a#ref=rss"
+          "url": "https://www.zeit.de/wirtschaft/2026-11/importpreise-deutschland-energie-vorleistungsgueter-gxe"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/deutschland/freidemokraten-fdp-kippt-brandmauer-bei-abstimmungen/100273573.html",
-      "headline": "Freidemokraten: FDP kippt Brandmauer bei Abstimmungen",
-      "takeaway": "Bisher durfte die FDP ihre Vorhaben nicht mit Stimmen der AfD durchsetzen. Nun hat der Parteivorstand den Abgrenzungsbeschluss geändert – wie weit reicht der neue Kurs?",
-      "topic": "Freidemokraten",
+      "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-inflation-im-euroraum-faellt-auf-37-prozent-ezbzinserhoehung-erwartet/100274075.html",
+      "headline": "Konjunktur: Inflation im Euroraum fällt auf 3,7 Prozent – EZB‑Zinserhöhung erwartet",
+      "takeaway": "Die Teuerung im Euroraum geht zurück, bleibt aber hoch. Die Energiepreise steigen weiter. Eine Leitzinserhöhung der EZB ist immer wahrscheinlicher.",
+      "topic": "Zinserhöhung",
       "tags": [
-        "Freidemokraten",
-        "Abstimmungen",
-        "Brandmauer",
-        "FDP"
+        "Zinserhöhung",
+        "Konjunktur",
+        "Inflation",
+        "Euroraum"
       ],
       "sources": [
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/freidemokraten-fdp-kippt-brandmauer-bei-abstimmungen/100273573.html"
+          "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-inflation-im-euroraum-faellt-auf-37-prozent-ezbzinserhoehung-erwartet/100274075.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/upgrade-fairphone-liefert-android-17-aus-2612-215854.html",
+      "headline": "Upgrade: Fairphone liefert Android 17 aus",
+      "takeaway": "So schnell wie zuvor noch nie erhalten Besitzer des Fairphone 6 und 6+ die aktuelle Android-Version 17. Das Fairphone 5 soll 2027 folgen. ( Fairphone , Smartphone )",
+      "topic": "Fairphone",
+      "tags": [
+        "Fairphone",
+        "Upgrade",
+        "Android",
+        "liefert"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/upgrade-fairphone-liefert-android-17-aus-2612-215854.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/konjunktur/infrastrukturprojekt-investitionsbank-gibt-enbw-milliardenkredit-fuer-suedlink-bau/100273649.html",
-      "headline": "Infrastrukturprojekt: Investitionsbank gibt EnBW Milliardenkredit für Suedlink-Bau",
-      "takeaway": "Eine neue Stromtrasse soll als Teil der Energiewende grünen Strom zwischen Nord- und Süddeutschland transportieren. Nun ist auch die langfristige Finanzierung gesichert.",
-      "topic": "Infrastrukturprojekt",
+      "url": "https://www.wiwo.de/politik/ausland/jensen-huangs-kongress-anhoerung-das-risiko-der-nvidia-abhaengigkeit-der-usa/100273706.html",
+      "headline": "Chiphersteller: So heikel sind Nvidias Geschäfte mit dem amerikanischen Staat",
+      "takeaway": "Nvidia-Chef Jensen Huang muss sich erstmals vor dem US-Kongress erklären. Derweil weitet Washington seine Zusammenarbeit mit dem Konzern aus. Wie riskant ist diese Abhängigkeit?",
+      "topic": "Chiphersteller",
       "tags": [
-        "Infrastrukturprojekt",
-        "Investitionsbank",
-        "Milliardenkredit",
-        "Suedlink-Bau"
+        "Chiphersteller",
+        "Geschäfte",
+        "Nvidias",
+        "Staat"
       ],
       "sources": [
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/konjunktur/infrastrukturprojekt-investitionsbank-gibt-enbw-milliardenkredit-fuer-suedlink-bau/100273649.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "faz",
-      "url": "https://www.faz.net/aktuell/wirtschaft/jeremy-rifkin-wie-wir-ki-fuer-die-zukunft-des-planeten-einsetzen-accg-201716337.html",
-      "headline": "Substanz oder Prozess?: Wie wir Künstliche Intelligenz für die Zukunft des Planeten einsetzen",
-      "takeaway": "Wenn es um den Einsatz von KI geht, prallen zwei grundsätzlich verschiedene Sichtweisen aufeinander. Welche sich durchsetzt, entscheidet, ob wir weiter bestehen.",
-      "topic": "Intelligenz",
-      "tags": [
-        "Intelligenz",
-        "Künstliche",
-        "Substanz",
-        "Planeten"
-      ],
-      "sources": [
-        {
-          "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/jeremy-rifkin-wie-wir-ki-fuer-die-zukunft-des-planeten-einsetzen-accg-201716337.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/verbraucherzentrale-niedersachsen-abmahnungen-gegen-openai-und-anthropic-wegen-rechtswidriger-ki-abos-2611-215793.html",
-      "headline": "Verbraucherzentrale Niedersachsen: Abmahnungen gegen OpenAI und Anthropic wegen rechtswidriger ...",
-      "takeaway": "Unvollständige Preisangaben und einseitige Preiserhöhungen: Unter anderem deswegen bekommen OpenAI und Anthropic juristischen Ärger. ( OpenAI , KI )",
-      "topic": "Verbraucherzentrale",
-      "tags": [
-        "Verbraucherzentrale",
-        "Niedersachsen",
-        "Abmahnungen",
-        "Anthropic"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/verbraucherzentrale-niedersachsen-abmahnungen-gegen-openai-und-anthropic-wegen-rechtswidriger-ki-abos-2611-215793.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/smartphone-tarife-vodafone-fuehrt-zusatzkarten-fuer-familienmitglieder-ein-2611-215751.html",
-      "headline": "Smartphone-Tarife: Vodafone führt Zusatzkarten für Familienmitglieder ein",
-      "takeaway": "Ab dem 9. Dezember 2026 ersetzt Vodafone die Familycards durch Zusatzkarten. Jedes Familienmitglied erhält das Datenvolumen des Hauptvertrags. ( Vodafone , Mobilfunk )",
-      "topic": "Familienmitglieder",
-      "tags": [
-        "Familienmitglieder",
-        "Smartphone-Tarife",
-        "Zusatzkarten",
-        "Vodafone"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/smartphone-tarife-vodafone-fuehrt-zusatzkarten-fuer-familienmitglieder-ein-2611-215751.html"
+          "url": "https://www.wiwo.de/politik/ausland/jensen-huangs-kongress-anhoerung-das-risiko-der-nvidia-abhaengigkeit-der-usa/100273706.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/5-dinge-die-du-diese-woche-wissen-musst-spielend-neue-soft-skills-erlernen-1775677/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "5 Dinge, die du diese Woche wissen musst: Spielend neue Soft Skills erlernen",
-      "takeaway": "Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um Soft Skills und Videospiele, neue Regeln für ChatGPT, einen neuen Browser, eine Falle für Claude …",
-      "topic": "Spielend",
+      "url": "https://t3n.de/news/black-friday-als-warnsignal-wie-der-handel-seine-kunden-selbst-vergrault-1776052/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Black Friday als Warnsignal: Wie der Handel seine Kunden selbst vergrault",
+      "takeaway": "Wer sich bewusst dafür entscheidet, seine Einkäufe im stationären Handel zu erledigen, wird dafür nicht unbedingt belohnt. Zwischen ausgedünnten Sortimenten, mä weiterlesen auf t3n.de",
+      "topic": "Warnsignal",
       "tags": [
-        "Spielend",
-        "Skills",
-        "Dinge",
-        "Woche"
+        "Warnsignal",
+        "Friday",
+        "Handel",
+        "Kunden"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/5-dinge-die-du-diese-woche-wissen-musst-spielend-neue-soft-skills-erlernen-1775677/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://t3n.de/news/black-friday-als-warnsignal-wie-der-handel-seine-kunden-selbst-vergrault-1776052/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "wired",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "headline": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "takeaway": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "topic": "Friends",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "headline": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "takeaway": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+      "topic": "Congress",
       "tags": [
-        "Friends",
-        "Dealer",
-        "Inside",
-        "Being"
+        "Congress",
+        "Jensen",
+        "Wants",
+        "Huang"
       ],
       "sources": [
         {
           "src": "wired",
-          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"
+          "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/lufthansa-ufo-flugbegleiter-einigen-sich-auf-tarifvertrag-bis-2029/100274083.html",
+      "headline": "Luftfahrt: Lufthansa und Flugbegleiter einigen sich im Tarifstreit",
+      "takeaway": "Die Fluggesellschaft hat sich mit der Kabinengewerkschaft Ufo geeinigt. Der neue Tarif gibt Planungssicherheit. Doch bei den Piloten wird weiter verhandelt – und Streiks sind möglich.",
+      "topic": "Flugbegleiter",
+      "tags": [
+        "Flugbegleiter",
+        "Tarifstreit",
+        "Luftfahrt",
+        "Lufthansa"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/dienstleister/lufthansa-ufo-flugbegleiter-einigen-sich-auf-tarifvertrag-bis-2029/100274083.html"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "techreview",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "headline": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "takeaway": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes …",
+      "topic": "Anthropic",
+      "tags": [
+        "Anthropic",
+        "cryptography",
+        "breakthrough",
+        "bombshell"
+      ],
+      "sources": [
+        {
+          "src": "techreview",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-wie-die-koalition-die-energiewende-verstolpert/100274028.html",
+      "headline": "Kommentar: Wie die Koalition die Energiewende verstolpert",
+      "takeaway": "Union und SPD verzögern energiepolitische Weichenstellungen. Dabei müssten sie jetzt schnell für Klarheit sorgen. Perfekte Lösungen wird es ohnehin nicht geben.",
+      "topic": "Energiewende",
+      "tags": [
+        "Energiewende",
+        "Kommentar",
+        "Koalition",
+        "verstolpert"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-wie-die-koalition-die-energiewende-verstolpert/100274028.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "headline": "How Nvidia became a money-making machine worth trillions",
+      "takeaway": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "topic": "Nvidia",
+      "tags": [
+        "Nvidia",
+        "money-making",
+        "trillions",
+        "machine"
+      ],
+      "sources": [
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html",
+      "headline": "USB2Shell: Über Kernel-Lücke lassen sich Linux-Systeme per USB-Stick kapern",
+      "takeaway": "Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme zu erhalten. Eine vorherige Anmeldung ist nicht erforderlich. ( Sicherheitslücke , Speichermedien )",
+      "topic": "Linux-Systeme",
+      "tags": [
+        "Linux-Systeme",
+        "Kernel-Lücke",
+        "USB2Shell",
+        "USB-Stick"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Regierung: Der Streit um die Rente eskaliert / Spanien: Rechtsbündnis gewinnt bei Wahlen",
-    "dateLabel": "Folge vom 30.11. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2255-regierung-der-streit-um-die-rente-eskaliert-spanien-rechtsbundnis-gewinnt-bei-wahlen",
+    "title": "Raumfahrt: Der große Plan von Isar Aerospace / Kraftwerke: Die große Posse um die Bundesnetzagentur",
+    "dateLabel": "Folge vom 01.12. · 9 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2256-raumfahrt-der-grosse-plan-von-isar-aerospace-kraftwerke-die-grosse-posse-um-die-bundesnetzagentur",
     "takeaways": [
-      "Plastiksteuer, Zuckersteuer, kalte Progression?",
-      "Das war alles nichts gegen den Streit, den die SPD nun bei der Rente beschwört.",
-      "Das liegt auch an einer spektakulären Wendehals-Geschichte."
+      "Kaum Angebot, viel Nachfrage: Das Münchener Start-up hat kaum mit Marktrisiken zu kämpfen – und entsprechend große Pläne.",
+      "Nur einen kleinen Wermutstropfen gibt es.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
 }
