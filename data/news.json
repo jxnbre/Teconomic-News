@@ -1,333 +1,340 @@
 {
-  "date": "2026-12-02",
-  "updatedAt": "2026-12-02T09:44:49.348648+01:00",
-  "updatedAtLabel": "02.12.2026, 09:44 Uhr",
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T12:16:48.561479+01:00",
+  "updatedAtLabel": "03.12.2026, 12:16 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-reaktionen-von-tim-cook-barack-obama-und-bill-gates-a-3bf2c670-5da0-433e-b63a-3a0efd78a0f1#ref=rss",
-      "headline": "Warren Buffett ist tot: Reaktionen von Tim Cook, Barack Obama und Bill Gates",
-      "takeaway": "Banker, Firmenchefs, Ex-Präsidenten: Der Tod von Warren Buffett sorgt für große Anteilnahme. Die Reaktionen im Überblick.",
-      "topic": "Reaktionen",
+      "src": "faz",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-wirecard-urteil-gegen-braun-und-andere-soll-im-januar-2027-gefaellt-werden-faz-200452404.html",
+      "headline": "Business-Ticker: Urteil im Wirecard-Prozess soll im Januar 2027 gefällt werden",
+      "takeaway": "Freisprüche im größten deutschen Betrugsfall kaum zu erwarten +++ US-Konzerne wollen neue Digitalverschlüsselung +++ Nvidia-Chefjurist bringt Huang unter Druck +++ alle Neuigkeiten im …",
+      "topic": "Wirecard-Prozess",
       "tags": [
-        "Reaktionen",
-        "Buffett",
-        "Warren",
-        "Barack"
+        "Wirecard-Prozess",
+        "Business-Ticker",
+        "Urteil",
+        "Januar"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-reaktionen-von-tim-cook-barack-obama-und-bill-gates-a-3bf2c670-5da0-433e-b63a-3a0efd78a0f1#ref=rss"
+          "src": "faz",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-wirecard-urteil-gegen-braun-und-andere-soll-im-januar-2027-gefaellt-werden-faz-200452404.html"
         },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-ist-tot-reaktionen-von-tim-cook-barack-obama-und-bill-gates-a-e89303af-5693-4546-a280-5c5e0459ddfc#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/nachruf-warren-buffett-mit-ihm-geht-die-gute-seele-des-kapitalismus-a-056da6b2-acfe-4345-8bb1-c9faf2783460#ref=rss",
-      "headline": "Nachruf Warren Buffett: Mit ihm geht die gute Seele des Kapitalismus",
-      "takeaway": "Wohltätigkeit statt Luxusjacht: Der Starinvestor und Multimilliardär Warren Buffett war bescheiden und stand für das Gegenmodell zum Silicon-Valley-Kapitalismus der Techoligarchen. Nun ist er …",
-      "topic": "Kapitalismus",
-      "tags": [
-        "Kapitalismus",
-        "Nachruf",
-        "Buffett",
-        "Warren"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/nachruf-warren-buffett-mit-ihm-geht-die-gute-seele-des-kapitalismus-a-056da6b2-acfe-4345-8bb1-c9faf2783460#ref=rss"
-        },
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/warren-buffett-tod-investor-nachruf"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html",
-      "headline": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
-      "takeaway": "Der US-Investor und frühere Firmenchef Warren Buffett ist nach Angaben seiner Beteiligungsgesellschaft Berkshire Hathaway tot. Einer entsprechenden Mitteilung vom Dienstag zufolge starb Buffett im …",
-      "topic": "Börsenlegende",
-      "tags": [
-        "Börsenlegende",
-        "US-Investor",
-        "Buffett",
-        "Trauer"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html"
-        },
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/us-investor-warren-buffett-gestorben"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "headline": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "takeaway": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-      "topic": "Chinese",
-      "tags": [
-        "Chinese",
-        "Nvidia",
-        "Jensen",
-        "Huang"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-        },
-        {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Massiver-Materialmangel-wird-fuer-Elektroindustrie-zum-Problem-id31601194.html",
-      "headline": "Gefahr für Aufschwung: Massiver Materialmangel wird für Elektroindustrie zum Problem",
-      "takeaway": "Die deutsche Elektroindustrie könnte maßgeblich zu einer konjunkturellen Erholung in Deutschland beitragen. Gäbe es da nicht die Materialengpässe, die jedes zweite Unternehmen betreffen.",
-      "topic": "Elektroindustrie",
-      "tags": [
-        "Elektroindustrie",
-        "Materialmangel",
-        "Aufschwung",
-        "Massiver"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Massiver-Materialmangel-wird-fuer-Elektroindustrie-zum-Problem-id31601194.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/umbau-google-will-suche-zum-persoenlichen-wissensagenten-umbauen-2612-215891.html",
-      "headline": "Umbau: Google will Suche zum persönlichen Wissensagenten umbauen",
-      "takeaway": "Die Google-Suche soll nicht mehr nur finden, sondern auch handeln - und die Menschen dabei so gut kennen wie kaum ein anderes Produkt. ( Google , KI )",
-      "topic": "Wissensagenten",
-      "tags": [
-        "Wissensagenten",
-        "Google",
-        "Umbau",
-        "Suche"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/umbau-google-will-suche-zum-persoenlichen-wissensagenten-umbauen-2612-215891.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-so-koennen-sie-ihre-vermietete-immobilie-mit-steuervorteil-uebertragen/100171196.html",
-      "headline": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
-      "takeaway": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere …",
-      "topic": "Immobilien",
-      "tags": [
-        "Immobilien",
-        "Schenkung",
-        "Vermögen",
-        "Kindern"
-      ],
-      "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-so-koennen-sie-ihre-vermietete-immobilie-mit-steuervorteil-uebertragen/100171196.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html",
-      "headline": "+++ Ukraine-Krieg +++: Wadephul beschwört Einheit von Nato und OSZE gegenüber Putin",
-      "takeaway": "Russland greift Versorgungsschiff und ukrainische Infrastruktur an +++ Nato sucht Antworten auf russische Angriffe +++ Ukraine-Gesandte stehen US-Senat erstmals Rede und Antwort +++ Der Newsblog.",
-      "topic": "Ukraine-Krieg",
-      "tags": [
-        "Ukraine-Krieg",
-        "Wadephul",
-        "Einheit",
-        "Putin"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/finanzen/geldanlage/indexfonds-welcher-welt-etf-ist-nun-eigentlich-der-breiteste/100273832.html",
-      "headline": "Indexfonds: Welcher Welt-ETF ist nun eigentlich der breiteste?",
-      "takeaway": "Wer in einen Welt-ETF investieren will, steht vor einer großen Auswahl von Produkten. Doch nicht alle Produkte sind gleich konstruiert. Diese Faktoren machen den Unterschied.",
-      "topic": "Indexfonds",
-      "tags": [
-        "Indexfonds",
-        "Welt-ETF",
-        "Welcher",
-        "eigentlich"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/finanzen/geldanlage/indexfonds-welcher-welt-etf-ist-nun-eigentlich-der-breiteste/100273832.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/macher-von-spec-ops-the-line-berliner-spielestudio-yager-meldet-insolvenz-an-2612-215893.html",
-      "headline": "Macher von Spec-Ops The Line: Berliner Spielestudio Yager meldet Insolvenz an",
-      "takeaway": "Mit Spec-Ops: The Line ist Yager weltberühmt geworden. Danach sind mit Dreadnought und The Cycle aber nur noch Flops auf den Markt gekommen. ( Spiele , Server )",
-      "topic": "Spielestudio",
-      "tags": [
-        "Spielestudio",
-        "Insolvenz",
-        "Spec-Ops",
-        "Berliner"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/macher-von-spec-ops-the-line-berliner-spielestudio-yager-meldet-insolvenz-an-2612-215893.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/crowdgpt-ki-modell-heimcomputer-1776439/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "CrowdGPT: 17-Jähriger entwickelt KI-Modell – und braucht dafür deine GPU",
-      "takeaway": "Ein 17-jähriger Franzose arbeitet an einem KI-Modell, das komplett ohne Rechenzentren auskommen soll. Stattdessen sollen Freiwillige für das Training von CrowdGPT freie GPU-Kapazitäten bereitstellen. …",
-      "topic": "KI-Modell",
-      "tags": [
-        "KI-Modell",
-        "CrowdGPT",
-        "GPU",
-        "17-Jähriger"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/crowdgpt-ki-modell-heimcomputer-1776439/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte/",
-      "headline": "Data Workers United: Datenarbeiter:innen hinter KI vereinen ihre Kräfte",
-      "takeaway": "Eine neue Initiative will Datenarbeiter:innen vernetzen und bei Arbeitskämpfen unterstützen – Alle Rechte vorbehalten: Data workers United Noch immer werden Arbeitskräfte hinter Künstlicher …",
-      "topic": "Datenarbeiter",
-      "tags": [
-        "Datenarbeiter",
-        "Workers",
-        "United",
-        "Kräfte"
-      ],
-      "sources": [
-        {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/physical-ai-carbon-3d-druck-robotik-1776181/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Physical AI: Wie Robotik-Teams belastbare Bauteile selbst drucken",
-      "takeaway": "Das Design ist fertig, aber die Teile vom Dienstleister brauchen Wochen: Wer Roboter oder andere Physical-AI-Hardware baut, kennt das. Mit Endlosfaser-3D-Druck entstehen Carbonteile direkt am …",
-      "topic": "Robotik-Teams",
-      "tags": [
-        "Robotik-Teams",
-        "Physical",
-        "Bauteile",
-        "belastbare"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/physical-ai-carbon-3d-druck-robotik-1776181/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/wirecard-urteil-im-wirecard-prozess-fuer-mitte-januar-angekuendigt/100274748.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "heise",
-      "url": "https://www.heise.de/news/Jetzt-da-Sparkassen-Zahlungskarten-mit-Google-Pay-nutzbar-11545293.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "headline": "Sparkassenkarten-Nutzung in Google Pay ab sofort möglich",
-      "takeaway": "Kürzlich fanden sich Hinweise auf die Funktion – und nun ist sie da. Sparkassenkarten lassen sich direkt mit Google Pay nutzen.",
-      "topic": "Sparkassenkarten-Nutzung",
+      "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "headline": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
+      "takeaway": "Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar.",
+      "topic": "Post-Quanten-Kryptografie",
       "tags": [
-        "Sparkassenkarten-Nutzung",
-        "Google",
-        "Pay",
-        "möglich"
+        "Post-Quanten-Kryptografie",
+        "Umstieg",
+        "NSA",
+        "BSI"
       ],
       "sources": [
         {
           "src": "heise",
-          "url": "https://www.heise.de/news/Jetzt-da-Sparkassen-Zahlungskarten-mit-Google-Pay-nutzbar-11545293.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+          "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/post-quanten-kryptografie-nsa-1776679/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "takeaway": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in …",
+      "topic": "Anthropic",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "encryption",
+        "advanced"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
+      "headline": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
+      "takeaway": "Nvidia-Chef Jensen Huang bekommt kurz vor seiner öffentlichen Anhörung vor dem US-Senat Gegenwind aus den eigenen Reihen. Chefjustiziar Tim Teter widersprach offenbar in einer Befragung vor dem …",
+      "topic": "Nvidia-Chefjurist",
+      "tags": [
+        "Nvidia-Chefjurist",
+        "Konzernchef",
+        "Huang",
+        "Druck"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-bringt-jensen-huang-im-us-kongress-unter-druck-a-31a323e0-cff3-478e-a3a6-b580648946b8#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/service/private-rente-anbieter-schliessen-aeltere-sparer-von-altersvorsorgedepot-aus-a-a12b7621-0dd3-4a87-8274-d4b95e378097#ref=rss",
+      "headline": "Private Rente: Anbieter schließen ältere Sparer von Altersvorsorgedepot aus",
+      "takeaway": "Wer für das Alter privat mit einem der neuen Vorsorgedepots spart, bekommt ab Januar hohe Förderung vom Staat. Bei manchen Anbietern aber bleiben ältere Bürger offenbar außen vor.",
+      "topic": "Altersvorsorgedepot",
+      "tags": [
+        "Altersvorsorgedepot",
+        "Anbieter",
+        "Private",
+        "Sparer"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/service/private-rente-anbieter-schliessen-aeltere-sparer-von-altersvorsorgedepot-aus-a-a12b7621-0dd3-4a87-8274-d4b95e378097#ref=rss"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/banken/altersvorsorgedepot-warum-einige-anbieter-aeltere-sparer-ausschliessen-a-1502a332-fcfe-45c1-a1af-5cea7790b9ba#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "takeaway": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "topic": "Translate",
+      "tags": [
+        "Translate",
+        "Google",
+        "Gemini",
+        "Live"
+      ],
+      "sources": [
+        {
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+        },
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "faz",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/gebaeudetyp-e-justizministerin-stefanie-hubig-will-bauen-in-deutschland-vereinfachen-accg-201740427.html",
+      "headline": "Einfaches Bauen: Gebäudetyp E „wie enttäuschend“",
+      "takeaway": "Die Regierung will mit dem Gebäudetyp E die Baukosten um zehn Prozent senken. Doch Praktiker zweifeln daran, dass das klappt.",
+      "topic": "Gebäudetyp",
+      "tags": [
+        "Gebäudetyp",
+        "Einfaches",
+        "Bauen",
+        "enttäuschend"
+      ],
+      "sources": [
+        {
+          "src": "faz",
+          "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/gebaeudetyp-e-justizministerin-stefanie-hubig-will-bauen-in-deutschland-vereinfachen-accg-201740427.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
+      "headline": "Strompreis steigt auf Rekordhoch",
+      "takeaway": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten.",
+      "topic": "Strompreis",
+      "tags": [
+        "Strompreis",
+        "Rekordhoch",
+        "steigt"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/handel/chef-der-schwarz-gruppe-warum-gerd-chrzanowski-zum-deutschland-ceo-taugt-leserumfrage-a-b19d3e26-2610-45fa-8a25-3c925f8d178e#ref=rss",
+      "headline": "Chef der Schwarz-Gruppe: Warum Gerd Chrzanowski zum Deutschland-CEO taugt – Leserumfrage",
+      "takeaway": "Wäre Deutschland ein Unternehmen, welches Management könnte es dann in die Zukunft führen? Die Leserinnen und Leser des manager magazins haben ihr Deutschland-Board gewählt: vier Köpfe, die lustvoll …",
+      "topic": "Deutschland-CEO",
+      "tags": [
+        "Deutschland-CEO",
+        "Schwarz-Gruppe",
+        "Leserumfrage",
+        "Chrzanowski"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/handel/chef-der-schwarz-gruppe-warum-gerd-chrzanowski-zum-deutschland-ceo-taugt-leserumfrage-a-b19d3e26-2610-45fa-8a25-3c925f8d178e#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/chipkonzern-niederlande-laufen-sturm-gegen-us-verbote-fuer-asml/100274770.html",
+      "headline": "Chipkonzern: „Extrem unklug“: Niederlande laufen Sturm gegen US-Verbotspläne für ASML",
+      "takeaway": "Die USA wollen Europas wertvollsten Konzern mit Regeln belegen, die gegen China gerichtet sind. Das niederländische Parlament spricht von „Erpressung“.",
+      "topic": "US-Verbotspläne",
+      "tags": [
+        "US-Verbotspläne",
+        "Chipkonzern",
+        "Niederlande",
+        "Extrem"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/chipkonzern-niederlande-laufen-sturm-gegen-us-verbote-fuer-asml/100274770.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/cathie-wood-auf-diese-aktien-setzt-die-tech-investorin-in-unruhigen-zeiten/100274082.html",
+      "headline": "Ark Invest: Cathie Wood nutzt die Marktturbulenzen und baut ihre KI-Wette aus",
+      "takeaway": "Die bekannte Tech-Investorin baut vor allem bei zwei Unternehmen ihre Positionen aus. Eines könnte bald auch den E-Auto-Bauer Tesla als größtes Investment ablösen.",
+      "topic": "Marktturbulenzen",
+      "tags": [
+        "Marktturbulenzen",
+        "KI-Wette",
+        "Invest",
+        "Cathie"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/cathie-wood-auf-diese-aktien-setzt-die-tech-investorin-in-unruhigen-zeiten/100274082.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html",
+      "headline": "Omnibook Ultra 16 im Test: Am Nvidia-Chip liegt es nicht, dass wir lieber zum Macbook greifen",
+      "takeaway": "Nvidias neuer ARM-Chip hat viel Potenzial. Doch HP verspielt einen Teil davon mit Schwächen bei der Hardware und unnötiger Bloatware. Ein Test von Oliver Nickel ( HP , Notebook )",
+      "topic": "Nvidia-Chip",
+      "tags": [
+        "Nvidia-Chip",
+        "Omnibook",
+        "Macbook",
+        "Ultra"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "headline": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "takeaway": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-      "topic": "Europe",
+      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+      "headline": "This geothermal startup is betting lasers can slash drilling costs 95%",
+      "takeaway": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+      "topic": "This",
       "tags": [
-        "Europe",
-        "Planet",
-        "climate",
-        "beyond"
+        "This",
+        "geothermal",
+        "drilling",
+        "startup"
       ],
       "sources": [
         {
           "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+          "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
+      "headline": "The 8 Best TV Shows to Stream Right Now (December 2026)",
+      "takeaway": "Ludwig, The Murder of JonBenét Ramsey, and Cunk on Cinema are just a few of the shows you should be watching right now.",
+      "topic": "December",
+      "tags": [
+        "December",
+        "Stream",
+        "Shows",
+        "Right"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/ki-nur-vorgeschoben-entwicklerausbildung-wegen-schlechter-jobaussichten-gestoppt-2612-215964.html",
+      "headline": "KI nur vorgeschoben: Entwicklerausbildung wegen schlechter Jobaussichten gestoppt",
+      "takeaway": "Der Zoho-Gründer bezeichnet den Ausbildungsstopp für Softwareentwickler als Anpassung an eine neue Realität. ( Unternehmen , Softwareentwicklung )",
+      "topic": "Entwicklerausbildung",
+      "tags": [
+        "Entwicklerausbildung",
+        "Jobaussichten",
+        "vorgeschoben",
+        "schlechter"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/ki-nur-vorgeschoben-entwicklerausbildung-wegen-schlechter-jobaussichten-gestoppt-2612-215964.html"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Ford ist nicht der letzte Kahlschlag in der Autoindustrie",
-    "dateLabel": "Folge vom 02.12. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2257-ford-ist-nicht-der-letzte-kahlschlag-in-der-autoindustrie",
+    "title": "Energiepolitik: Gas wird teurer, Sprit kaum billiger",
+    "dateLabel": "Folge vom 03.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2258-energiepolitik-gas-wird-teurer-sprit-kaum-billiger",
     "takeaways": [
-      "Dass der Autobauer die Produktion in Deutschland einstellt, ist ein Problem – allerdings nicht das größte.",
-      "Statt zu lamentieren, sollte die Politik jetzt einen anderen Fehler beheben.",
+      "Sprit zu teuer, Gas zu knapp – und politische Antworten, die das Gegenteil des Versprochenen erreichen.",
+      "Die Energiepolitik ist eine weitere Schwachstelle von Schwarz-Rot.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
