@@ -1,340 +1,333 @@
 {
-  "date": "2026-12-03",
-  "updatedAt": "2026-12-03T12:16:48.561479+01:00",
-  "updatedAtLabel": "03.12.2026, 12:16 Uhr",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T08:45:46.074465+01:00",
+  "updatedAtLabel": "04.12.2026, 08:45 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "faz",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-wirecard-urteil-gegen-braun-und-andere-soll-im-januar-2027-gefaellt-werden-faz-200452404.html",
-      "headline": "Business-Ticker: Urteil im Wirecard-Prozess soll im Januar 2027 gefällt werden",
-      "takeaway": "Freisprüche im größten deutschen Betrugsfall kaum zu erwarten +++ US-Konzerne wollen neue Digitalverschlüsselung +++ Nvidia-Chefjurist bringt Huang unter Druck +++ alle Neuigkeiten im …",
-      "topic": "Wirecard-Prozess",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/finanzministerium-plant-offenbar-kfz-steuer-fuer-e-autos-ab-2031-accg-201743620.html",
+      "headline": "Medienbericht: Finanzministerium plant offenbar Kfz-Steuer für E-Autos ab 2031",
+      "takeaway": "Aktuell sind reine Elektrofahrzeuge von der Kfz-Steuer befreit. Das soll sich bald wohl durch eine umfassende ⁠Reform ändern.",
+      "topic": "Finanzministerium",
       "tags": [
-        "Wirecard-Prozess",
-        "Business-Ticker",
-        "Urteil",
-        "Januar"
+        "Finanzministerium",
+        "Medienbericht",
+        "Kfz-Steuer",
+        "E-Autos"
       ],
       "sources": [
         {
           "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-wirecard-urteil-gegen-braun-und-andere-soll-im-januar-2027-gefaellt-werden-faz-200452404.html"
+          "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/finanzministerium-plant-offenbar-kfz-steuer-fuer-e-autos-ab-2031-accg-201743620.html"
         },
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/wirecard-urteil-im-wirecard-prozess-fuer-mitte-januar-angekuendigt/100274748.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "heise",
-      "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "headline": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
-      "takeaway": "Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar.",
-      "topic": "Post-Quanten-Kryptografie",
-      "tags": [
-        "Post-Quanten-Kryptografie",
-        "Umstieg",
-        "NSA",
-        "BSI"
-      ],
-      "sources": [
-        {
-          "src": "heise",
-          "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Bericht-Finanzministerium-plant-Kfz-Steuer-fuer-E-Autos-ab-2031-id31609051.html"
         },
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/post-quanten-kryptografie-nsa-1776679/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "takeaway": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in …",
-      "topic": "Anthropic",
-      "tags": [
-        "Anthropic",
-        "OpenAI",
-        "encryption",
-        "advanced"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/elektroautos-finanzministerium-plant-kfz-steuer-fuer-e-autos-ab-2031/100275001.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
-      "headline": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
-      "takeaway": "Nvidia-Chef Jensen Huang bekommt kurz vor seiner öffentlichen Anhörung vor dem US-Senat Gegenwind aus den eigenen Reihen. Chefjustiziar Tim Teter widersprach offenbar in einer Befragung vor dem …",
-      "topic": "Nvidia-Chefjurist",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
+      "headline": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
+      "takeaway": "Die Briten kaufen mehr als ein Drittel aller europäischen Elektroautos. Ab 1. Januar wären auf diese Exporte zehn Prozent Zoll fällig. Die EU will das verhindern.",
+      "topic": "EU-Kommission",
       "tags": [
-        "Nvidia-Chefjurist",
-        "Konzernchef",
-        "Huang",
-        "Druck"
+        "EU-Kommission",
+        "Brexit-Zölle",
+        "E-Autos",
+        "Zölle"
       ],
       "sources": [
         {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html"
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit"
         },
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-bringt-jensen-huang-im-us-kongress-unter-druck-a-31a323e0-cff3-478e-a3a6-b580648946b8#ref=rss"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/EU-Kommission-stemmt-sich-gegen-Zoelle-auf-E-Autos-in-Grossbritannien-id31608976.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/service/private-rente-anbieter-schliessen-aeltere-sparer-von-altersvorsorgedepot-aus-a-a12b7621-0dd3-4a87-8274-d4b95e378097#ref=rss",
-      "headline": "Private Rente: Anbieter schließen ältere Sparer von Altersvorsorgedepot aus",
-      "takeaway": "Wer für das Alter privat mit einem der neuen Vorsorgedepots spart, bekommt ab Januar hohe Förderung vom Staat. Bei manchen Anbietern aber bleiben ältere Bürger offenbar außen vor.",
-      "topic": "Altersvorsorgedepot",
+      "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
+      "headline": "Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung",
+      "takeaway": "Der Nvidia-Chef wird vor dem US-Senat gegrillt – und macht keine gute Figur. Seine demonstrative Ahnungslosigkeit nervt Republikaner wie Demokraten, bis einer fragt: »Glauben Sie auch, Elvis lebt …",
+      "topic": "Senatsanhörung",
       "tags": [
-        "Altersvorsorgedepot",
-        "Anbieter",
-        "Private",
-        "Sparer"
+        "Senatsanhörung",
+        "Jensen",
+        "Nvidia",
+        "Huang"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/service/private-rente-anbieter-schliessen-aeltere-sparer-von-altersvorsorgedepot-aus-a-a12b7621-0dd3-4a87-8274-d4b95e378097#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss"
         },
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/banken/altersvorsorgedepot-warum-einige-anbieter-aeltere-sparer-ausschliessen-a-1502a332-fcfe-45c1-a1af-5cea7790b9ba#ref=rss"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-diesen-steuervorteil-bietet-das-altersvorsorgedepot-wirklich/100268247.html",
+      "headline": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich",
+      "takeaway": "Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält.",
+      "topic": "Altersvorsorgedepot",
+      "tags": [
+        "Altersvorsorgedepot",
+        "Nachgerechnet",
+        "Steuervorteil",
+        "Geldanlage"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-diesen-steuervorteil-bietet-das-altersvorsorgedepot-wirklich/100268247.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-das-muessen-sie-beim-hausverkauf-mit-solaranlage-beachten/100271538.html",
+      "headline": "Immobilien: So beeinflusst die Solaranlage den Preis beim Hausverkauf",
+      "takeaway": "Wer ein Haus mit Photovoltaik-Anlage veräußert, muss deren Wert ermitteln und mit dem Käufer einige wichtige Punkte im Kaufvertrag festhalten. Experten erklären, worauf es ankommt.",
+      "topic": "Solaranlage",
+      "tags": [
+        "Solaranlage",
+        "Hausverkauf",
+        "Immobilien",
+        "Preis"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-das-muessen-sie-beim-hausverkauf-mit-solaranlage-beachten/100271538.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "takeaway": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "topic": "Translate",
+      "src": "t3n",
+      "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Bankenverband warnt: KI macht Online-Betrüger schneller und gefährlicher",
+      "takeaway": "Mehr als ein Drittel der Befragten hatte in den vergangenen ein bis zwei Jahren mit Online-Betrug zu tun. Der Bankenverband warnt vor einer neuen Dynamik durch KI – was das für Verbraucher bedeutet. …",
+      "topic": "Online-Betrüger",
       "tags": [
-        "Translate",
-        "Google",
-        "Gemini",
-        "Live"
+        "Online-Betrüger",
+        "Bankenverband",
+        "gefährlicher",
+        "schneller"
       ],
       "sources": [
         {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
-        },
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/"
+          "src": "t3n",
+          "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "faz",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/gebaeudetyp-e-justizministerin-stefanie-hubig-will-bauen-in-deutschland-vereinfachen-accg-201740427.html",
-      "headline": "Einfaches Bauen: Gebäudetyp E „wie enttäuschend“",
-      "takeaway": "Die Regierung will mit dem Gebäudetyp E die Baukosten um zehn Prozent senken. Doch Praktiker zweifeln daran, dass das klappt.",
-      "topic": "Gebäudetyp",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/unternehmen/energie/energiepreise-was-bei-gas-strom-und-sprit-jetzt-zu-tun-ist/100274879.html",
+      "headline": "Gas, Strom, Sprit: Wie Sie Energiepreisschocks trotzen können",
+      "takeaway": "Die Preise für Gas, Strom und Treibstoffe engen den Spielraum privater Verbraucher ein. Was erwartet sie in den nächsten Monaten? Und wie können sie sich wappnen?",
+      "topic": "Energiepreisschocks",
       "tags": [
-        "Gebäudetyp",
-        "Einfaches",
-        "Bauen",
-        "enttäuschend"
+        "Energiepreisschocks",
+        "Strom",
+        "Sprit",
+        "Gas"
       ],
       "sources": [
         {
-          "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/gebaeudetyp-e-justizministerin-stefanie-hubig-will-bauen-in-deutschland-vereinfachen-accg-201740427.html"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/energie/energiepreise-was-bei-gas-strom-und-sprit-jetzt-zu-tun-ist/100274879.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
-      "headline": "Strompreis steigt auf Rekordhoch",
-      "takeaway": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten.",
-      "topic": "Strompreis",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-faellt-bitcoin-unter-50.000-dollar-krypto-crash-beschleunigt-sich/100274813.html",
+      "headline": "Bitcoin-Kurs: Fällt der Bitcoin unter 50.000 Dollar? Der Krypto-Ausverkauf beschleunigt sich",
+      "takeaway": "Neue KI-Modelle könnten die Sicherheit von Kryptowährungen aushebeln. Anleger sind alarmiert, der Bitcoin sinkt dramatisch. Wieso der Kurs weiter fallen könnte.",
+      "topic": "Krypto-Ausverkauf",
       "tags": [
-        "Strompreis",
-        "Rekordhoch",
-        "steigt"
+        "Krypto-Ausverkauf",
+        "Bitcoin-Kurs",
+        "Bitcoin",
+        "Fällt"
       ],
       "sources": [
         {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-faellt-bitcoin-unter-50.000-dollar-krypto-crash-beschleunigt-sich/100274813.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html",
+      "headline": "Luftfahrt: EU genehmigt Milliardenhilfe für synthetisches Kerosin",
+      "takeaway": "Kerosin lässt sich aus Wasserstoff und CO2 herstellen. Anlagen dafür sollen mit Finanzierungshilfen aus Deutschland, Luxemburg und Österreich entstehen. ( Luftfahrt , Politik )",
+      "topic": "Milliardenhilfe",
+      "tags": [
+        "Milliardenhilfe",
+        "Luftfahrt",
+        "Kerosin",
+        "synthetisches"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/handel/chef-der-schwarz-gruppe-warum-gerd-chrzanowski-zum-deutschland-ceo-taugt-leserumfrage-a-b19d3e26-2610-45fa-8a25-3c925f8d178e#ref=rss",
-      "headline": "Chef der Schwarz-Gruppe: Warum Gerd Chrzanowski zum Deutschland-CEO taugt – Leserumfrage",
-      "takeaway": "Wäre Deutschland ein Unternehmen, welches Management könnte es dann in die Zukunft führen? Die Leserinnen und Leser des manager magazins haben ihr Deutschland-Board gewählt: vier Köpfe, die lustvoll …",
-      "topic": "Deutschland-CEO",
+      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-elon-musk-verspricht-weltweite-autonomie-fuer-teslas-bis-2027-a-138e1c02-d9af-4883-a500-94fe155f25c6#ref=rss",
+      "headline": "Tesla: Elon Musk verspricht weltweite Autonomie für Teslas bis 2027",
+      "takeaway": "Der Techmilliardär ist bekannt für seine ambitionierten Vorhersagen – die oft nicht eingehalten werden. Eine Einschränkung gab Elon Musk seiner Aussage daher auch gleich mit. Zur Fusion mit SpaceX …",
+      "topic": "Autonomie",
       "tags": [
-        "Deutschland-CEO",
-        "Schwarz-Gruppe",
-        "Leserumfrage",
-        "Chrzanowski"
+        "Autonomie",
+        "Teslas",
+        "Tesla",
+        "Elon"
       ],
       "sources": [
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/handel/chef-der-schwarz-gruppe-warum-gerd-chrzanowski-zum-deutschland-ceo-taugt-leserumfrage-a-b19d3e26-2610-45fa-8a25-3c925f8d178e#ref=rss"
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-elon-musk-verspricht-weltweite-autonomie-fuer-teslas-bis-2027-a-138e1c02-d9af-4883-a500-94fe155f25c6#ref=rss"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/chipkonzern-niederlande-laufen-sturm-gegen-us-verbote-fuer-asml/100274770.html",
-      "headline": "Chipkonzern: „Extrem unklug“: Niederlande laufen Sturm gegen US-Verbotspläne für ASML",
-      "takeaway": "Die USA wollen Europas wertvollsten Konzern mit Regeln belegen, die gegen China gerichtet sind. Das niederländische Parlament spricht von „Erpressung“.",
-      "topic": "US-Verbotspläne",
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck",
+      "takeaway": "Nvidia-Chef Jensen Huang bekommt im US-Senat überaus kritische Fragen gestellt – und macht dabei keine gute Figur. Selbst US-Präsident Donald Trump rückt nun etwas von ihm ab. weiterlesen auf t3n.de",
+      "topic": "Chip-Kundin",
       "tags": [
-        "US-Verbotspläne",
-        "Chipkonzern",
-        "Niederlande",
-        "Extrem"
+        "Chip-Kundin",
+        "Nvidia-Chef",
+        "US-Senat",
+        "Affäre"
       ],
       "sources": [
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/chipkonzern-niederlande-laufen-sturm-gegen-us-verbote-fuer-asml/100274770.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/cathie-wood-auf-diese-aktien-setzt-die-tech-investorin-in-unruhigen-zeiten/100274082.html",
-      "headline": "Ark Invest: Cathie Wood nutzt die Marktturbulenzen und baut ihre KI-Wette aus",
-      "takeaway": "Die bekannte Tech-Investorin baut vor allem bei zwei Unternehmen ihre Positionen aus. Eines könnte bald auch den E-Auto-Bauer Tesla als größtes Investment ablösen.",
-      "topic": "Marktturbulenzen",
-      "tags": [
-        "Marktturbulenzen",
-        "KI-Wette",
-        "Invest",
-        "Cathie"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/cathie-wood-auf-diese-aktien-setzt-die-tech-investorin-in-unruhigen-zeiten/100274082.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html",
-      "headline": "Omnibook Ultra 16 im Test: Am Nvidia-Chip liegt es nicht, dass wir lieber zum Macbook greifen",
-      "takeaway": "Nvidias neuer ARM-Chip hat viel Potenzial. Doch HP verspielt einen Teil davon mit Schwächen bei der Hardware und unnötiger Bloatware. Ein Test von Oliver Nickel ( HP , Notebook )",
-      "topic": "Nvidia-Chip",
+      "url": "https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html",
+      "headline": "Internet der Dinge: Vodafone testet reduziertes 5G Redcap für intelligente Stromzähler",
+      "takeaway": "Gemeinsam mit Smart-Meter-Herstellern erprobt Vodafone die stromsparende 5G-Variante Redcap. Doch für den Einsatz tief in Zählerkästen und Kellern gibt es physikalische Nachteile. ( Vodafone  …",
+      "topic": "Stromzähler",
       "tags": [
-        "Nvidia-Chip",
-        "Omnibook",
-        "Macbook",
-        "Ultra"
+        "Stromzähler",
+        "Internet",
+        "Vodafone",
+        "Redcap"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
-      "headline": "This geothermal startup is betting lasers can slash drilling costs 95%",
-      "takeaway": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
-      "topic": "This",
-      "tags": [
-        "This",
-        "geothermal",
-        "drilling",
-        "startup"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"
+          "url": "https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "wired",
-      "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
-      "headline": "The 8 Best TV Shows to Stream Right Now (December 2026)",
-      "takeaway": "Ludwig, The Murder of JonBenét Ramsey, and Cunk on Cinema are just a few of the shows you should be watching right now.",
-      "topic": "December",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "headline": "Disney Plus Discount Codes: 52% Off December 2026",
+      "takeaway": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "topic": "Discount",
       "tags": [
+        "Discount",
         "December",
-        "Stream",
-        "Shows",
-        "Right"
+        "Disney",
+        "Codes"
       ],
       "sources": [
         {
           "src": "wired",
-          "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/"
+          "url": "https://www.wired.com/story/disney-plus-discounts/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/ki-nur-vorgeschoben-entwicklerausbildung-wegen-schlechter-jobaussichten-gestoppt-2612-215964.html",
-      "headline": "KI nur vorgeschoben: Entwicklerausbildung wegen schlechter Jobaussichten gestoppt",
-      "takeaway": "Der Zoho-Gründer bezeichnet den Ausbildungsstopp für Softwareentwickler als Anpassung an eine neue Realität. ( Unternehmen , Softwareentwicklung )",
-      "topic": "Entwicklerausbildung",
+      "src": "wired",
+      "url": "https://www.wired.com/story/surfshark-coupon/",
+      "headline": "Surfshark Promo Codes: 87% Off | December 2026",
+      "takeaway": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+      "topic": "Surfshark",
       "tags": [
-        "Entwicklerausbildung",
-        "Jobaussichten",
-        "vorgeschoben",
-        "schlechter"
+        "Surfshark",
+        "December",
+        "Promo",
+        "Codes"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/ki-nur-vorgeschoben-entwicklerausbildung-wegen-schlechter-jobaussichten-gestoppt-2612-215964.html"
+          "src": "wired",
+          "url": "https://www.wired.com/story/surfshark-coupon/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "headline": "T. Rowe Price raises $880M for late-stage startups",
+      "takeaway": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "topic": "Price",
+      "tags": [
+        "Price",
+        "Rowe",
+        "late-stage",
+        "startups"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Energiepolitik: Gas wird teurer, Sprit kaum billiger",
-    "dateLabel": "Folge vom 03.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2258-energiepolitik-gas-wird-teurer-sprit-kaum-billiger",
+    "title": "Nvidia: Huang sagt vor dem Senat aus / Sicherheit: Das gefährlichste Tool des Internets",
+    "dateLabel": "Folge vom 04.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2259-nvidia-huang-sagt-vor-dem-senat-aus-sicherheit-das-gefahrlichste-tool-des-internets",
     "takeaways": [
-      "Sprit zu teuer, Gas zu knapp – und politische Antworten, die das Gegenteil des Versprochenen erreichen.",
-      "Die Energiepolitik ist eine weitere Schwachstelle von Schwarz-Rot.",
+      "Der Nvidia-Chef muss sich drei Stunden von den Senatoren befragen lassen.",
+      "Er gibt sich unwissend, demütig – und schwingt sich dann zu einem Versprechen auf.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
