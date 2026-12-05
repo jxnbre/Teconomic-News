@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T00:46:37.709804+01:00",
-  "updatedAtLabel": "05.12.2026, 00:46 Uhr",
+  "updatedAt": "2026-12-05T08:25:34.705645+01:00",
+  "updatedAtLabel": "05.12.2026, 08:25 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -12,51 +12,51 @@
   },
   "quotes": {
     "btc": {
-      "price": "42.252 €",
+      "price": "41.578 €",
       "change": {
-        "week": -22.96,
-        "month": -31.82,
-        "year": -46.59
+        "week": -24.02,
+        "month": -28.52,
+        "year": -45.76
       },
       "asOf": "2026-12-05",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.319,18 €",
+      "price": "1.302,67 €",
       "change": {
-        "week": -12.85,
-        "month": -24.74,
-        "year": -50.99
+        "week": -14.79,
+        "month": -18.8,
+        "year": -49.77
       },
       "asOf": "2026-12-05",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "53,50 €",
+      "price": "53,35 €",
       "change": {
-        "week": -18.0,
-        "month": -24.64,
-        "year": -55.19
+        "week": -19.9,
+        "month": -16.28,
+        "year": -53.38
       },
       "asOf": "2026-12-05",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,6766 €",
+      "price": "0,6895 €",
       "change": {
-        "week": -21.19,
-        "month": -26.23,
-        "year": -62.42
+        "week": -20.36,
+        "month": -16.82,
+        "year": -60.55
       },
       "asOf": "2026-12-05",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "399,69 €",
+      "price": "408,08 €",
       "change": {
-        "week": -21.21,
-        "month": -30.14,
-        "year": -48.31
+        "week": -19.86,
+        "month": -22.64,
+        "year": -46.22
       },
       "asOf": "2026-12-05",
       "src": "CoinGecko"
@@ -102,33 +102,33 @@
       "src": "EZB"
     },
     "dax": {
-      "price": "25.813 Pkt.",
+      "price": "25.917 Pkt.",
       "change": {
-        "week": 2.37,
-        "month": -2.36,
-        "year": 8.08
+        "week": 1.87,
+        "month": -1.55,
+        "year": 8.52
       },
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Yahoo"
     },
     "mdax": {
-      "price": "30.436 Pkt.",
+      "price": "30.545 Pkt.",
       "change": {
-        "week": 4.0,
-        "month": -2.38,
-        "year": 2.83
+        "week": 2.83,
+        "month": -1.12,
+        "year": 3.2
       },
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Yahoo"
     },
     "sdax": {
-      "price": "17.800 Pkt.",
+      "price": "17.899 Pkt.",
       "change": {
-        "week": 3.24,
-        "month": -2.55,
-        "year": 5.85
+        "week": 2.75,
+        "month": -0.7,
+        "year": 6.44
       },
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Yahoo"
     },
     "dow": {
@@ -162,13 +162,13 @@
       "src": "Yahoo"
     },
     "stoxx": {
-      "price": "6.221 Pkt.",
+      "price": "6.202 Pkt.",
       "change": {
-        "week": 3.43,
-        "month": -0.71,
-        "year": 8.8
+        "week": 1.84,
+        "month": -0.48,
+        "year": 8.45
       },
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Yahoo"
     },
     "ftse": {
@@ -182,13 +182,13 @@
       "src": "Yahoo"
     },
     "nikkei": {
-      "price": "61.610 Pkt.",
+      "price": "59.945 Pkt.",
       "change": {
-        "week": 7.15,
-        "month": -2.33,
-        "year": 20.74
+        "week": 2.1,
+        "month": -3.61,
+        "year": 17.47
       },
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Yahoo"
     },
     "adidas": {
@@ -862,13 +862,13 @@
       "src": "Yahoo"
     },
     "nestle": {
-      "price": "87,27 CHF",
+      "price": "88,34 CHF",
       "change": {
-        "week": -0.43,
-        "month": 1.59,
-        "year": 10.09
+        "week": 1.14,
+        "month": 1.27,
+        "year": 11.44
       },
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Yahoo"
     },
     "novartis": {

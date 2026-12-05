@@ -1,322 +1,330 @@
 {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T08:45:46.074465+01:00",
-  "updatedAtLabel": "04.12.2026, 08:45 Uhr",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T08:25:51.574241+01:00",
+  "updatedAtLabel": "05.12.2026, 08:25 Uhr",
   "ai": false,
   "topStories": [
     {
-      "cat": "wirtschaft",
-      "src": "faz",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/finanzministerium-plant-offenbar-kfz-steuer-fuer-e-autos-ab-2031-accg-201743620.html",
-      "headline": "Medienbericht: Finanzministerium plant offenbar Kfz-Steuer für E-Autos ab 2031",
-      "takeaway": "Aktuell sind reine Elektrofahrzeuge von der Kfz-Steuer befreit. Das soll sich bald wohl durch eine umfassende ⁠Reform ändern.",
-      "topic": "Finanzministerium",
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "takeaway": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he …",
+      "topic": "Jensen",
       "tags": [
-        "Finanzministerium",
-        "Medienbericht",
-        "Kfz-Steuer",
-        "E-Autos"
-      ],
-      "sources": [
-        {
-          "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/finanzministerium-plant-offenbar-kfz-steuer-fuer-e-autos-ab-2031-accg-201743620.html"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Bericht-Finanzministerium-plant-Kfz-Steuer-fuer-E-Autos-ab-2031-id31609051.html"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/elektroautos-finanzministerium-plant-kfz-steuer-fuer-e-autos-ab-2031/100275001.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
-      "headline": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
-      "takeaway": "Die Briten kaufen mehr als ein Drittel aller europäischen Elektroautos. Ab 1. Januar wären auf diese Exporte zehn Prozent Zoll fällig. Die EU will das verhindern.",
-      "topic": "EU-Kommission",
-      "tags": [
-        "EU-Kommission",
-        "Brexit-Zölle",
-        "E-Autos",
-        "Zölle"
-      ],
-      "sources": [
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/EU-Kommission-stemmt-sich-gegen-Zoelle-auf-E-Autos-in-Grossbritannien-id31608976.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
-      "headline": "Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung",
-      "takeaway": "Der Nvidia-Chef wird vor dem US-Senat gegrillt – und macht keine gute Figur. Seine demonstrative Ahnungslosigkeit nervt Republikaner wie Demokraten, bis einer fragt: »Glauben Sie auch, Elvis lebt …",
-      "topic": "Senatsanhörung",
-      "tags": [
-        "Senatsanhörung",
         "Jensen",
-        "Nvidia",
+        "Trump",
+        "Huang",
+        "flip-flopping"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "headline": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "takeaway": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "topic": "Unbelievable",
+      "tags": [
+        "Unbelievable",
+        "Jensen",
+        "Senate",
         "Huang"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss"
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
         },
         {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-diesen-steuervorteil-bietet-das-altersvorsorgedepot-wirklich/100268247.html",
-      "headline": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich",
-      "takeaway": "Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält.",
-      "topic": "Altersvorsorgedepot",
-      "tags": [
-        "Altersvorsorgedepot",
-        "Nachgerechnet",
-        "Steuervorteil",
-        "Geldanlage"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-diesen-steuervorteil-bietet-das-altersvorsorgedepot-wirklich/100268247.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-das-muessen-sie-beim-hausverkauf-mit-solaranlage-beachten/100271538.html",
-      "headline": "Immobilien: So beeinflusst die Solaranlage den Preis beim Hausverkauf",
-      "takeaway": "Wer ein Haus mit Photovoltaik-Anlage veräußert, muss deren Wert ermitteln und mit dem Käufer einige wichtige Punkte im Kaufvertrag festhalten. Experten erklären, worauf es ankommt.",
-      "topic": "Solaranlage",
-      "tags": [
-        "Solaranlage",
-        "Hausverkauf",
-        "Immobilien",
-        "Preis"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-das-muessen-sie-beim-hausverkauf-mit-solaranlage-beachten/100271538.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Bankenverband warnt: KI macht Online-Betrüger schneller und gefährlicher",
-      "takeaway": "Mehr als ein Drittel der Befragten hatte in den vergangenen ein bis zwei Jahren mit Online-Betrug zu tun. Der Bankenverband warnt vor einer neuen Dynamik durch KI – was das für Verbraucher bedeutet. …",
-      "topic": "Online-Betrüger",
-      "tags": [
-        "Online-Betrüger",
-        "Bankenverband",
-        "gefährlicher",
-        "schneller"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/energie/energiepreise-was-bei-gas-strom-und-sprit-jetzt-zu-tun-ist/100274879.html",
-      "headline": "Gas, Strom, Sprit: Wie Sie Energiepreisschocks trotzen können",
-      "takeaway": "Die Preise für Gas, Strom und Treibstoffe engen den Spielraum privater Verbraucher ein. Was erwartet sie in den nächsten Monaten? Und wie können sie sich wappnen?",
-      "topic": "Energiepreisschocks",
-      "tags": [
-        "Energiepreisschocks",
-        "Strom",
-        "Sprit",
-        "Gas"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/energie/energiepreise-was-bei-gas-strom-und-sprit-jetzt-zu-tun-ist/100274879.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-faellt-bitcoin-unter-50.000-dollar-krypto-crash-beschleunigt-sich/100274813.html",
-      "headline": "Bitcoin-Kurs: Fällt der Bitcoin unter 50.000 Dollar? Der Krypto-Ausverkauf beschleunigt sich",
-      "takeaway": "Neue KI-Modelle könnten die Sicherheit von Kryptowährungen aushebeln. Anleger sind alarmiert, der Bitcoin sinkt dramatisch. Wieso der Kurs weiter fallen könnte.",
-      "topic": "Krypto-Ausverkauf",
-      "tags": [
-        "Krypto-Ausverkauf",
-        "Bitcoin-Kurs",
-        "Bitcoin",
-        "Fällt"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-faellt-bitcoin-unter-50.000-dollar-krypto-crash-beschleunigt-sich/100274813.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html",
-      "headline": "Luftfahrt: EU genehmigt Milliardenhilfe für synthetisches Kerosin",
-      "takeaway": "Kerosin lässt sich aus Wasserstoff und CO2 herstellen. Anlagen dafür sollen mit Finanzierungshilfen aus Deutschland, Luxemburg und Österreich entstehen. ( Luftfahrt , Politik )",
-      "topic": "Milliardenhilfe",
-      "tags": [
-        "Milliardenhilfe",
-        "Luftfahrt",
-        "Kerosin",
-        "synthetisches"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-elon-musk-verspricht-weltweite-autonomie-fuer-teslas-bis-2027-a-138e1c02-d9af-4883-a500-94fe155f25c6#ref=rss",
-      "headline": "Tesla: Elon Musk verspricht weltweite Autonomie für Teslas bis 2027",
-      "takeaway": "Der Techmilliardär ist bekannt für seine ambitionierten Vorhersagen – die oft nicht eingehalten werden. Eine Einschränkung gab Elon Musk seiner Aussage daher auch gleich mit. Zur Fusion mit SpaceX …",
-      "topic": "Autonomie",
-      "tags": [
-        "Autonomie",
-        "Teslas",
-        "Tesla",
-        "Elon"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-elon-musk-verspricht-weltweite-autonomie-fuer-teslas-bis-2027-a-138e1c02-d9af-4883-a500-94fe155f25c6#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck",
-      "takeaway": "Nvidia-Chef Jensen Huang bekommt im US-Senat überaus kritische Fragen gestellt – und macht dabei keine gute Figur. Selbst US-Präsident Donald Trump rückt nun etwas von ihm ab. weiterlesen auf t3n.de",
-      "topic": "Chip-Kundin",
-      "tags": [
-        "Chip-Kundin",
-        "Nvidia-Chef",
-        "US-Senat",
-        "Affäre"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html",
-      "headline": "Internet der Dinge: Vodafone testet reduziertes 5G Redcap für intelligente Stromzähler",
-      "takeaway": "Gemeinsam mit Smart-Meter-Herstellern erprobt Vodafone die stromsparende 5G-Variante Redcap. Doch für den Einsatz tief in Zählerkästen und Kellern gibt es physikalische Nachteile. ( Vodafone  …",
-      "topic": "Stromzähler",
-      "tags": [
-        "Stromzähler",
-        "Internet",
-        "Vodafone",
-        "Redcap"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/disney-plus-discounts/",
-      "headline": "Disney Plus Discount Codes: 52% Off December 2026",
-      "takeaway": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "topic": "Discount",
-      "tags": [
-        "Discount",
-        "December",
-        "Disney",
-        "Codes"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/disney-plus-discounts/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/surfshark-coupon/",
-      "headline": "Surfshark Promo Codes: 87% Off | December 2026",
-      "takeaway": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "topic": "Surfshark",
-      "tags": [
-        "Surfshark",
-        "December",
-        "Promo",
-        "Codes"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/surfshark-coupon/"
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "headline": "T. Rowe Price raises $880M for late-stage startups",
-      "takeaway": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "topic": "Price",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "headline": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "takeaway": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "topic": "Jensen",
       "tags": [
-        "Price",
-        "Rowe",
-        "late-stage",
-        "startups"
+        "Jensen",
+        "Nvidia",
+        "Huang",
+        "testimony"
       ],
       "sources": [
         {
           "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        },
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768#ref=rss",
+      "headline": "Davos: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
+      "takeaway": "Christine Lagarde war schon französische Wirtschafts- und Finanzministerin, IWF-Chefin und EZB-Präsidentin. Nächster Job: die Leitung des Weltwirtschaftsforums in Davos.",
+      "topic": "Weltwirtschaftsforum",
+      "tags": [
+        "Weltwirtschaftsforum",
+        "Präsidentin",
+        "Christine",
+        "Lagarde"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768#ref=rss"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/europa/christine-lagarde-weltwirtschaftsforum-kuert-ezb-chefin-zur-neuen-vorsitzenden-a-f0317e6c-8552-4968-bbb2-915cf9ded5fc#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+      "headline": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+      "takeaway": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später …",
+      "topic": "Stromautobahn",
+      "tags": [
+        "Stromautobahn",
+        "Nord-Süd-",
+        "Ultranet",
+        "Betrieb"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html"
+        },
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/porsche-vertriebsvorstand-matthias-becker-muss-sportwagenhersteller-verlassen-a-a5514f98-a04f-4321-93de-0d4c18c8529f#ref=rss",
+      "headline": "Porsche: Vertriebsvorstand Matthias Becker muss Sportwagenhersteller verlassen",
+      "takeaway": "Porsche baut seine Führung weiter um: Vertriebschef Matthias Becker muss gehen. Der Sportwagenhersteller leidet derzeit massiv unter ‌dem Einbruch im Chinageschäft.",
+      "topic": "Sportwagenhersteller",
+      "tags": [
+        "Sportwagenhersteller",
+        "Vertriebsvorstand",
+        "Matthias",
+        "Porsche"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/porsche-vertriebsvorstand-matthias-becker-muss-sportwagenhersteller-verlassen-a-a5514f98-a04f-4321-93de-0d4c18c8529f#ref=rss"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/porsche-vertriebsvorstand-matthias-becker-muss-gehen-a-b57d973b-01b6-4b33-9e04-5f1c463f4745#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/usa-un-botschafter-waltz-wird-pressesprecher-im-weissen-haus/29669594.html",
+      "headline": "+++ USA unter Trump +++: UN-Botschafter Waltz wird Pressesprecher im Weißen Haus",
+      "takeaway": "Supreme Court lehnt Einspruch gegen Militärhinrichtung ab +++ Trumps Krach um Kennedy Center: Gericht macht Weg für Schließung frei +++ Der Newsblog.",
+      "topic": "UN-Botschafter",
+      "tags": [
+        "UN-Botschafter",
+        "Pressesprecher",
+        "Weißen",
+        "Trump"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/usa-un-botschafter-waltz-wird-pressesprecher-im-weissen-haus/29669594.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "heise",
+      "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "headline": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "takeaway": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "topic": "OpenProject",
+      "tags": [
+        "OpenProject",
+        "Confluence",
+        "BlueSpice",
+        "Bund"
+      ],
+      "sources": [
+        {
+          "src": "heise",
+          "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/sparkasse-google-pay-android-einrichten-1776470/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Sparkasse bei Google Pay: So zahlst du jetzt mit Android",
+      "takeaway": "Für viele ist die kontaktlose Zahlung mit Google Pay längst Standard. Sparkassen-Kund:innen mussten bisher noch immer einen umständlichen Umweg gehen, um im Laden damit zu bezahlen. Das soll sich …",
+      "topic": "Sparkasse",
+      "tags": [
+        "Sparkasse",
+        "Android",
+        "Google",
+        "Pay"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/sparkasse-google-pay-android-einrichten-1776470/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+      "headline": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 42.000 Dollar",
+      "takeaway": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr. Eines der wichtigsten Verkaufsargumente für den Bitcoin steht infrage – zu Recht?",
+      "topic": "Kryptowährung",
+      "tags": [
+        "Kryptowährung",
+        "Kryptomarkt",
+        "Bitcoin",
+        "Panik"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html",
+      "headline": "Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe",
+      "takeaway": "Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. ( Militär , Fallout )",
+      "topic": "Atomwaffentests",
+      "tags": [
+        "Atomwaffentests",
+        "Plutoniumspuren",
+        "Datierungshilfe",
+        "Gewässern"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html",
+      "headline": "Zu dunkel, zu pixelig, zu unergonomisch: Technik zum Abgewöhnen",
+      "takeaway": "Vom Tamagotchi bis zur Magic Mouse: Über sinnlose Technik, die es zum Glück nicht mehr oder leider immer noch gibt. Von Andrea Maurer ( Technik/Hardware , Blu-ray )",
+      "topic": "Abgewöhnen",
+      "tags": [
+        "Abgewöhnen",
+        "Technik",
+        "unergonomisch",
+        "pixelig"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "takeaway": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach …",
+      "topic": "Chamberlain",
+      "tags": [
+        "Chamberlain",
+        "permanent",
+        "license",
+        "giving"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "headline": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "takeaway": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "topic": "China",
+      "tags": [
+        "China",
+        "technology",
+        "emissions",
+        "exporter"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+      "headline": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+      "takeaway": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
+      "topic": "Granny",
+      "tags": [
+        "Granny",
+        "funflation",
+        "economy",
+        "hottest"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
         }
       ]
     }
