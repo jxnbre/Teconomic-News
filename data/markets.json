@@ -1,70 +1,64 @@
 {
-  "updatedAt": "2026-12-05T18:01:46.309276+01:00",
-  "updatedAtLabel": "05.12.2026, 18:01 Uhr",
+  "updatedAt": "2026-12-06T00:02:25.870041+01:00",
+  "updatedAtLabel": "06.12.2026, 00:02 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
-    "fresh": 86,
-    "stale": [
-      "fmc"
-    ],
+    "fresh": 87,
+    "stale": [],
     "missing": [],
     "hint": "",
-    "errors": [
-      "Yahoo (gebündelt): HTTPError: HTTP Error 429: Too Many Requests",
-      "Yahoo FME.DE: HTTPError: HTTP Error 429: Too Many Requests",
-      "Stooq liefert eine Webseite statt Kursdaten (Sperre oder Captcha)"
-    ]
+    "errors": []
   },
   "quotes": {
     "btc": {
-      "price": "40.015 €",
+      "price": "39.521 €",
       "change": {
-        "week": -26.87,
-        "month": -31.21,
-        "year": -47.8
+        "week": -27.78,
+        "month": -32.06,
+        "year": -48.45
       },
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.211,59 €",
+      "price": "1.219,46 €",
       "change": {
-        "week": -20.74,
-        "month": -24.48,
-        "year": -53.28
+        "week": -20.23,
+        "month": -23.99,
+        "year": -52.98
       },
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "51,32 €",
+      "price": "51,87 €",
       "change": {
-        "week": -22.94,
-        "month": -19.46,
-        "year": -55.15
+        "week": -22.12,
+        "month": -18.6,
+        "year": -54.67
       },
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,6710 €",
+      "price": "0,6729 €",
       "change": {
-        "week": -22.49,
-        "month": -19.05,
-        "year": -61.6
+        "week": -22.27,
+        "month": -18.81,
+        "year": -61.49
       },
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "389,24 €",
+      "price": "390,71 €",
       "change": {
-        "week": -23.56,
-        "month": -26.21,
-        "year": -48.71
+        "week": -23.27,
+        "month": -25.93,
+        "year": -48.51
       },
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "eurusd": {
@@ -373,6 +367,16 @@
         "week": 0.28,
         "month": 2.66,
         "year": 11.26
+      },
+      "asOf": "2026-12-04",
+      "src": "Yahoo"
+    },
+    "fmc": {
+      "price": "38,09 €",
+      "change": {
+        "week": -0.47,
+        "month": -10.0,
+        "year": -5.01
       },
       "asOf": "2026-12-04",
       "src": "Yahoo"
@@ -876,17 +880,6 @@
       },
       "asOf": "2026-12-04",
       "src": "Yahoo"
-    },
-    "fmc": {
-      "price": "37,29 €",
-      "change": {
-        "week": -3.09,
-        "month": -8.87,
-        "year": -7.01
-      },
-      "asOf": "2026-12-03",
-      "src": "Yahoo",
-      "stale": true
     }
   }
 }
