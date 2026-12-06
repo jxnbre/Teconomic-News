@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T14:12:28.272321+01:00",
-  "updatedAtLabel": "06.12.2026, 14:12 Uhr",
+  "updatedAt": "2026-12-06T22:45:28.450959+01:00",
+  "updatedAtLabel": "06.12.2026, 22:45 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -12,51 +12,41 @@
   },
   "quotes": {
     "btc": {
-      "price": "43.068 €",
+      "price": "43.020 €",
       "change": {
-        "week": -21.58,
-        "month": -27.29,
-        "year": -43.81
+        "week": -21.67,
+        "month": -27.38,
+        "year": -43.87
       },
       "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.322,46 €",
+      "price": "1.331,44 €",
       "change": {
-        "week": -13.6,
-        "month": -20.53,
-        "year": -49.3
+        "week": -13.01,
+        "month": -19.99,
+        "year": -48.96
       },
       "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "56,75 €",
+      "price": "57,08 €",
       "change": {
-        "week": -14.9,
-        "month": -13.95,
-        "year": -50.04
+        "week": -14.42,
+        "month": -13.46,
+        "year": -49.76
       },
       "asOf": "2026-12-06",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,7201 €",
+      "price": "0,7165 €",
       "change": {
-        "week": -17.4,
-        "month": -18.5,
-        "year": -58.74
-      },
-      "asOf": "2026-12-06",
-      "src": "CoinGecko"
-    },
-    "bnb": {
-      "price": "421,38 €",
-      "change": {
-        "week": -19.08,
-        "month": -22.11,
-        "year": -44.91
+        "week": -17.81,
+        "month": -18.9,
+        "year": -58.94
       },
       "asOf": "2026-12-06",
       "src": "CoinGecko"
@@ -879,6 +869,16 @@
         "year": 24.72
       },
       "asOf": "2026-12-04",
+      "src": "Yahoo"
+    },
+    "bnb": {
+      "price": "426,64 €",
+      "change": {
+        "week": -18.02,
+        "month": -21.08,
+        "year": -44.22
+      },
+      "asOf": "2026-12-06",
       "src": "Yahoo"
     }
   }
