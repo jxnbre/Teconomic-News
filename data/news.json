@@ -1,342 +1,368 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-06T14:12:47.600313+01:00",
-  "updatedAtLabel": "06.12.2026, 14:12 Uhr",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T16:00:41.621256+01:00",
+  "updatedAtLabel": "07.12.2026, 16:00 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "headline": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "takeaway": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten …",
-      "topic": "Mercedes-Benz",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-spacex-fusion-elon-musk-aktien",
+      "headline": "Elon Musk: Fusion von Tesla und SpaceX ist vorerst gescheitert",
+      "takeaway": "Aus der größten Fusion zweier Konzerne wird vorerst nichts: Elon Musks Unternehmen SpaceX und Tesla konnten sich unter anderem wegen Bewertungsfragen nicht einigen.",
+      "topic": "Fusion",
       "tags": [
-        "Mercedes-Benz",
-        "Werke",
-        "deutschen",
-        "erhalten"
+        "Fusion",
+        "SpaceX",
+        "Tesla",
+        "Elon"
       ],
       "sources": [
         {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
-        },
-        {
           "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/mercedes-benz-will-alle-werke-in-deutschland-erhalten"
+          "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-spacex-fusion-elon-musk-aktien"
         },
         {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Mercedes-Benz-will-alle-deutschen-Werke-erhalten-Mitarbeiter-muessen-mehr-arbeiten-id31614256.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/tesla-spacex-fusion-gescheitert-1777301/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         },
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/werke-bleiben-erhalten-mercedes-benz-kippt-35-stunden-woche-2612-216054.html"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/technologie/digitale-welt/musk-konzerne-tesla-fusion-mit-spacex-vorerst-gescheitert/100275697.html"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Weihnachtsgeschaeft-laeuft-nicht-richtig-an-id31615549.html",
-      "headline": "Händler bisher unzufrieden: Weihnachtsgeschäft läuft nicht richtig an",
-      "takeaway": "Für viele Unternehmen ist das Weihnachtsgeschäft die wichtigste Zeit des Jahres. Doch bisher ist die Kauflaune der Deutschen nicht so hoch, nur Schmuck und Bücher gehen gut über die Ladentheke. …",
-      "topic": "Weihnachtsgeschäft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
+      "headline": "Tesla und SpaceX beenden Fusionsgespräche",
+      "takeaway": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
+      "topic": "Fusionsgespräche",
       "tags": [
-        "Weihnachtsgeschäft",
-        "Händler",
-        "unzufrieden",
-        "richtig"
+        "Fusionsgespräche",
+        "SpaceX",
+        "Tesla",
+        "beenden"
       ],
       "sources": [
         {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Weihnachtsgeschaeft-laeuft-nicht-richtig-an-id31615549.html"
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
         },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/handel/weihnachtsgeschaeft-mehrheit-der-haendler-laut-hde-unzufrieden/100275433.html"
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss"
+        },
+        {
+          "src": "heise",
+          "url": "https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/tech/tesla-und-spacex-fusion-vorerst-an-bewertungsfragen-gescheitert-a-c9c89435-f760-4c46-8f79-f571629b0259#ref=rss"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "takeaway": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of …",
-      "topic": "Anthropic",
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "takeaway": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "topic": "SpaceX",
       "tags": [
-        "Anthropic",
-        "OpenAI",
-        "cryptography",
-        "weaknesses"
+        "SpaceX",
+        "Tesla",
+        "terminate",
+        "valuation"
       ],
       "sources": [
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
         },
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/openai-und-anthropic-finden-sicherheitsluecken-im-internet-a-42aa2325-0b49-47dd-a4cc-fe6777644b7b#ref=rss"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+      "headline": "New York Times to acquire film review platform Letterboxd",
+      "takeaway": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+      "topic": "Letterboxd",
+      "tags": [
+        "Letterboxd",
+        "Times",
+        "York",
+        "platform"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
+        },
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+        },
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
+      "headline": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
+      "takeaway": "Ab heute können Bahnreisende auch auf Plattformen der Deutschen Bahn Tickets von FlixTrain kaufen. Außerdem lassen sich Verbindungen beider Anbieter künftig miteinander kombinieren.",
+      "topic": "FlixTrain-Tickets",
+      "tags": [
+        "FlixTrain-Tickets",
+        "Deutschen",
+        "Bahn",
+        "buchbar"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html"
+        },
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Flixtrain-Tickets-jetzt-auch-bei-der-DB-buchbar-id31616753.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss",
-      "headline": "Nvidia verzögert Quartalsbericht nach Affären von Jensen Huang",
-      "takeaway": "Der Chipkonzern Nvidia legt den Bericht über das vergangene Quartal später vor als geplant. Zuvor solle die Wirksamkeit interner Kontrollen geprüft werden, genauso wie die Einhaltung von US-Regeln …",
-      "topic": "Quartalsbericht",
+      "url": "https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal-a-12da3bf0-4a96-4837-8330-0bab7c092a52#ref=rss",
+      "headline": "Flixtrain-Tickets gibt es jetzt auch in Bahn-Portal",
+      "takeaway": "Mit günstigen Preisen und ordentlichen Zügen macht Flixtrain der Deutschen Bahn zunehmend Kunden abspenstig. Ab heute sind die Tickets dafür über das Bahn-Portal zu kaufen.",
+      "topic": "Flixtrain-Tickets",
       "tags": [
-        "Quartalsbericht",
-        "Affären",
-        "Nvidia",
-        "Jensen"
+        "Flixtrain-Tickets",
+        "Bahn-Portal"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal-a-12da3bf0-4a96-4837-8330-0bab7c092a52#ref=rss"
         },
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/nvidia-muss-nach-affaere-um-ceo-jensen-huang-quartalsbericht-verschieben-a-f2692415-0154-49f0-a6a5-fd925d07c5fc#ref=rss"
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/flixtrain-tickets-gibt-es-jetzt-auch-im-bahn-portal-a-7a4c4b27-c1f7-47b9-b33c-70f8310fe19c#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-aktuell-soll-ich-jetzt-meine-bitcoins-verkaufen/100275300.html",
-      "headline": "Bitcoin-Kurs: Soll ich jetzt meine Bitcoins verkaufen?",
-      "takeaway": "Der Crash am Kryptomarkt setzt sich radikal fort. Am Sonntag liegt der Bitcoin bei gerade einmal 46.000 Dollar. Wie sich Anleger jetzt positionieren können.",
-      "topic": "Bitcoin-Kurs",
+      "src": "faz",
+      "url": "https://www.faz.net/aktuell/wirtschaft/verwaltungsgericht-urteilt-gegen-verhaltenskodex-sachverstaendigenrat-ueberschreitet-befugnisse-201752037.html",
+      "headline": "Wirtschaftsweise: Der Sachverständigenrat überschreitet seine Befugnis",
+      "takeaway": "Der Verhaltenskodex der Wirtschaftsweisen eröffnet die Möglichkeit, dass die Mehrheit Beiträge unliebsamer Ratsmitglieder entwertet. Rechtens ist das nicht, wertet das Verwaltungsgericht Wiesbaden.",
+      "topic": "Sachverständigenrat",
       "tags": [
-        "Bitcoin-Kurs",
-        "Bitcoins",
-        "verkaufen",
-        "meine"
+        "Sachverständigenrat",
+        "Wirtschaftsweise",
+        "Befugnis",
+        "überschreitet"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-aktuell-soll-ich-jetzt-meine-bitcoins-verkaufen/100275300.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-wollen-zuegiger-quantensicher-werden/100275362.html",
-      "headline": "Künstliche Intelligenz: OpenAI und Anthropic wollen zügiger quantensicher werden",
-      "takeaway": "Bis Mitte des neuen Jahres werden die Sicherheitsvorkehrungen der KI-Entwickler verschärft. Zuvor hatten Forscher Schwächen in der Verschlüsselung gefunden.",
-      "topic": "Intelligenz",
-      "tags": [
-        "Intelligenz",
-        "Künstliche",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-wollen-zuegiger-quantensicher-werden/100275362.html"
+          "src": "faz",
+          "url": "https://www.faz.net/aktuell/wirtschaft/verwaltungsgericht-urteilt-gegen-verhaltenskodex-sachverstaendigenrat-ueberschreitet-befugnisse-201752037.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/forschung-innovation/gewalt-macht-hilfe-schwer-zwei-ebola-helfer-der-who-im-kongo-getoetet/100275443.html",
-      "headline": "Gewalt macht Hilfe schwer: Zwei Ebola-Helfer der WHO im Kongo getötet",
-      "takeaway": "Die Weltgesundheitsorganisation hat viele Helfer im Einsatz, um den Ebola-Ausbruch in der Demokratischen Republik Kongo zu stoppen. Doch diese sind selbst in höchster Gefahr.",
-      "topic": "Ebola-Helfer",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
+      "headline": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
+      "takeaway": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
+      "topic": "Ukraine-Krieg",
       "tags": [
-        "Ebola-Helfer",
-        "Gewalt",
-        "Hilfe",
-        "Kongo"
+        "Ukraine-Krieg",
+        "Russland",
+        "Ukraine",
+        "Zielen"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/gewalt-macht-hilfe-schwer-zwei-ebola-helfer-der-who-im-kongo-getoetet/100275443.html"
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/patentstreit-mit-philips-anker-muss-qi-ladegeraete-zurueckrufen-2612-216059.html",
-      "headline": "Patentstreit mit Philips: Anker muss Qi-Ladegeräte zurückrufen",
-      "takeaway": "Ein Gericht hat Anker den Verkauf mehrerer kabelloser Ladegeräte untersagt. Philips hatte wegen eines Patents zum Qi-Handshake geklagt. ( Anker , Philips )",
-      "topic": "Qi-Ladegeräte",
+      "url": "https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html",
+      "headline": "IT Thinks!: In diesem Spiel bauen wir einen Grafikchip",
+      "takeaway": "Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. ( Spiele , Grafikkarten )",
+      "topic": "Grafikchip",
       "tags": [
-        "Qi-Ladegeräte",
-        "Patentstreit",
-        "Philips",
-        "Anker"
+        "Grafikchip",
+        "Thinks",
+        "Spiel",
+        "diesem"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/patentstreit-mit-philips-anker-muss-qi-ladegeraete-zurueckrufen-2612-216059.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/weihnachtsgeschaeft-warum-der-checkout-schon-auf-der-produktseite-beginnt-1769284/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Weihnachtsgeschäft: Warum der Checkout schon auf der Produktseite beginnt",
-      "takeaway": "Eine PayPal-Studie zeigt, dass 67 Prozent der deutschen Befragten einen Online-Kauf abgebrochen haben, wenn ihre bevorzugte nicht verfügbar war und worauf sich Händler:innen vorbereiten sollten  …",
-      "topic": "Weihnachtsgeschäft",
-      "tags": [
-        "Weihnachtsgeschäft",
-        "Produktseite",
-        "Checkout",
-        "beginnt"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/weihnachtsgeschaeft-warum-der-checkout-schon-auf-der-produktseite-beginnt-1769284/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/iarc-cannabisrauchen-wahrscheinlich-krebserregend-2612-216053.html",
-      "headline": "IARC: Cannabisrauchen wahrscheinlich krebserregend",
-      "takeaway": "Die Internationale Agentur für Krebsforschung stuft Cannabisrauchen als wahrscheinlich krebserregend ein. ( Medizin , Studien )",
-      "topic": "Cannabisrauchen",
-      "tags": [
-        "Cannabisrauchen",
-        "IARC",
-        "wahrscheinlich",
-        "krebserregend"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/iarc-cannabisrauchen-wahrscheinlich-krebserregend-2612-216053.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/finanzen/geldanlage/nyse-und-nasdaq-starten-naechtlichen-handel-a-48127b96-1527-4068-9fa1-5064a2e79847#ref=rss",
-      "headline": "NYSE und Nasdaq starten nächtlichen Handel",
-      "takeaway": "An den wichtigsten Börsen der Wall Street wird künftig beinahe rund um die Uhr gehandelt. Nasdaq-Chefin Adena Friedman und ihre Kollegin Lynn Martin von der NYSE reagieren damit auf internationale …",
-      "topic": "Nasdaq",
-      "tags": [
-        "Nasdaq",
-        "Handel",
-        "NYSE",
-        "nächtlichen"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/finanzen/geldanlage/nyse-und-nasdaq-starten-naechtlichen-handel-a-48127b96-1527-4068-9fa1-5064a2e79847#ref=rss"
+          "url": "https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "arstechnica",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "headline": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "takeaway": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "topic": "Steam",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "headline": "A love letter to arcades: How I helped make Arcade Dreams",
+      "takeaway": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+      "topic": "Arcade",
       "tags": [
-        "Steam",
-        "Next",
-        "Fest",
-        "developers"
+        "Arcade",
+        "Dreams",
+        "arcades",
+        "letter"
       ],
       "sources": [
         {
           "src": "arstechnica",
-          "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971#ref=rss",
-      "headline": "Verhaltene Umsätze vor dem zweiten Advent: Händler attestieren Weihnachtsgeschäft ‌»Startschwierigkeiten«",
-      "takeaway": "Recht leere Geschäfte und mehrheitlich unzufriedene Händler: Auch in der Woche vor dem zweiten Advent war die Kauflust der Deutschen einer Umfrage zufolge gedämpft. Am besten lief es noch für die …",
-      "topic": "Startschwierigkeiten",
-      "tags": [
-        "Startschwierigkeiten",
-        "Weihnachtsgeschäft",
-        "Verhaltene",
-        "Umsätze"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/",
-      "headline": "Der KI-Riemann-Beweis ist \"ein Moment enormer historischer Signifikanz\", aber Menschen müssen ihn verstehen",
-      "takeaway": "Das Clay Mathematics Institute stuft den formal verifizierten Riemann-Beweis von Anthropic-Forscher Levent Alpöge als historisch ein – verweigert aber vorerst den Millionenpreis. Korrektheit allein …",
-      "topic": "KI-Riemann-Beweis",
-      "tags": [
-        "KI-Riemann-Beweis",
-        "Signifikanz",
-        "Menschen",
-        "Moment"
-      ],
-      "sources": [
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/"
+          "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/napoleon-brief-ki-entschluesselt-geheimcode-1766406/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Napoleon-Geheimcode geknackt: KI entschlüsselt verschollene Botschaft",
-      "takeaway": "Eine KI hat einen verschlüsselten Brief von Napoleon Bonaparte nach 217 Jahren geknackt. Ein Entwickler ließ GPT-6 Astra sechs Stunden lang rechnen. So ging das Model von OpenAI vor. weiterlesen auf …",
-      "topic": "Napoleon-Geheimcode",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "headline": "DoorDash data breach leaks over 273M users’ addresses",
+      "takeaway": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "topic": "DoorDash",
       "tags": [
-        "Napoleon-Geheimcode",
-        "Botschaft",
-        "entschlüsselt",
-        "verschollene"
+        "DoorDash",
+        "addresses",
+        "breach",
+        "leaks"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/napoleon-brief-ki-entschluesselt-geheimcode-1766406/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "netzpolitik",
+      "url": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/",
+      "headline": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
+      "takeaway": "Nach den Vorwürfen von Collien Fernandes an ihren Ex-Mann im Frühjahr haben mehr Menschen Beratung gesucht. Auch Männer sind von digitaler sexualisierter Gewalt betroffen. Täterschaft wird nur …",
+      "topic": "Täterinnen",
+      "tags": [
+        "Täterinnen",
+        "Digitale",
+        "Gewalt",
+        "Frauen"
+      ],
+      "sources": [
+        {
+          "src": "netzpolitik",
+          "url": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "takeaway": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "topic": "Tidal",
+      "tags": [
+        "Tidal",
+        "getting",
+        "million",
+        "nobody"
+      ],
+      "sources": [
+        {
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "headline": "LG’s battery business resumes partial production after cyberattack",
+      "takeaway": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "topic": "cyberattack",
+      "tags": [
+        "cyberattack",
+        "production",
+        "business",
+        "battery"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html",
+      "headline": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom",
+      "takeaway": "VW hat 2026 schon mehr als 100.000 Elektroautos in Deutschland verkauft. Im November lag Mercedes jedoch nur knapp hinter den Wolfsburgern. ( Elektroauto , Tesla )",
+      "topic": "Zulassungsstatistik",
+      "tags": [
+        "Zulassungsstatistik",
+        "Elektroauto-Boom",
+        "Mercedes",
+        "profitiert"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Nvidia: Huang sagt vor dem Senat aus / Sicherheit: Das gefährlichste Tool des Internets",
-    "dateLabel": "Folge vom 04.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2259-nvidia-huang-sagt-vor-dem-senat-aus-sicherheit-das-gefahrlichste-tool-des-internets",
+    "title": "Das Ende der 35-Stunden-Woche ist erst der Anfang der Zumutungen",
+    "dateLabel": "Folge vom 07.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2260-das-ende-der-35-stunden-woche-ist-erst-der-anfang-der-zumutungen",
     "takeaways": [
-      "Der Nvidia-Chef muss sich drei Stunden von den Senatoren befragen lassen.",
-      "Er gibt sich unwissend, demütig – und schwingt sich dann zu einem Versprechen auf.",
-      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
+      "Bei Mercedes müssen sie künftig wieder mehr arbeiten.",
+      "Begrenzt sein soll das Ganze bis Ende 2031.",
+      "Darauf sollte man sich besser nicht verlassen."
     ]
   }
 }
