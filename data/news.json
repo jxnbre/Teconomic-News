@@ -1,368 +1,345 @@
 {
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T16:00:41.621256+01:00",
-  "updatedAtLabel": "07.12.2026, 16:00 Uhr",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T17:30:45.709542+01:00",
+  "updatedAtLabel": "08.12.2026, 17:30 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-spacex-fusion-elon-musk-aktien",
-      "headline": "Elon Musk: Fusion von Tesla und SpaceX ist vorerst gescheitert",
-      "takeaway": "Aus der größten Fusion zweier Konzerne wird vorerst nichts: Elon Musks Unternehmen SpaceX und Tesla konnten sich unter anderem wegen Bewertungsfragen nicht einigen.",
-      "topic": "Fusion",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss",
+      "headline": "Deutschland: Zahl der Insolvenzen steigt auf höchsten Stand seit 2012",
+      "takeaway": "Galeria ist nicht allein: Mehr als 26.000 Unternehmen mussten in diesem Jahr bereits Insolvenz anmelden. Besonders stark betroffen ist ein bestimmter Wirtschaftszweig.",
+      "topic": "Deutschland",
       "tags": [
-        "Fusion",
-        "SpaceX",
-        "Tesla",
-        "Elon"
+        "Deutschland",
+        "Insolvenzen",
+        "Stand",
+        "Zahl"
       ],
       "sources": [
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-spacex-fusion-elon-musk-aktien"
-        },
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/tesla-spacex-fusion-gescheitert-1777301/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/technologie/digitale-welt/musk-konzerne-tesla-fusion-mit-spacex-vorerst-gescheitert/100275697.html"
-        },
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
-      "headline": "Tesla und SpaceX beenden Fusionsgespräche",
-      "takeaway": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
-      "topic": "Fusionsgespräche",
-      "tags": [
-        "Fusionsgespräche",
-        "SpaceX",
-        "Tesla",
-        "beenden"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
-        },
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss"
         },
         {
-          "src": "heise",
-          "url": "https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/tesla-und-spacex-fusion-vorerst-an-bewertungsfragen-gescheitert-a-c9c89435-f760-4c46-8f79-f571629b0259#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "takeaway": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-      "topic": "SpaceX",
-      "tags": [
-        "SpaceX",
-        "Tesla",
-        "terminate",
-        "valuation"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-        },
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-        },
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-      "headline": "New York Times to acquire film review platform Letterboxd",
-      "takeaway": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
-      "topic": "Letterboxd",
-      "tags": [
-        "Letterboxd",
-        "Times",
-        "York",
-        "platform"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
-        },
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-        },
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
-      "headline": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
-      "takeaway": "Ab heute können Bahnreisende auch auf Plattformen der Deutschen Bahn Tickets von FlixTrain kaufen. Außerdem lassen sich Verbindungen beider Anbieter künftig miteinander kombinieren.",
-      "topic": "FlixTrain-Tickets",
-      "tags": [
-        "FlixTrain-Tickets",
-        "Deutschen",
-        "Bahn",
-        "buchbar"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html"
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/unternehmensinsolvenzen-deutschland-creditreform-2026-gxe"
         },
         {
           "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Flixtrain-Tickets-jetzt-auch-bei-der-DB-buchbar-id31616753.html"
+          "url": "https://www.n-tv.de/wirtschaft/Firmenpleiten-erreichen-hoechsten-Stand-seit-2012-id31622660.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal-a-12da3bf0-4a96-4837-8330-0bab7c092a52#ref=rss",
-      "headline": "Flixtrain-Tickets gibt es jetzt auch in Bahn-Portal",
-      "takeaway": "Mit günstigen Preisen und ordentlichen Zügen macht Flixtrain der Deutschen Bahn zunehmend Kunden abspenstig. Ab heute sind die Tickets dafür über das Bahn-Portal zu kaufen.",
-      "topic": "Flixtrain-Tickets",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss",
+      "headline": "Auto-Zulieferer Schaeffler will Arbeitszeit bei weniger Gehalt reduzieren",
+      "takeaway": "Schaeffler steckt tief in der Krise: Der bayerische Autozulieferer kündigte kürzlich an, Tausende Stellen abzubauen – vier deutsche Werke sollen geschlossen werden. Nun benennt der Konzernchef …",
+      "topic": "Auto-Zulieferer",
       "tags": [
-        "Flixtrain-Tickets",
-        "Bahn-Portal"
+        "Auto-Zulieferer",
+        "Arbeitszeit",
+        "Schaeffler",
+        "Gehalt"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal-a-12da3bf0-4a96-4837-8330-0bab7c092a52#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss"
         },
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/flixtrain-tickets-gibt-es-jetzt-auch-im-bahn-portal-a-7a4c4b27-c1f7-47b9-b33c-70f8310fe19c#ref=rss"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/auto/schaeffler-autozulieferer-will-arbeitszeit-reduzieren-bei-weniger-gehalt/100276117.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "faz",
-      "url": "https://www.faz.net/aktuell/wirtschaft/verwaltungsgericht-urteilt-gegen-verhaltenskodex-sachverstaendigenrat-ueberschreitet-befugnisse-201752037.html",
-      "headline": "Wirtschaftsweise: Der Sachverständigenrat überschreitet seine Befugnis",
-      "takeaway": "Der Verhaltenskodex der Wirtschaftsweisen eröffnet die Möglichkeit, dass die Mehrheit Beiträge unliebsamer Ratsmitglieder entwertet. Rechtens ist das nicht, wertet das Verwaltungsgericht Wiesbaden.",
-      "topic": "Sachverständigenrat",
+      "url": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html",
+      "headline": "Regierung in Sachsen-Anhalt: Nach der Wahl ist vor dem Haushalt",
+      "takeaway": "Ulrich Siegmund wird erster Ministerpräsident der AfD. Die Wirtschaft in Sachsen-Anhalt hofft auf Handlungsfähigkeit. Und ein ehemaliger CDU-Mann wird Siegmunds „Superminister“.",
+      "topic": "Sachsen-Anhalt",
       "tags": [
-        "Sachverständigenrat",
-        "Wirtschaftsweise",
-        "Befugnis",
-        "überschreitet"
+        "Sachsen-Anhalt",
+        "Regierung",
+        "Haushalt",
+        "Wahl"
       ],
       "sources": [
         {
           "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/verwaltungsgericht-urteilt-gegen-verhaltenskodex-sachverstaendigenrat-ueberschreitet-befugnisse-201752037.html"
+          "url": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/sachsen-anhalt-reaktionen-auf-die-wahl-von-ulrich-siegmund/100276062.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "takeaway": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "topic": "Microsoft",
+      "tags": [
+        "Microsoft",
+        "regulation",
+        "president",
+        "slipping"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+      "headline": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
+      "takeaway": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen …",
+      "topic": "Nvidia-Chef",
+      "tags": [
+        "Nvidia-Chef",
+        "Jensen",
+        "Huang",
+        "Druck"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html"
+        },
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Chefjurist-widerspricht-Jensen-Huang-in-wesentlichen-Punkten-id31621377.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "headline": "Social media to be banned for under-16s from May",
+      "takeaway": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "topic": "Social",
+      "tags": [
+        "Social",
+        "May",
+        "under-16s",
+        "banned"
+      ],
+      "sources": [
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
-      "headline": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
-      "takeaway": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
-      "topic": "Ukraine-Krieg",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
+      "headline": "+++ Geschäftszahlen +++: Thyssenkrupp legt operativ zu – Dividende soll gleich bleiben",
+      "takeaway": "Rüstungskonzern TKMS mit Zuwächsen +++ Dürr senkt Prognosen für 2026 und kappt Mittelfristziele +++ Thyssenkrupp-Werkstofftochter accelis legt zu +++ Der Newsblog.",
+      "topic": "Geschäftszahlen",
       "tags": [
-        "Ukraine-Krieg",
-        "Russland",
-        "Ukraine",
-        "Zielen"
+        "Geschäftszahlen",
+        "Thyssenkrupp",
+        "Dividende",
+        "operativ"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html"
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Auf-den-Wiesn-koennte-es-bald-auch-Bier-anderer-Brauereien-geben-id31624050.html",
+      "headline": "München konkretisiert Regeln: Auf den Wiesn könnte es bald auch Bier anderer Brauereien geben",
+      "takeaway": "Bislang schenken nur sechs Traditionsbrauereien auf dem Oktoberfest aus. Nun beschließt der Wirtschaftsausschuss der Stadt München konkrete Kriterien für zusätzliche Anbieter. Besonders ein …",
+      "topic": "Brauereien",
+      "tags": [
+        "Brauereien",
+        "München",
+        "Regeln",
+        "Wiesn"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Auf-den-Wiesn-koennte-es-bald-auch-Bier-anderer-Brauereien-geben-id31624050.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html",
-      "headline": "IT Thinks!: In diesem Spiel bauen wir einen Grafikchip",
-      "takeaway": "Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. ( Spiele , Grafikkarten )",
-      "topic": "Grafikchip",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+      "headline": "Instagram will alert parents when teens interact with likely sextortion scammers",
+      "takeaway": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents, too. The alerts are designed to let …",
+      "topic": "Instagram",
       "tags": [
-        "Grafikchip",
-        "Thinks",
-        "Spiel",
-        "diesem"
+        "Instagram",
+        "sextortion",
+        "interact",
+        "scammers"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-      "headline": "A love letter to arcades: How I helped make Arcade Dreams",
-      "takeaway": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
-      "topic": "Arcade",
-      "tags": [
-        "Arcade",
-        "Dreams",
-        "arcades",
-        "letter"
-      ],
-      "sources": [
-        {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "headline": "DoorDash data breach leaks over 273M users’ addresses",
-      "takeaway": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
-      "topic": "DoorDash",
-      "tags": [
-        "DoorDash",
-        "addresses",
-        "breach",
-        "leaks"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/",
-      "headline": "Digitale Gewalt: „Frauen sind auch Täterinnen“",
-      "takeaway": "Nach den Vorwürfen von Collien Fernandes an ihren Ex-Mann im Frühjahr haben mehr Menschen Beratung gesucht. Auch Männer sind von digitaler sexualisierter Gewalt betroffen. Täterschaft wird nur …",
-      "topic": "Täterinnen",
-      "tags": [
-        "Täterinnen",
-        "Digitale",
-        "Gewalt",
-        "Frauen"
-      ],
-      "sources": [
-        {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "takeaway": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "topic": "Tidal",
-      "tags": [
-        "Tidal",
-        "getting",
-        "million",
-        "nobody"
-      ],
-      "sources": [
-        {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "headline": "LG’s battery business resumes partial production after cyberattack",
-      "takeaway": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
-      "topic": "cyberattack",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "headline": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "takeaway": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "topic": "Nothing",
       "tags": [
-        "cyberattack",
-        "production",
-        "business",
-        "battery"
+        "Nothing",
+        "productivity",
+        "notetaking",
+        "earbuds"
       ],
       "sources": [
         {
           "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "headline": "Nori launches an AI agent to help families manage their everyday lives",
+      "takeaway": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "topic": "Nori",
+      "tags": [
+        "Nori",
+        "launches",
+        "families",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "techreview",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "headline": "Energy Systems for the Future",
+      "takeaway": "",
+      "topic": "Systems",
+      "tags": [
+        "Systems",
+        "Energy",
+        "Future"
+      ],
+      "sources": [
+        {
+          "src": "techreview",
+          "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html",
-      "headline": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom",
-      "takeaway": "VW hat 2026 schon mehr als 100.000 Elektroautos in Deutschland verkauft. Im November lag Mercedes jedoch nur knapp hinter den Wolfsburgern. ( Elektroauto , Tesla )",
-      "topic": "Zulassungsstatistik",
+      "url": "https://www.golem.de/news/eu-cloudregulierung-aws-und-azure-werden-erste-gatekeeper-2612-216147.html",
+      "headline": "EU-Cloudregulierung: AWS und Azure werden erste Gatekeeper",
+      "takeaway": "Amazon und Microsoft müssen ihre Clouddienste innerhalb von sechs Monaten an die Vorgaben des DMA anpassen. Amazon hat bereits eine Klage angekündigt. ( DMA , Microsoft )",
+      "topic": "EU-Cloudregulierung",
       "tags": [
-        "Zulassungsstatistik",
-        "Elektroauto-Boom",
-        "Mercedes",
-        "profitiert"
+        "EU-Cloudregulierung",
+        "Gatekeeper",
+        "Azure",
+        "AWS"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html"
+          "url": "https://www.golem.de/news/eu-cloudregulierung-aws-und-azure-werden-erste-gatekeeper-2612-216147.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "headline": "Amazon’s testing delivery robots that will carry packages to your door",
+      "takeaway": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front …",
+      "topic": "Amazon",
+      "tags": [
+        "Amazon",
+        "delivery",
+        "packages",
+        "testing"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+      "headline": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
+      "takeaway": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang An Nvidia shareholder alleged in a lawsuit the board breached its fiduciary duties ⁠by rehiring Jensen …",
+      "topic": "Nvidia",
+      "tags": [
+        "Nvidia",
+        "Jensen",
+        "Huang",
+        "investor"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Das Ende der 35-Stunden-Woche ist erst der Anfang der Zumutungen",
-    "dateLabel": "Folge vom 07.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2260-das-ende-der-35-stunden-woche-ist-erst-der-anfang-der-zumutungen",
+    "title": "Sachsen-Anhalt: Wenn Demokratie nicht mehr überzeugt / Ukrainekrieg: Russlands Verzweiflungskampf",
+    "dateLabel": "Folge vom 08.12. · 9 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2261-sachsen-anhalt-wenn-demokratie-nicht-mehr-uberzeugt-ukrainekrieg-russlands-verzweiflungskampf",
     "takeaways": [
-      "Bei Mercedes müssen sie künftig wieder mehr arbeiten.",
-      "Begrenzt sein soll das Ganze bis Ende 2031.",
-      "Darauf sollte man sich besser nicht verlassen."
+      "Auf den letzten Metern könnte die lange als sicher geglaubte Wahl des ersten AfD‑Ministerpräsidenten noch scheitern.",
+      "Das wäre ein Segen fürs Land – aber leider nicht die Lösung des Problems.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
 }

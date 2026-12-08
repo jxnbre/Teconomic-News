@@ -1,300 +1,294 @@
 {
-  "updatedAt": "2026-12-08T05:13:35.374762+01:00",
-  "updatedAtLabel": "08.12.2026, 05:13 Uhr",
+  "updatedAt": "2026-12-08T17:30:34.828797+01:00",
+  "updatedAtLabel": "08.12.2026, 17:30 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
-    "fresh": 86,
-    "stale": [
-      "zalando"
-    ],
+    "fresh": 87,
+    "stale": [],
     "missing": [],
     "hint": "",
-    "errors": [
-      "Yahoo (gebündelt): HTTPError: HTTP Error 429: Too Many Requests",
-      "Yahoo ZAL.DE: HTTPError: HTTP Error 429: Too Many Requests",
-      "Stooq liefert eine Webseite statt Kursdaten (Sperre oder Captcha)"
-    ]
+    "errors": []
   },
   "quotes": {
     "btc": {
-      "price": "43.231 €",
+      "price": "42.650 €",
       "change": {
-        "week": -11.61,
-        "month": -26.76,
-        "year": -44.53
+        "week": -12.8,
+        "month": -27.75,
+        "year": -45.28
       },
       "asOf": "2026-12-08",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.321,96 €",
+      "price": "1.298,96 €",
       "change": {
-        "week": -11.46,
-        "month": -20.28,
-        "year": -50.79
+        "week": -13.01,
+        "month": -21.67,
+        "year": -51.65
       },
       "asOf": "2026-12-08",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "54,52 €",
+      "price": "54,25 €",
       "change": {
-        "week": -14.31,
-        "month": -20.23,
-        "year": -52.42
+        "week": -14.73,
+        "month": -20.62,
+        "year": -52.65
       },
       "asOf": "2026-12-08",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,7252 €",
+      "price": "0,7224 €",
       "change": {
-        "week": -7.81,
-        "month": -18.89,
-        "year": -59.32
+        "week": -8.16,
+        "month": -19.2,
+        "year": -59.47
       },
       "asOf": "2026-12-08",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "412,63 €",
+      "price": "403,84 €",
       "change": {
-        "week": -14.1,
-        "month": -24.0,
-        "year": -46.53
+        "week": -15.93,
+        "month": -25.62,
+        "year": -47.67
       },
       "asOf": "2026-12-08",
       "src": "CoinGecko"
     },
     "eurusd": {
-      "price": "1,0865",
+      "price": "1,0846",
       "change": {
-        "week": -0.27,
-        "month": -2.69,
-        "year": -6.88
+        "week": -0.56,
+        "month": -3.1,
+        "year": -7.04
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "src": "EZB"
     },
     "eurgbp": {
-      "price": "0,8367",
+      "price": "0,8349",
       "change": {
-        "week": 0.22,
-        "month": 0.31,
-        "year": -4.55
+        "week": -0.06,
+        "month": 0.07,
+        "year": -4.76
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "src": "EZB"
     },
     "eurchf": {
-      "price": "0,9259",
+      "price": "0,9278",
       "change": {
-        "week": 1.16,
-        "month": 1.27,
-        "year": -0.82
+        "week": 0.92,
+        "month": 1.24,
+        "year": -0.62
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "src": "EZB"
     },
     "usdjpy": {
-      "price": "160,43",
+      "price": "160,66",
       "change": {
-        "week": 0.5,
-        "month": 1.33,
-        "year": 3.26
+        "week": 0.49,
+        "month": 1.72,
+        "year": 3.41
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "src": "EZB"
     },
     "dax": {
-      "price": "25.799 Pkt.",
+      "price": "25.721 Pkt.",
       "change": {
-        "week": 1.68,
-        "month": -0.08,
-        "year": 7.29
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "mdax": {
-      "price": "30.394 Pkt.",
-      "change": {
-        "week": 2.41,
-        "month": -0.81,
-        "year": 2.46
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "sdax": {
-      "price": "17.789 Pkt.",
-      "change": {
-        "week": 2.31,
-        "month": -0.31,
-        "year": 5.39
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "dow": {
-      "price": "50.421 Pkt.",
-      "change": {
-        "week": -0.79,
-        "month": -2.14,
-        "year": 5.62
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "nasdaq": {
-      "price": "26.454 Pkt.",
-      "change": {
-        "week": -2.26,
-        "month": -0.66,
-        "year": 3.22
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "sp500": {
-      "price": "7.223 Pkt.",
-      "change": {
-        "week": -1.66,
-        "month": -1.78,
-        "year": 5.49
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "stoxx": {
-      "price": "6.188 Pkt.",
-      "change": {
-        "week": 1.58,
-        "month": 0.29,
-        "year": 8.08
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "ftse": {
-      "price": "10.977 Pkt.",
-      "change": {
-        "week": 2.63,
-        "month": 2.84,
-        "year": 13.81
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "nikkei": {
-      "price": "59.690 Pkt.",
-      "change": {
-        "week": -1.1,
-        "month": 3.93,
-        "year": 18.01
+        "week": 0.64,
+        "month": -2.08,
+        "year": 6.97
       },
       "asOf": "2026-12-08",
       "src": "Yahoo"
     },
-    "adidas": {
-      "price": "171,60 €",
+    "mdax": {
+      "price": "30.072 Pkt.",
       "change": {
-        "week": -1.29,
-        "month": -4.45,
-        "year": 7.02
+        "week": 0.26,
+        "month": -3.22,
+        "year": 1.37
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "sdax": {
+      "price": "17.560 Pkt.",
+      "change": {
+        "week": 0.14,
+        "month": -2.36,
+        "year": 4.03
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "dow": {
+      "price": "50.360 Pkt.",
+      "change": {
+        "week": -1.13,
+        "month": -1.8,
+        "year": 5.49
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "nasdaq": {
+      "price": "26.487 Pkt.",
+      "change": {
+        "week": -3.77,
+        "month": -1.86,
+        "year": 3.35
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "sp500": {
+      "price": "7.213 Pkt.",
+      "change": {
+        "week": -2.59,
+        "month": -2.23,
+        "year": 5.35
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "stoxx": {
+      "price": "6.170 Pkt.",
+      "change": {
+        "week": 0.53,
+        "month": -1.92,
+        "year": 7.76
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "ftse": {
+      "price": "10.946 Pkt.",
+      "change": {
+        "week": 1.49,
+        "month": 1.51,
+        "year": 13.49
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "nikkei": {
+      "price": "59.623 Pkt.",
+      "change": {
+        "week": -0.74,
+        "month": -2.38,
+        "year": 17.87
+      },
+      "asOf": "2026-12-07",
+      "src": "Yahoo"
+    },
+    "adidas": {
+      "price": "169,40 €",
+      "change": {
+        "week": -1.51,
+        "month": -5.07,
+        "year": 5.64
+      },
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "airbus": {
-      "price": "200,80 €",
+      "price": "196,58 €",
       "change": {
-        "week": 2.56,
-        "month": 0.91,
-        "year": 1.38
+        "week": 3.22,
+        "month": -4.62,
+        "year": -0.75
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "allianz": {
-      "price": "467,50 €",
+      "price": "468,30 €",
       "change": {
-        "week": 0.88,
-        "month": 0.52,
-        "year": 26.49
+        "week": 0.58,
+        "month": 2.47,
+        "year": 26.7
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "basf": {
-      "price": "51,14 €",
+      "price": "51,78 €",
       "change": {
-        "week": 1.19,
-        "month": -8.83,
-        "year": 18.08
+        "week": 1.79,
+        "month": -3.84,
+        "year": 19.56
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "bayer": {
-      "price": "55,24 €",
+      "price": "53,90 €",
       "change": {
-        "week": 4.5,
-        "month": -1.74,
-        "year": 58.42
+        "week": -0.77,
+        "month": -4.8,
+        "year": 54.57
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "beiersdorf": {
-      "price": "82,18 €",
+      "price": "81,06 €",
       "change": {
-        "week": -0.68,
-        "month": -4.29,
-        "year": -6.7
+        "week": 0.65,
+        "month": -3.84,
+        "year": -7.97
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "bmw": {
-      "price": "57,40 €",
+      "price": "56,80 €",
       "change": {
-        "week": -2.15,
-        "month": -6.42,
-        "year": -40.91
+        "week": -2.37,
+        "month": -3.5,
+        "year": -41.53
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "brenntag": {
-      "price": "56,74 €",
+      "price": "56,76 €",
       "change": {
-        "week": 0.21,
-        "month": -11.09,
-        "year": 17.5
+        "week": -0.98,
+        "month": -7.22,
+        "year": 17.54
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "commerzbank": {
-      "price": "31,44 €",
+      "price": "30,56 €",
       "change": {
-        "week": -3.76,
-        "month": -18.82,
-        "year": -8.82
+        "week": -7.56,
+        "month": -23.02,
+        "year": -11.37
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "continental": {
-      "price": "73,78 €",
+      "price": "74,50 €",
       "change": {
-        "week": 4.36,
-        "month": 4.24,
-        "year": 14.18
+        "week": 4.58,
+        "month": 2.76,
+        "year": 15.29
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "covestro": {
@@ -308,585 +302,584 @@
       "src": "Yahoo"
     },
     "daimlertruck": {
-      "price": "45,99 €",
+      "price": "45,35 €",
       "change": {
-        "week": 6.95,
-        "month": 9.74,
-        "year": 22.64
+        "week": 5.88,
+        "month": 8.57,
+        "year": 20.93
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "db": {
-      "price": "30,12 €",
+      "price": "30,28 €",
       "change": {
-        "week": -0.84,
-        "month": -7.55,
-        "year": -4.47
+        "week": -2.61,
+        "month": -6.73,
+        "year": -3.98
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "deutscheboerse": {
-      "price": "318,30 €",
+      "price": "319,50 €",
       "change": {
-        "week": -0.47,
-        "month": -2.81,
-        "year": 42.23
+        "week": -0.09,
+        "month": 1.43,
+        "year": 42.76
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "dhlgroup": {
-      "price": "59,80 €",
+      "price": "60,32 €",
       "change": {
-        "week": 4.0,
-        "month": -0.96,
-        "year": 30.14
+        "week": 1.55,
+        "month": 2.86,
+        "year": 31.27
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "telekom": {
-      "price": "27,42 €",
+      "price": "27,15 €",
       "change": {
-        "week": 0.37,
-        "month": 4.66,
-        "year": 1.22
+        "week": -0.77,
+        "month": 3.78,
+        "year": 0.22
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "eon": {
-      "price": "19,27 €",
+      "price": "19,34 €",
       "change": {
-        "week": 2.07,
-        "month": -0.26,
-        "year": 24.24
+        "week": 2.14,
+        "month": 0.97,
+        "year": 24.69
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "fresenius": {
-      "price": "53,25 €",
+      "price": "52,67 €",
       "change": {
-        "week": 0.28,
-        "month": 2.66,
-        "year": 11.75
+        "week": 0.77,
+        "month": 0.4,
+        "year": 10.54
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "fmc": {
       "price": "38,09 €",
       "change": {
-        "week": -0.47,
-        "month": -10.0,
+        "week": 2.92,
+        "month": -7.03,
         "year": -3.5
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "hannoverrueck": {
-      "price": "294,40 €",
-      "change": {
-        "week": -0.27,
-        "month": -3.92,
-        "year": 17.38
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "heidelbergmat": {
-      "price": "189,55 €",
-      "change": {
-        "week": 1.34,
-        "month": 8.28,
-        "year": -14.54
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "henkel": {
-      "price": "89,26 €",
-      "change": {
-        "week": 0.77,
-        "month": 6.31,
-        "year": 31.23
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "infineon": {
-      "price": "47,03 €",
-      "change": {
-        "week": 8.14,
-        "month": 2.35,
-        "year": 25.05
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "mbg": {
-      "price": "37,48 €",
-      "change": {
-        "week": -3.77,
-        "month": -12.65,
-        "year": -39.06
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "merck": {
-      "price": "159,00 €",
-      "change": {
-        "week": 5.47,
-        "month": 5.75,
-        "year": 33.5
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "mtu": {
-      "price": "345,00 €",
-      "change": {
-        "week": -2.51,
-        "month": 0.29,
-        "year": -2.84
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "munichre": {
-      "price": "571,40 €",
-      "change": {
-        "week": -2.39,
-        "month": -3.9,
-        "year": 6.96
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "porscheag": {
-      "price": "45,61 €",
-      "change": {
-        "week": -1.34,
-        "month": -3.45,
-        "year": -3.96
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "porschese": {
-      "price": "23,19 €",
-      "change": {
-        "week": -4.49,
-        "month": -12.49,
-        "year": -43.31
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "qiagen": {
-      "price": "45,30 €",
-      "change": {
-        "week": 0.38,
-        "month": 0.07,
-        "year": 8.16
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "rheinmetall": {
-      "price": "800,20 €",
-      "change": {
-        "week": 1.15,
-        "month": -4.91,
-        "year": -49.51
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "rwe": {
-      "price": "60,96 €",
-      "change": {
-        "week": 6.46,
-        "month": 6.83,
-        "year": 40.23
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "sap": {
-      "price": "191,06 €",
-      "change": {
-        "week": -2.34,
-        "month": -11.44,
-        "year": -9.06
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "sartorius": {
-      "price": "301,10 €",
-      "change": {
-        "week": 4.55,
-        "month": 4.73,
-        "year": 18.87
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "siemens": {
-      "price": "267,80 €",
-      "change": {
-        "week": 6.02,
-        "month": -1.99,
-        "year": 14.27
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "siemensenergy": {
-      "price": "130,04 €",
-      "change": {
-        "week": 9.11,
-        "month": 14.23,
-        "year": 10.77
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "siemenshealth": {
-      "price": "44,62 €",
-      "change": {
-        "week": 2.5,
-        "month": -0.84,
-        "year": 3.0
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "symrise": {
-      "price": "99,00 €",
-      "change": {
-        "week": 1.54,
-        "month": 1.06,
-        "year": 48.16
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "vw": {
-      "price": "64,00 €",
-      "change": {
-        "week": -6.71,
-        "month": -11.01,
-        "year": -39.82
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "vonovia": {
-      "price": "18,08 €",
-      "change": {
-        "week": 1.63,
-        "month": 6.35,
-        "year": -25.32
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "apple": {
-      "price": "349,46 $",
-      "change": {
-        "week": -1.28,
-        "month": 1.54,
-        "year": 25.75
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "msft": {
-      "price": "458,57 $",
-      "change": {
-        "week": -5.88,
-        "month": -14.43,
-        "year": -6.61
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "nvda": {
-      "price": "130,87 $",
-      "change": {
-        "week": -14.21,
-        "month": -27.94,
-        "year": -29.47
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "amzn": {
-      "price": "255,26 $",
-      "change": {
-        "week": -1.34,
-        "month": -1.9,
-        "year": 12.5
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "googl": {
-      "price": "287,75 $",
-      "change": {
-        "week": -2.51,
-        "month": 1.83,
-        "year": -8.28
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "meta": {
-      "price": "650,60 $",
-      "change": {
-        "week": 2.7,
-        "month": 7.52,
-        "year": -2.43
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "tsla": {
-      "price": "368,12 $",
-      "change": {
-        "week": -11.02,
-        "month": 7.11,
-        "year": -16.26
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "brka": {
-      "price": "576,28 $",
-      "change": {
-        "week": 0.38,
-        "month": 0.69,
-        "year": 15.9
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "lly": {
-      "price": "1.428,54 $",
-      "change": {
-        "week": 2.45,
-        "month": 4.68,
-        "year": 43.2
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "v": {
-      "price": "433,56 $",
-      "change": {
-        "week": 1.12,
-        "month": 2.6,
-        "year": 32.65
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "ma": {
-      "price": "674,55 $",
-      "change": {
-        "week": 1.62,
-        "month": 2.84,
-        "year": 24.81
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "jpm": {
-      "price": "314,78 $",
-      "change": {
-        "week": -2.34,
-        "month": -6.69,
-        "year": -0.14
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "jnj": {
-      "price": "267,91 $",
-      "change": {
-        "week": -1.13,
-        "month": -1.62,
-        "year": 32.88
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "avgo": {
-      "price": "310,22 $",
-      "change": {
-        "week": -4.34,
-        "month": 6.41,
-        "year": -22.66
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "nflx": {
-      "price": "58,98 $",
-      "change": {
-        "week": -4.22,
-        "month": -10.04,
-        "year": -39.06
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "wmt": {
-      "price": "125,72 $",
-      "change": {
-        "week": -3.31,
-        "month": -1.57,
-        "year": 10.71
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "xom": {
-      "price": "162,15 $",
-      "change": {
-        "week": 0.4,
-        "month": -1.91,
-        "year": 39.81
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "pg": {
-      "price": "176,77 $",
-      "change": {
-        "week": 2.2,
-        "month": 5.79,
-        "year": 27.78
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "ko": {
-      "price": "96,34 $",
-      "change": {
-        "week": 0.42,
-        "month": 0.64,
-        "year": 37.14
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "asml": {
-      "price": "1.235,00 €",
-      "change": {
-        "week": 3.09,
-        "month": -1.2,
-        "year": 28.22
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "lvmh": {
-      "price": "396,65 €",
-      "change": {
-        "week": -1.07,
-        "month": -5.25,
-        "year": -36.56
-      },
-      "asOf": "2026-12-04",
-      "src": "Yahoo"
-    },
-    "novo": {
-      "price": "40,91 $",
-      "change": {
-        "week": -0.56,
-        "month": 1.51,
-        "year": -12.53
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "toyota": {
-      "price": "216,81 $",
-      "change": {
-        "week": 2.02,
-        "month": -0.6,
-        "year": 11.07
-      },
-      "asOf": "2026-12-07",
-      "src": "Yahoo"
-    },
-    "samsung": {
-      "price": "184.700 ₩",
-      "change": {
-        "week": -4.4,
-        "month": -2.74,
-        "year": 68.68
       },
       "asOf": "2026-12-08",
       "src": "Yahoo"
     },
-    "tsm": {
-      "price": "340,80 $",
+    "hannoverrueck": {
+      "price": "299,20 €",
       "change": {
-        "week": -6.72,
-        "month": -3.48,
-        "year": 12.9
+        "week": 0.88,
+        "month": 3.53,
+        "year": 19.3
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
-    "shell": {
-      "price": "98,96 $",
+    "heidelbergmat": {
+      "price": "187,35 €",
       "change": {
-        "week": 3.3,
-        "month": -1.16,
-        "year": 36.12
+        "week": 1.93,
+        "month": 4.0,
+        "year": -15.53
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
-    "nestle": {
-      "price": "88,34 CHF",
+    "henkel": {
+      "price": "89,00 €",
+      "change": {
+        "week": 0.7,
+        "month": 6.33,
+        "year": 30.84
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "infineon": {
+      "price": "45,52 €",
+      "change": {
+        "week": 0.32,
+        "month": -6.39,
+        "year": 21.03
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "mbg": {
+      "price": "36,80 €",
+      "change": {
+        "week": -4.49,
+        "month": -12.09,
+        "year": -40.16
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "merck": {
+      "price": "157,65 €",
+      "change": {
+        "week": 2.47,
+        "month": 5.66,
+        "year": 32.37
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "mtu": {
+      "price": "338,40 €",
+      "change": {
+        "week": -1.28,
+        "month": -4.73,
+        "year": -4.7
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "munichre": {
+      "price": "583,80 €",
+      "change": {
+        "week": -0.98,
+        "month": 3.14,
+        "year": 9.28
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "porscheag": {
+      "price": "45,48 €",
+      "change": {
+        "week": -0.52,
+        "month": -1.94,
+        "year": -4.23
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "porschese": {
+      "price": "22,94 €",
+      "change": {
+        "week": -4.81,
+        "month": -12.21,
+        "year": -43.93
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "qiagen": {
+      "price": "45,28 €",
+      "change": {
+        "week": 0.11,
+        "month": 0.37,
+        "year": 8.12
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "rheinmetall": {
+      "price": "770,50 €",
+      "change": {
+        "week": 0.56,
+        "month": -8.86,
+        "year": -51.39
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "rwe": {
+      "price": "59,78 €",
+      "change": {
+        "week": 1.29,
+        "month": 2.01,
+        "year": 37.52
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "sap": {
+      "price": "191,16 €",
+      "change": {
+        "week": 0.73,
+        "month": -9.68,
+        "year": -9.01
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "sartorius": {
+      "price": "304,90 €",
+      "change": {
+        "week": 1.74,
+        "month": 3.95,
+        "year": 20.37
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "siemens": {
+      "price": "264,60 €",
+      "change": {
+        "week": 2.34,
+        "month": -2.36,
+        "year": 12.91
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "siemensenergy": {
+      "price": "126,24 €",
+      "change": {
+        "week": 0.11,
+        "month": 1.72,
+        "year": 7.53
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "siemenshealth": {
+      "price": "44,58 €",
+      "change": {
+        "week": 2.93,
+        "month": 3.29,
+        "year": 2.91
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "symrise": {
+      "price": "99,16 €",
       "change": {
         "week": 1.14,
-        "month": 1.27,
-        "year": 12.78
+        "month": 5.09,
+        "year": 48.4
       },
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
-    "novartis": {
-      "price": "133,54 CHF",
+    "vw": {
+      "price": "63,24 €",
       "change": {
-        "week": 6.2,
-        "month": 0.35,
-        "year": 25.23
+        "week": -7.08,
+        "month": -9.91,
+        "year": -40.54
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "vonovia": {
+      "price": "18,15 €",
+      "change": {
+        "week": 3.89,
+        "month": 5.31,
+        "year": -25.05
+      },
+      "asOf": "2026-12-08",
       "src": "Yahoo"
     },
     "zalando": {
-      "price": "28,61 €",
+      "price": "28,56 €",
       "change": {
-        "week": -2.25,
-        "month": 3.21,
-        "year": 23.8
+        "week": -1.35,
+        "month": 4.2,
+        "year": 23.58
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "apple": {
+      "price": "350,38 $",
+      "change": {
+        "week": -0.23,
+        "month": 2.34,
+        "year": 26.09
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "msft": {
+      "price": "467,65 $",
+      "change": {
+        "week": -1.64,
+        "month": -11.86,
+        "year": -4.76
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "nvda": {
+      "price": "129,16 $",
+      "change": {
+        "week": -17.56,
+        "month": -30.8,
+        "year": -30.39
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "amzn": {
+      "price": "258,48 $",
+      "change": {
+        "week": -1.52,
+        "month": -0.32,
+        "year": 13.92
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "googl": {
+      "price": "284,68 $",
+      "change": {
+        "week": -5.1,
+        "month": -0.04,
+        "year": -9.26
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "meta": {
+      "price": "660,03 $",
+      "change": {
+        "week": 1.86,
+        "month": 8.18,
+        "year": -1.02
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "tsla": {
+      "price": "356,69 $",
+      "change": {
+        "week": -15.97,
+        "month": -0.43,
+        "year": -18.86
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "brka": {
+      "price": "574,90 $",
+      "change": {
+        "week": 0.21,
+        "month": 0.7,
+        "year": 15.62
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "lly": {
+      "price": "1.436,69 $",
+      "change": {
+        "week": 4.34,
+        "month": 6.11,
+        "year": 44.02
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "v": {
+      "price": "434,13 $",
+      "change": {
+        "week": 2.16,
+        "month": 2.72,
+        "year": 32.83
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "ma": {
+      "price": "672,95 $",
+      "change": {
+        "week": 1.74,
+        "month": 3.1,
+        "year": 24.52
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "jpm": {
+      "price": "308,76 $",
+      "change": {
+        "week": -4.74,
+        "month": -7.69,
+        "year": -2.05
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "jnj": {
+      "price": "269,54 $",
+      "change": {
+        "week": 1.4,
+        "month": -2.42,
+        "year": 33.69
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "avgo": {
+      "price": "306,14 $",
+      "change": {
+        "week": -10.45,
+        "month": 4.24,
+        "year": -23.68
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "nflx": {
+      "price": "59,08 $",
+      "change": {
+        "week": -3.18,
+        "month": -6.83,
+        "year": -38.96
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "wmt": {
+      "price": "126,42 $",
+      "change": {
+        "week": -0.73,
+        "month": 0.72,
+        "year": 11.32
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "xom": {
+      "price": "162,38 $",
+      "change": {
+        "week": 0.17,
+        "month": -2.1,
+        "year": 40.01
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "pg": {
+      "price": "177,18 $",
+      "change": {
+        "week": 3.0,
+        "month": 7.12,
+        "year": 28.07
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "ko": {
+      "price": "96,52 $",
+      "change": {
+        "week": 2.7,
+        "month": 0.89,
+        "year": 37.4
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "asml": {
+      "price": "1.218,60 €",
+      "change": {
+        "week": 0.2,
+        "month": -9.32,
+        "year": 26.52
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "lvmh": {
+      "price": "394,80 €",
+      "change": {
+        "week": -0.8,
+        "month": -1.9,
+        "year": -36.85
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "novo": {
+      "price": "40,92 $",
+      "change": {
+        "week": 0.36,
+        "month": 1.53,
+        "year": -12.5
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "toyota": {
+      "price": "210,86 $",
+      "change": {
+        "week": -1.31,
+        "month": -2.47,
+        "year": 8.02
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "samsung": {
+      "price": "185.500 ₩",
+      "change": {
+        "week": -3.23,
+        "month": -1.7,
+        "year": 69.41
       },
       "asOf": "2026-12-07",
-      "src": "Yahoo",
-      "stale": true
+      "src": "Yahoo"
+    },
+    "tsm": {
+      "price": "339,48 $",
+      "change": {
+        "week": -10.27,
+        "month": -9.58,
+        "year": 12.46
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "shell": {
+      "price": "98,91 $",
+      "change": {
+        "week": 1.49,
+        "month": -0.18,
+        "year": 36.05
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "nestle": {
+      "price": "87,58 CHF",
+      "change": {
+        "week": 1.23,
+        "month": 1.68,
+        "year": 11.81
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
+    },
+    "novartis": {
+      "price": "133,84 CHF",
+      "change": {
+        "week": 5.12,
+        "month": 0.28,
+        "year": 25.51
+      },
+      "asOf": "2026-12-08",
+      "src": "Yahoo"
     }
   }
 }
