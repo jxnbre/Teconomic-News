@@ -1,54 +1,86 @@
 {
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T17:21:53.928322+01:00",
-  "updatedAtLabel": "09.12.2026, 17:21 Uhr",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T07:44:26.114844+01:00",
+  "updatedAtLabel": "10.12.2026, 07:44 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html",
-      "headline": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot",
-      "takeaway": "Mit Motorsägen wurde sein Name weltweit bekannt: Jetzt ist der Unternehmer Hans Peter Stihl im Alter von 94 Jahren gestorben. Er machte aus dem Familienunternehmen Stihl einen Weltmarktführer - und …",
-      "topic": "Motorsägenherstellers",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss",
+      "headline": "Nvidia: Jensen Huang erhält nach Affären nur noch ein Dollar Jahresgehalt",
+      "takeaway": "Jensen Huang ist nach mehreren Affären zwar zurück an der Nvidia-Spitze. Im kommenden Jahr soll er aber kaum Gehalt, keine neuen Aktienzuteilungen und keine Boni bekommen. Er wird es wohl …",
+      "topic": "Jahresgehalt",
       "tags": [
-        "Motorsägenherstellers",
-        "Unternehmer",
-        "Patriarch",
-        "Peter"
+        "Jahresgehalt",
+        "Affären",
+        "Nvidia",
+        "Jensen"
       ],
       "sources": [
         {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html"
-        },
-        {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss"
         },
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/gesellschaft/2026-12/hans-peter-stihl-tod-unternehmer-stihl-familienunternehmen-gxe"
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china"
         },
         {
-          "src": "faz",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/hans-peter-stihl-gestorben-der-patriarch-hinter-der-motorsaegenmarke-stihl-201760213.html"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Unternehmer-Hans-Peter-Stihl-gestorben-id31627774.html"
-        },
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/motorsaegen-unternehmen-hans-peter-stihl-tot-ein-unternehmer-wie-aus-dem-lehrbuch/100276427.html"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
         },
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/mittelstand/hans-peter-stihl-ist-tot-motorsaegen-pionier-mit-94-gestorben/100276416.html"
+          "url": "https://www.wiwo.de/unternehmen/it/nvidia-chef-jahresgehalt-von-jensen-huang-sinkt-auf-einen-dollar/100276606.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html",
+      "headline": "Dune - Part Three: Beim Finale ist der Wurm drin",
+      "takeaway": "Dune 3 ist nur gut geworden - und das ist enttäuschend. Ausgerechnet beim großen Finale verliert Denis Villeneuves Trilogie einen Teil ihrer Magie. Eine Rezension von Daniel Pook ( Filmkritik , Film )",
+      "topic": "Finale",
+      "tags": [
+        "Finale",
+        "Three",
+        "Dune",
+        "Part"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html"
         },
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/industrie/hans-peter-stihl-motorsaegen-unternehmer-im-alter-von-94-jahren-gestorben-a-df2ce71b-f88a-4b42-b4a3-b27ed4baa990#ref=rss"
+          "src": "theverge",
+          "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa",
+      "headline": "Federal Reserve: US-Notenbank erhöht Leitzins zum zweiten Mal in diesem Jahr",
+      "takeaway": "Wegen der Inflation steigert die Fed den Leitzins um 0,25 Prozentpunkte. Sie lässt damit US-Präsident Donald Trump auflaufen, der die Notenbank zu beeinflussen versucht.",
+      "topic": "US-Notenbank",
+      "tags": [
+        "US-Notenbank",
+        "Leitzins",
+        "Federal",
+        "Reserve"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa"
+        },
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/US-Notenbank-erhoeht-Leitzins-id31629322.html"
         }
       ]
     },
@@ -72,290 +104,237 @@
         {
           "src": "spiegel",
           "url": "https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss"
-        },
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/dm-med-online-apotheke-landgericht-karlsruhe-wettbewerbszentrale-gxe"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "takeaway": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "topic": "Anthropic",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-stabilen-gewinn-fuer-2027/100274769.html",
+      "headline": "Munich Re: Rückversicherer erwartet für 2027 mehr als sechs Milliarden Euro Gewinn",
+      "takeaway": "Zuwächse in der Lebens- und Kranken-Rückversicherung sollen den Preisdruck bei dem Rückversicherer ausgleichen. Daher liegt das neue Ziel 100 Millionen Euro über dem ursprünglichen von 2026.",
+      "topic": "Rückversicherer",
       "tags": [
-        "Anthropic",
-        "Claude",
-        "security",
-        "systems"
+        "Rückversicherer",
+        "Munich",
+        "Gewinn",
+        "erwartet"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-        },
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-stabilen-gewinn-fuer-2027/100274769.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html",
+      "headline": "Next Level ICE: Mehr Platz und besseres WLAN für den ICE",
+      "takeaway": "Die Deutsche Bahn will Familienbereiche erweitern, zahlreiche ICE 4 modernisieren und Satelliteninternet erproben. ( Deutsche Bahn , WLAN )",
+      "topic": "Level",
+      "tags": [
+        "Level",
+        "Platz",
+        "Next",
+        "WLAN"
+      ],
+      "sources": [
         {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+          "src": "golem",
+          "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html",
+      "headline": "Russland: Putin beantwortet in TV-Show Fragen zum Krieg und zur Weltlage",
+      "takeaway": "Wladimir Putin beantwortet in seiner alljährlichen Show Fragen handverlesener Bürger und Journalisten. Vorab sind über zwei Millionen Fragen eingegangen.",
+      "topic": "Russland",
+      "tags": [
+        "Russland",
+        "Weltlage",
+        "TV-Show",
+        "Fragen"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "headline": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "takeaway": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+      "topic": "Hedge",
+      "tags": [
+        "Hedge",
+        "volatility",
+        "investors",
+        "backing"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/aussenhandel-deutsche-exporte-sinken-unerwartet-deutlich-a-0dfee186-71f4-4478-ad37-263e33172097#ref=rss",
-      "headline": "Außenhandel: Deutsche Exporte sinken unerwartet deutlich",
-      "takeaway": "Die deutschen Ausfuhren verzeichnen das größte Minus seit zwei Jahren. Besonders in China und in den europäischen Nachbarländern ist die Nachfrage nach deutschen Produkten gesunken.",
-      "topic": "Außenhandel",
+      "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss",
+      "headline": "EU legt Entwurf für digitalen Euro vor",
+      "takeaway": "Die Europäische Union treibt den digitalen Euro voran. Das virtuelle Bargeld soll helfen, die Unabhängigkeit von amerikanischen Zahlungsdiensteistern zu erhöhen.",
+      "topic": "Entwurf",
       "tags": [
-        "Außenhandel",
-        "Deutsche",
-        "Exporte",
-        "unerwartet"
+        "Entwurf",
+        "digitalen",
+        "legt"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/aussenhandel-deutsche-exporte-sinken-unerwartet-deutlich-a-0dfee186-71f4-4478-ad37-263e33172097#ref=rss"
-        },
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/exporte-deutschland-statistisches-bundesamt-usa-eu-gxe"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
-      "headline": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
-      "takeaway": "This year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to …",
-      "topic": "Rivian",
-      "tags": [
-        "Rivian",
-        "point-to-point",
-        "confidence",
-        "assistant"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive"
+          "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-      "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "takeaway": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
-      "topic": "Crawford",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html",
+      "headline": "Erneuerbare Energien: Energie-Einigung auf den letzten Drücker – Biogas-Bauern freuen sich",
+      "takeaway": "Die Förderung von Solar- und Windstrom drohte auszulaufen. Jetzt steht der EEG-Kompromiss zwischen Union und SPD. Und Stromleitungen soll es vor allem überirdisch geben.",
+      "topic": "Energie-Einigung",
       "tags": [
-        "Crawford",
-        "Chinese",
-        "Jensen",
-        "House"
+        "Energie-Einigung",
+        "Biogas-Bauern",
+        "Erneuerbare",
+        "Energien"
       ],
       "sources": [
         {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/tech/black-forest-labs-deutsches-ki-labor-plant-milliarden-coup-im-robotikmarkt-a-8d466097-a32a-4001-8eca-9c19a2e07389#ref=rss",
-      "headline": "Black Forest Labs: Deutsches KI-Labor plant Milliarden-Coup im Robotikmarkt",
-      "takeaway": "Mit der Übernahme eines anderen Start-ups plant Black Forest Labs, mit seinen KI-Modellen in den Robotermarkt zu drängen. Von Investoren könnte die Firma dafür eine Milliarde Dollar einwerben – zu …",
-      "topic": "Milliarden-Coup",
-      "tags": [
-        "Milliarden-Coup",
-        "Robotikmarkt",
-        "Deutsches",
-        "KI-Labor"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/black-forest-labs-deutsches-ki-labor-plant-milliarden-coup-im-robotikmarkt-a-8d466097-a32a-4001-8eca-9c19a2e07389#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
-      "headline": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-      "takeaway": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
-      "topic": "Some",
-      "tags": [
-        "Some",
-        "cybersecurity",
-        "financial",
-        "students"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "headline": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "takeaway": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "topic": "Trump",
-      "tags": [
-        "Trump",
-        "Fed",
-        "expected",
-        "demands"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
-      "headline": "Microsoft is on a mission to improve PC gaming with Windows",
-      "takeaway": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded …",
-      "topic": "Microsoft",
-      "tags": [
-        "Microsoft",
-        "Windows",
-        "mission",
-        "improve"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/google-jahresrueckblick-2026-was-deutschland-am-meisten-gegoogelt-hat-1777817/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Google-Jahresrückblick 2026: Was Deutschland am meisten gegoogelt hat",
-      "takeaway": "Spritpreise, die Sonnenfinsternis, Hamburger Reiter und Erling Haaland trieben User auf Google in Deutschland 2026 ebenso um wie das politische Geschehen in Sachsen-Anhalt. Die …",
-      "topic": "Google-Jahresrückblick",
+      "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
+      "takeaway": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet …",
+      "topic": "Smartwatches",
       "tags": [
-        "Google-Jahresrückblick",
-        "Deutschland",
-        "gegoogelt",
-        "meisten"
+        "Smartwatches",
+        "Fortschritte",
+        "Fit",
+        "sportlichen"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/google-jahresrueckblick-2026-was-deutschland-am-meisten-gegoogelt-hat-1777817/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/tetris-effekt-wenn-der-nachbar-zur-nebenmission-in-gta-6-wird-2612-216193.html",
-      "headline": "Tetris-Effekt: Wenn der Nachbar zur Nebenmission in GTA 6 wird",
-      "takeaway": "GTA 6 beeinflusst bei manchen Spielern offenbar die Wahrnehmung des Alltags. Das Phänomen hat mitunter erfreuliche Folgen. ( GTA 6 , Rockstar )",
-      "topic": "Tetris-Effekt",
-      "tags": [
-        "Tetris-Effekt",
-        "Nebenmission",
-        "Nachbar",
-        "Wenn"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/tetris-effekt-wenn-der-nachbar-zur-nebenmission-in-gta-6-wird-2612-216193.html"
+          "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/openrouter-ki-plattform-token-anstieg-1777796/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Openrouter: KI-Plattform verzeichnet enormen Token-Anstieg in diesem Jahr – woran das liegt",
-      "takeaway": "Wie hat sich die KI-Nutzung im Laufe des Jahres bei den meisten User:innen verändert? Das soll jetzt eine Statistik der Plattform Openrouter zeigen. Was die Daten über die Gewohnheiten im Umgang mit …",
-      "topic": "Token-Anstieg",
+      "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
+      "takeaway": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet …",
+      "topic": "Smartwatches",
       "tags": [
-        "Token-Anstieg",
-        "KI-Plattform",
-        "Openrouter",
-        "verzeichnet"
+        "Smartwatches",
+        "Fortschritte",
+        "Fit",
+        "sportlichen"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/openrouter-ki-plattform-token-anstieg-1777796/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html",
-      "headline": "Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta",
-      "takeaway": "Facebook und Instagram dürfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. ( DSGVO , Soziales Netz )",
-      "topic": "Datenschutzauflagen",
+      "src": "wired",
+      "url": "https://www.wired.com/story/sams-club-coupon/",
+      "headline": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "takeaway": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
+      "topic": "Membership",
       "tags": [
-        "Datenschutzauflagen",
-        "Personalisierte",
-        "EU-Gericht",
-        "Anzeigen"
+        "Membership",
+        "December",
+        "Promo",
+        "Codes"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html"
+          "src": "wired",
+          "url": "https://www.wired.com/story/sams-club-coupon/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "headline": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "takeaway": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "topic": "AgentPhone",
+      "src": "wired",
+      "url": "https://www.wired.com/story/naturepedic-promo-code/",
+      "headline": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "takeaway": "Shop the Naturepedic sale this December 2026.",
+      "topic": "Naturepedic",
       "tags": [
-        "AgentPhone",
-        "numbers",
-        "raises",
-        "agents"
+        "Naturepedic",
+        "Pillows",
+        "Promo",
+        "Codes"
       ],
       "sources": [
         {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+          "src": "wired",
+          "url": "https://www.wired.com/story/naturepedic-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "takeaway": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems …",
+      "topic": "unemployment",
+      "tags": [
+        "unemployment",
+        "targeted",
+        "attacks",
+        "systems"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Der CDU bleiben jetzt zwei Jahre Zeit, sich neu zu erfinden",
-    "dateLabel": "Folge vom 09.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2262-der-cdu-bleiben-jetzt-zwei-jahre-zeit-sich-neu-zu-erfinden",
+    "title": "SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
+    "dateLabel": "Folge vom 10.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2263-spd-manuela-schwesig-will-chefin-werden-geldpolitik-fed-erhoht-leitzins-trotz-trumps-einspruch",
     "takeaways": [
-      "Der AfD-Erfolg von Magdeburg ist schwer zu entschuldigen, aber leicht zu begründen.",
-      "Im Mittelpunkt steht das Scheitern von Union und SPD.",
-      "Dagegen hilft nur ein Bruch mit alten Ritualen."
+      "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team.",
+      "Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
 }

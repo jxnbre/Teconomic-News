@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T07:44:26.114844+01:00",
+  "updatedAtLabel": "10.12.2026, 07:44 Uhr",
+  "ai": false,
+  "topStories": [
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss",
+      "headline": "Nvidia: Jensen Huang erhält nach Affären nur noch ein Dollar Jahresgehalt",
+      "takeaway": "Jensen Huang ist nach mehreren Affären zwar zurück an der Nvidia-Spitze. Im kommenden Jahr soll er aber kaum Gehalt, keine neuen Aktienzuteilungen und keine Boni bekommen. Er wird es wohl …",
+      "topic": "Jahresgehalt",
+      "tags": [
+        "Jahresgehalt",
+        "Affären",
+        "Nvidia",
+        "Jensen"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss"
+        },
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china"
+        },
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/it/nvidia-chef-jahresgehalt-von-jensen-huang-sinkt-auf-einen-dollar/100276606.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html",
+      "headline": "Dune - Part Three: Beim Finale ist der Wurm drin",
+      "takeaway": "Dune 3 ist nur gut geworden - und das ist enttäuschend. Ausgerechnet beim großen Finale verliert Denis Villeneuves Trilogie einen Teil ihrer Magie. Eine Rezension von Daniel Pook ( Filmkritik , Film )",
+      "topic": "Finale",
+      "tags": [
+        "Finale",
+        "Three",
+        "Dune",
+        "Part"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html"
+        },
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa",
+      "headline": "Federal Reserve: US-Notenbank erhöht Leitzins zum zweiten Mal in diesem Jahr",
+      "takeaway": "Wegen der Inflation steigert die Fed den Leitzins um 0,25 Prozentpunkte. Sie lässt damit US-Präsident Donald Trump auflaufen, der die Notenbank zu beeinflussen versucht.",
+      "topic": "US-Notenbank",
+      "tags": [
+        "US-Notenbank",
+        "Leitzins",
+        "Federal",
+        "Reserve"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa"
+        },
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/US-Notenbank-erhoeht-Leitzins-id31629322.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
+      "headline": "Gericht erlaubt Versandapotheke von dm",
+      "takeaway": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
+      "topic": "Versandapotheke",
+      "tags": [
+        "Versandapotheke",
+        "Gericht",
+        "erlaubt"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html"
+        },
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-stabilen-gewinn-fuer-2027/100274769.html",
+      "headline": "Munich Re: Rückversicherer erwartet für 2027 mehr als sechs Milliarden Euro Gewinn",
+      "takeaway": "Zuwächse in der Lebens- und Kranken-Rückversicherung sollen den Preisdruck bei dem Rückversicherer ausgleichen. Daher liegt das neue Ziel 100 Millionen Euro über dem ursprünglichen von 2026.",
+      "topic": "Rückversicherer",
+      "tags": [
+        "Rückversicherer",
+        "Munich",
+        "Gewinn",
+        "erwartet"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-stabilen-gewinn-fuer-2027/100274769.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html",
+      "headline": "Next Level ICE: Mehr Platz und besseres WLAN für den ICE",
+      "takeaway": "Die Deutsche Bahn will Familienbereiche erweitern, zahlreiche ICE 4 modernisieren und Satelliteninternet erproben. ( Deutsche Bahn , WLAN )",
+      "topic": "Level",
+      "tags": [
+        "Level",
+        "Platz",
+        "Next",
+        "WLAN"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html",
+      "headline": "Russland: Putin beantwortet in TV-Show Fragen zum Krieg und zur Weltlage",
+      "takeaway": "Wladimir Putin beantwortet in seiner alljährlichen Show Fragen handverlesener Bürger und Journalisten. Vorab sind über zwei Millionen Fragen eingegangen.",
+      "topic": "Russland",
+      "tags": [
+        "Russland",
+        "Weltlage",
+        "TV-Show",
+        "Fragen"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "headline": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "takeaway": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+      "topic": "Hedge",
+      "tags": [
+        "Hedge",
+        "volatility",
+        "investors",
+        "backing"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss",
+      "headline": "EU legt Entwurf für digitalen Euro vor",
+      "takeaway": "Die Europäische Union treibt den digitalen Euro voran. Das virtuelle Bargeld soll helfen, die Unabhängigkeit von amerikanischen Zahlungsdiensteistern zu erhöhen.",
+      "topic": "Entwurf",
+      "tags": [
+        "Entwurf",
+        "digitalen",
+        "legt"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html",
+      "headline": "Erneuerbare Energien: Energie-Einigung auf den letzten Drücker – Biogas-Bauern freuen sich",
+      "takeaway": "Die Förderung von Solar- und Windstrom drohte auszulaufen. Jetzt steht der EEG-Kompromiss zwischen Union und SPD. Und Stromleitungen soll es vor allem überirdisch geben.",
+      "topic": "Energie-Einigung",
+      "tags": [
+        "Energie-Einigung",
+        "Biogas-Bauern",
+        "Erneuerbare",
+        "Energien"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
+      "takeaway": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet …",
+      "topic": "Smartwatches",
+      "tags": [
+        "Smartwatches",
+        "Fortschritte",
+        "Fit",
+        "sportlichen"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
+      "takeaway": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet …",
+      "topic": "Smartwatches",
+      "tags": [
+        "Smartwatches",
+        "Fortschritte",
+        "Fit",
+        "sportlichen"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/sams-club-coupon/",
+      "headline": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "takeaway": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
+      "topic": "Membership",
+      "tags": [
+        "Membership",
+        "December",
+        "Promo",
+        "Codes"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/sams-club-coupon/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/naturepedic-promo-code/",
+      "headline": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "takeaway": "Shop the Naturepedic sale this December 2026.",
+      "topic": "Naturepedic",
+      "tags": [
+        "Naturepedic",
+        "Pillows",
+        "Promo",
+        "Codes"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/naturepedic-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "takeaway": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems …",
+      "topic": "unemployment",
+      "tags": [
+        "unemployment",
+        "targeted",
+        "attacks",
+        "systems"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+        }
+      ]
+    }
+  ],
+  "podcastEpisode": {
+    "title": "SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
+    "dateLabel": "Folge vom 10.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2263-spd-manuela-schwesig-will-chefin-werden-geldpolitik-fed-erhoht-leitzins-trotz-trumps-einspruch",
+    "takeaways": [
+      "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team.",
+      "Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
+    ]
+  }
+}
