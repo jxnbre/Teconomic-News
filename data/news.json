@@ -1,339 +1,325 @@
 {
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T07:44:26.114844+01:00",
-  "updatedAtLabel": "10.12.2026, 07:44 Uhr",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T15:52:00.748503+01:00",
+  "updatedAtLabel": "11.12.2026, 15:52 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss",
-      "headline": "Nvidia: Jensen Huang erhält nach Affären nur noch ein Dollar Jahresgehalt",
-      "takeaway": "Jensen Huang ist nach mehreren Affären zwar zurück an der Nvidia-Spitze. Im kommenden Jahr soll er aber kaum Gehalt, keine neuen Aktienzuteilungen und keine Boni bekommen. Er wird es wohl …",
-      "topic": "Jahresgehalt",
+      "url": "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84#ref=rss",
+      "headline": "Volkswagen will Chips künftig selbst entwickeln",
+      "takeaway": "Die Disziplin, Märkte von hinten aufzurollen, ist Volkswagen nur zu vertraut. Modelle wie der Kompaktvan Touran und das SUV Tiguan sind ein Beispiel dafür. Jetzt versuchen sich die Wolfsburger an …",
+      "topic": "Volkswagen",
       "tags": [
-        "Jahresgehalt",
-        "Affären",
-        "Nvidia",
-        "Jensen"
+        "Volkswagen",
+        "Chips",
+        "entwickeln",
+        "künftig"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss"
-        },
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china"
-        },
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/it/nvidia-chef-jahresgehalt-von-jensen-huang-sinkt-auf-einen-dollar/100276606.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html",
-      "headline": "Dune - Part Three: Beim Finale ist der Wurm drin",
-      "takeaway": "Dune 3 ist nur gut geworden - und das ist enttäuschend. Ausgerechnet beim großen Finale verliert Denis Villeneuves Trilogie einen Teil ihrer Magie. Eine Rezension von Daniel Pook ( Filmkritik , Film )",
-      "topic": "Finale",
-      "tags": [
-        "Finale",
-        "Three",
-        "Dune",
-        "Part"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html"
-        },
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa",
-      "headline": "Federal Reserve: US-Notenbank erhöht Leitzins zum zweiten Mal in diesem Jahr",
-      "takeaway": "Wegen der Inflation steigert die Fed den Leitzins um 0,25 Prozentpunkte. Sie lässt damit US-Präsident Donald Trump auflaufen, der die Notenbank zu beeinflussen versucht.",
-      "topic": "US-Notenbank",
-      "tags": [
-        "US-Notenbank",
-        "Leitzins",
-        "Federal",
-        "Reserve"
-      ],
-      "sources": [
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa"
+          "url": "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84#ref=rss"
         },
         {
           "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/US-Notenbank-erhoeht-Leitzins-id31629322.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
-      "headline": "Gericht erlaubt Versandapotheke von dm",
-      "takeaway": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
-      "topic": "Versandapotheke",
-      "tags": [
-        "Versandapotheke",
-        "Gericht",
-        "erlaubt"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html"
-        },
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-stabilen-gewinn-fuer-2027/100274769.html",
-      "headline": "Munich Re: Rückversicherer erwartet für 2027 mehr als sechs Milliarden Euro Gewinn",
-      "takeaway": "Zuwächse in der Lebens- und Kranken-Rückversicherung sollen den Preisdruck bei dem Rückversicherer ausgleichen. Daher liegt das neue Ziel 100 Millionen Euro über dem ursprünglichen von 2026.",
-      "topic": "Rückversicherer",
-      "tags": [
-        "Rückversicherer",
-        "Munich",
-        "Gewinn",
-        "erwartet"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/munich-re-rueckversicherer-erwartet-stabilen-gewinn-fuer-2027/100274769.html"
+          "url": "https://www.n-tv.de/wirtschaft/Volkswagen-will-in-Glaeserner-Manufaktur-kuenftig-Chips-entwickeln-id31635938.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html",
-      "headline": "Next Level ICE: Mehr Platz und besseres WLAN für den ICE",
-      "takeaway": "Die Deutsche Bahn will Familienbereiche erweitern, zahlreiche ICE 4 modernisieren und Satelliteninternet erproben. ( Deutsche Bahn , WLAN )",
-      "topic": "Level",
+      "src": "heise",
+      "url": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "headline": "NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten",
+      "takeaway": "Bevor sich die Weltraumsonde Voyager 1 über einen Lichttag von der Erde entfernt hat, hat sie aufgehört, Daten zur Erde zu schicken. Jetzt klappt das wieder.",
+      "topic": "Voyager",
       "tags": [
-        "Level",
-        "Platz",
-        "Next",
-        "WLAN"
+        "Voyager",
+        "Notizen",
+        "Daten",
+        "NASA"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html",
-      "headline": "Russland: Putin beantwortet in TV-Show Fragen zum Krieg und zur Weltlage",
-      "takeaway": "Wladimir Putin beantwortet in seiner alljährlichen Show Fragen handverlesener Bürger und Journalisten. Vorab sind über zwei Millionen Fragen eingegangen.",
-      "topic": "Russland",
-      "tags": [
-        "Russland",
-        "Weltlage",
-        "TV-Show",
-        "Fragen"
-      ],
-      "sources": [
+          "src": "heise",
+          "url": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/ausland/russland-putin-beantwortet-in-tv-show-fragen-zum-krieg-und-zur-weltlage/100276613.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/dank-notizen-von-1981-voyager-sendet-wieder-daten-an-die-nasa-1778280/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-      "headline": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-      "takeaway": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
-      "topic": "Hedge",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "takeaway": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
+      "topic": "Gottheimer",
       "tags": [
-        "Hedge",
-        "volatility",
-        "investors",
-        "backing"
+        "Gottheimer",
+        "Nvidia",
+        "Jensen",
+        "Huang"
       ],
       "sources": [
         {
           "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html"
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "headline": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "takeaway": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "topic": "Tis",
+      "tags": [
+        "Tis",
+        "plugging",
+        "viewers",
+        "season"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/hakan-samuelsson-volvo-beruft-krisentreffen-ein-aktie-stuerzt-auf-rekordtief-a-4a251418-01da-475f-af3a-673d80142fc8#ref=rss",
+      "headline": "Håkan Samuelsson: Volvo beruft Krisentreffen ein, Aktie stürzt auf Rekordtief",
+      "takeaway": "Alarm bei Volvo: Konzernchef Håkan Samuelsson bestellt die Belegschaft per Mail zum Krisentreffen ein und bezeichnet die Lage unumwunden als „kritisch“. Die Aktie stürzt ab.",
+      "topic": "Krisentreffen",
+      "tags": [
+        "Krisentreffen",
+        "Samuelsson",
+        "Rekordtief",
+        "Volvo"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/hakan-samuelsson-volvo-beruft-krisentreffen-ein-aktie-stuerzt-auf-rekordtief-a-4a251418-01da-475f-af3a-673d80142fc8#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "headline": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+      "takeaway": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
+      "topic": "Last-Minute",
+      "tags": [
+        "Last-Minute",
+        "Holiday",
+        "Perfect",
+        "Aura"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "takeaway": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives …",
+      "topic": "Elizabeth",
+      "tags": [
+        "Elizabeth",
+        "Warren",
+        "sharpening",
+        "industry"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "netzpolitik",
+      "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
+      "headline": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+      "takeaway": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild) – CC-BY 4.0 : Better Images of AI / Fanny Maurel Um den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung …",
+      "topic": "Öffentliche",
+      "tags": [
+        "Öffentliche",
+        "Verwaltung",
+        "KI-Einsatz",
+        "Hürden"
+      ],
+      "sources": [
+        {
+          "src": "netzpolitik",
+          "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten",
+      "headline": "Pflegereform: Damit stopft die Regierung nur Löcher",
+      "takeaway": "Diese Reform ist ein Spargesetz zulasten der Pflegebedürftigen. Und sie hilft nur ein paar Monate. Drängende Entscheidungen schiebt die Regierung vor sich her.",
+      "topic": "Pflegereform",
+      "tags": [
+        "Pflegereform",
+        "Regierung",
+        "Löcher",
+        "Damit"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/hazelight-studios-it-takes-another-two-schickt-vater-und-tochter-ins-abenteuer-2612-216293.html",
+      "headline": "Hazelight Studios: It Takes Another Two schickt Vater und Tochter ins Abenteuer",
+      "takeaway": "Im Nachfolger des erfolgreichen Koopspiels It Takes Two erleben Vater Cody und seine Tochter Rosie gemeinsam ein neues Abenteuer. ( Actionspiel , Spiele )",
+      "topic": "Hazelight",
+      "tags": [
+        "Hazelight",
+        "Abenteuer",
+        "Studios",
+        "Another"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/hazelight-studios-it-takes-another-two-schickt-vater-und-tochter-ins-abenteuer-2612-216293.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-glaeserne-manufaktur-in-dresden-wird-chip-entwicklungszentrum-a-427fc2a1-3f7c-4601-86b4-10122fc6ec91#ref=rss",
+      "headline": "Volkswagen: Gläserne Manufaktur in Dresden wird Chip-Entwicklungszentrum",
+      "takeaway": "Die Autoproduktion in der Gläsernen Manufaktur in Dresden ist Geschichte, jetzt will Volkswagen dort Chips entwickeln. Die rund 280 Beschäftigten sollen so eine Ersatzbeschäftigung bekommen.",
+      "topic": "Chip-Entwicklungszentrum",
+      "tags": [
+        "Chip-Entwicklungszentrum",
+        "Volkswagen",
+        "Manufaktur",
+        "Gläserne"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-glaeserne-manufaktur-in-dresden-wird-chip-entwicklungszentrum-a-427fc2a1-3f7c-4601-86b4-10122fc6ec91#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "heise",
+      "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "headline": "Lokale KI macht Tippen überflüssig | c't 3003",
+      "takeaway": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
+      "topic": "Lokale",
+      "tags": [
+        "Lokale",
+        "Tippen",
+        "überflüssig",
+        "macht"
+      ],
+      "sources": [
+        {
+          "src": "heise",
+          "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss",
-      "headline": "EU legt Entwurf für digitalen Euro vor",
-      "takeaway": "Die Europäische Union treibt den digitalen Euro voran. Das virtuelle Bargeld soll helfen, die Unabhängigkeit von amerikanischen Zahlungsdiensteistern zu erhöhen.",
-      "topic": "Entwurf",
+      "url": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss",
+      "headline": "Strompreis: Ihre Kosten steigen? Das sollten Sie jetzt wissen",
+      "takeaway": "Viele Versorger erhöhen ihre Preise für die Kilowattstunde Strom. Was Verbraucherinnen und Verbraucher dagegen tun können, wie man am besten spart und was eigentlich aus der Stromsteuersenkung …",
+      "topic": "Strompreis",
       "tags": [
-        "Entwurf",
-        "digitalen",
-        "legt"
+        "Strompreis",
+        "Kosten",
+        "Ihre",
+        "steigen"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html",
-      "headline": "Erneuerbare Energien: Energie-Einigung auf den letzten Drücker – Biogas-Bauern freuen sich",
-      "takeaway": "Die Förderung von Solar- und Windstrom drohte auszulaufen. Jetzt steht der EEG-Kompromiss zwischen Union und SPD. Und Stromleitungen soll es vor allem überirdisch geben.",
-      "topic": "Energie-Einigung",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "headline": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "takeaway": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "topic": "US-Iran",
       "tags": [
-        "Energie-Einigung",
-        "Biogas-Bauern",
-        "Erneuerbare",
-        "Energien"
+        "US-Iran",
+        "August",
+        "Oil",
+        "lowest"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/eeg-kompromiss-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html"
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
-      "takeaway": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet …",
-      "topic": "Smartwatches",
+      "src": "golem",
+      "url": "https://www.golem.de/news/amazon-staffel-3-von-fallout-startet-im-sommer-2027-2612-216291.html",
+      "headline": "Amazon: Staffel 3 von Fallout startet im Sommer 2027",
+      "takeaway": "Amazon zeigt den ersten Teaser zu Staffel 3 von Fallout. Darin ist ein Kampfroboter zu sehen, der an Liberty Prime aus den Spielen erinnert. ( Filme & Serien , Amazon )",
+      "topic": "Staffel",
       "tags": [
-        "Smartwatches",
-        "Fortschritte",
-        "Fit",
-        "sportlichen"
+        "Staffel",
+        "Fallout",
+        "Amazon",
+        "Sommer"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Fit ins neue Jahr: Mit diesen Smartwatches trackst du deine sportlichen Fortschritte",
-      "takeaway": "Eine Smartwatch hilft dabei, selbst kleine sportliche Erfolge sichtbar zu machen. Dafür muss es aber nicht immer direkt eine der Teuersten sein. Wie verraten, mit welchen Modellen du gut ausgestattet …",
-      "topic": "Smartwatches",
-      "tags": [
-        "Smartwatches",
-        "Fortschritte",
-        "Fit",
-        "sportlichen"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/sams-club-coupon/",
-      "headline": "Sam's Club Promo Codes and Membership Deals for December 2026",
-      "takeaway": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
-      "topic": "Membership",
-      "tags": [
-        "Membership",
-        "December",
-        "Promo",
-        "Codes"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/sams-club-coupon/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/naturepedic-promo-code/",
-      "headline": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
-      "takeaway": "Shop the Naturepedic sale this December 2026.",
-      "topic": "Naturepedic",
-      "tags": [
-        "Naturepedic",
-        "Pillows",
-        "Promo",
-        "Codes"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/naturepedic-promo-code/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-      "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
-      "takeaway": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems …",
-      "topic": "unemployment",
-      "tags": [
-        "unemployment",
-        "targeted",
-        "attacks",
-        "systems"
-      ],
-      "sources": [
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+          "src": "golem",
+          "url": "https://www.golem.de/news/amazon-staffel-3-von-fallout-startet-im-sommer-2027-2612-216291.html"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
-    "dateLabel": "Folge vom 10.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2263-spd-manuela-schwesig-will-chefin-werden-geldpolitik-fed-erhoht-leitzins-trotz-trumps-einspruch",
+    "title": "Wirtschaft: Die zwei Wirklichkeiten der Deutschen",
+    "dateLabel": "Folge vom 11.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2264-wirtschaft-die-zwei-wirklichkeiten-der-deutschen",
     "takeaways": [
-      "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team.",
-      "Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
+      "Die deutsche Wirtschaft lebt in zwei Wirklichkeiten gleichzeitig: Hier ein marodes Land in Stagnation, dort die Hochburg für Zukunftsindustrien.",
+      "Zwischen beiden fehlt eine entscheidende Sache.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
