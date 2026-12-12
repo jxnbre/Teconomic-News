@@ -1,30 +1,102 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T15:52:00.748503+01:00",
-  "updatedAtLabel": "11.12.2026, 15:52 Uhr",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T08:35:33.754494+01:00",
+  "updatedAtLabel": "12.12.2026, 08:35 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84#ref=rss",
-      "headline": "Volkswagen will Chips künftig selbst entwickeln",
-      "takeaway": "Die Disziplin, Märkte von hinten aufzurollen, ist Volkswagen nur zu vertraut. Modelle wie der Kompaktvan Touran und das SUV Tiguan sind ein Beispiel dafür. Jetzt versuchen sich die Wolfsburger an …",
-      "topic": "Volkswagen",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/us-regierungsgeschaefte-kurz-vor-ablauf-der-frist-us-kongress-beschliesst-haushalt/100277227.html",
+      "headline": "US-Regierungsgeschäfte: Kurz vor Ablauf der Frist: US-Kongress beschließt Haushalt",
+      "takeaway": "In der Nacht läuft die Finanzierung der US-Regierungsgeschäfte aus. Kurz zuvor einigt sich der Kongress auf einen Übergangshaushalt. Um einen Shutdown zu verhindern, fehlt nun noch ein Schritt.",
+      "topic": "US-Regierungsgeschäfte",
       "tags": [
-        "Volkswagen",
-        "Chips",
-        "entwickeln",
-        "künftig"
+        "US-Regierungsgeschäfte",
+        "US-Kongress",
+        "Haushalt",
+        "Ablauf"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/us-regierungsgeschaefte-kurz-vor-ablauf-der-frist-us-kongress-beschliesst-haushalt/100277227.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/ausland/trumps-regierungsgeschaefte-streit-um-us-haushalt-kommt-es-zum-shutdown/100276959.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+      "headline": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+      "takeaway": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein …",
+      "topic": "Fluggesellschaften",
+      "tags": [
+        "Fluggesellschaften",
+        "Cyberangriff",
+        "Ryanair",
+        "Wizz"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+        },
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-fast-600-000-billigflieger-kunden-a-f6e0015f-d9e2-4199-8c88-af9ca4ca86e3#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
+      "headline": "Statt Automontage: VW will Chips in Dresden entwickeln",
+      "takeaway": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
+      "topic": "Automontage",
+      "tags": [
+        "Automontage",
+        "Dresden",
+        "Statt",
+        "Chips"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html"
+        },
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/lambda-51-vw-will-massgeschneiderte-chips-in-dresden-entwickeln-2612-216302.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-009a1567-2899-47aa-9b38-3f2760eaf4ea#ref=rss",
+      "headline": "Spritpreise: Bundestag beschließt Spritpreisdeckel und Abschaffung von Zwölf-Uhr-Regel",
+      "takeaway": "Zum Jahreswechsel ändert sich einiges an den Tankstellen. Der Spritpreisdeckel kommt, eine Regel fällt wieder weg. Beides muss noch den Bundesrat passieren.",
+      "topic": "Spritpreisdeckel",
+      "tags": [
+        "Spritpreisdeckel",
+        "Zwölf-Uhr-Regel",
+        "Spritpreise",
+        "Abschaffung"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-009a1567-2899-47aa-9b38-3f2760eaf4ea#ref=rss"
         },
         {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Volkswagen-will-in-Glaeserner-Manufaktur-kuenftig-Chips-entwickeln-id31635938.html"
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-41acdedc-2c49-4a84-bc13-879bfbe528a3#ref=rss"
         }
       ]
     },
@@ -54,261 +126,201 @@
     },
     {
       "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-      "takeaway": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-      "topic": "Gottheimer",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/politik/deutschland/unternehmensnachfolge-dihk-warnt-vor-historischer-luecke/100277065.html",
+      "headline": "Nachfolgereport 2026: Tausende Mittelständler finden keine Nachfolger",
+      "takeaway": "29 Prozent der Unternehmer denken ans Aufgeben, offenbart ein DIHK-Report. Woran die Unternehmensnachfolge im Mittelstand scheitert und wo die Lage dramatisch ist.",
+      "topic": "Nachfolgereport",
       "tags": [
-        "Gottheimer",
-        "Nvidia",
-        "Jensen",
-        "Huang"
+        "Nachfolgereport",
+        "Mittelständler",
+        "Nachfolger",
+        "Tausende"
       ],
       "sources": [
         {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-      "headline": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-      "takeaway": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
-      "topic": "Tis",
-      "tags": [
-        "Tis",
-        "plugging",
-        "viewers",
-        "season"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/hakan-samuelsson-volvo-beruft-krisentreffen-ein-aktie-stuerzt-auf-rekordtief-a-4a251418-01da-475f-af3a-673d80142fc8#ref=rss",
-      "headline": "Håkan Samuelsson: Volvo beruft Krisentreffen ein, Aktie stürzt auf Rekordtief",
-      "takeaway": "Alarm bei Volvo: Konzernchef Håkan Samuelsson bestellt die Belegschaft per Mail zum Krisentreffen ein und bezeichnet die Lage unumwunden als „kritisch“. Die Aktie stürzt ab.",
-      "topic": "Krisentreffen",
-      "tags": [
-        "Krisentreffen",
-        "Samuelsson",
-        "Rekordtief",
-        "Volvo"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/hakan-samuelsson-volvo-beruft-krisentreffen-ein-aktie-stuerzt-auf-rekordtief-a-4a251418-01da-475f-af3a-673d80142fc8#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
-      "headline": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
-      "takeaway": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
-      "topic": "Last-Minute",
-      "tags": [
-        "Last-Minute",
-        "Holiday",
-        "Perfect",
-        "Aura"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "takeaway": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives …",
-      "topic": "Elizabeth",
-      "tags": [
-        "Elizabeth",
-        "Warren",
-        "sharpening",
-        "industry"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
-      "headline": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
-      "takeaway": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild) – CC-BY 4.0 : Better Images of AI / Fanny Maurel Um den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung …",
-      "topic": "Öffentliche",
-      "tags": [
-        "Öffentliche",
-        "Verwaltung",
-        "KI-Einsatz",
-        "Hürden"
-      ],
-      "sources": [
-        {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten",
-      "headline": "Pflegereform: Damit stopft die Regierung nur Löcher",
-      "takeaway": "Diese Reform ist ein Spargesetz zulasten der Pflegebedürftigen. Und sie hilft nur ein paar Monate. Drängende Entscheidungen schiebt die Regierung vor sich her.",
-      "topic": "Pflegereform",
-      "tags": [
-        "Pflegereform",
-        "Regierung",
-        "Löcher",
-        "Damit"
-      ],
-      "sources": [
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/pflegereform-bundesregierung-angehoerige-beitraege-kosten"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/hazelight-studios-it-takes-another-two-schickt-vater-und-tochter-ins-abenteuer-2612-216293.html",
-      "headline": "Hazelight Studios: It Takes Another Two schickt Vater und Tochter ins Abenteuer",
-      "takeaway": "Im Nachfolger des erfolgreichen Koopspiels It Takes Two erleben Vater Cody und seine Tochter Rosie gemeinsam ein neues Abenteuer. ( Actionspiel , Spiele )",
-      "topic": "Hazelight",
-      "tags": [
-        "Hazelight",
-        "Abenteuer",
-        "Studios",
-        "Another"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/hazelight-studios-it-takes-another-two-schickt-vater-und-tochter-ins-abenteuer-2612-216293.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-glaeserne-manufaktur-in-dresden-wird-chip-entwicklungszentrum-a-427fc2a1-3f7c-4601-86b4-10122fc6ec91#ref=rss",
-      "headline": "Volkswagen: Gläserne Manufaktur in Dresden wird Chip-Entwicklungszentrum",
-      "takeaway": "Die Autoproduktion in der Gläsernen Manufaktur in Dresden ist Geschichte, jetzt will Volkswagen dort Chips entwickeln. Die rund 280 Beschäftigten sollen so eine Ersatzbeschäftigung bekommen.",
-      "topic": "Chip-Entwicklungszentrum",
-      "tags": [
-        "Chip-Entwicklungszentrum",
-        "Volkswagen",
-        "Manufaktur",
-        "Gläserne"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-glaeserne-manufaktur-in-dresden-wird-chip-entwicklungszentrum-a-427fc2a1-3f7c-4601-86b4-10122fc6ec91#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "heise",
-      "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "headline": "Lokale KI macht Tippen überflüssig | c't 3003",
-      "takeaway": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
-      "topic": "Lokale",
-      "tags": [
-        "Lokale",
-        "Tippen",
-        "überflüssig",
-        "macht"
-      ],
-      "sources": [
-        {
-          "src": "heise",
-          "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss",
-      "headline": "Strompreis: Ihre Kosten steigen? Das sollten Sie jetzt wissen",
-      "takeaway": "Viele Versorger erhöhen ihre Preise für die Kilowattstunde Strom. Was Verbraucherinnen und Verbraucher dagegen tun können, wie man am besten spart und was eigentlich aus der Stromsteuersenkung …",
-      "topic": "Strompreis",
-      "tags": [
-        "Strompreis",
-        "Kosten",
-        "Ihre",
-        "steigen"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/unternehmensnachfolge-dihk-warnt-vor-historischer-luecke/100277065.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "headline": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "takeaway": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "topic": "US-Iran",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "takeaway": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "topic": "Ryanair",
       "tags": [
-        "US-Iran",
-        "August",
-        "Oil",
-        "lowest"
+        "Ryanair",
+        "Jet2",
+        "passengers",
+        "breach"
       ],
       "sources": [
         {
           "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss",
+      "headline": "Deutsche Bahn: Nur jeder zweite Zug zwischen Hamburg und Berlin pünktlich",
+      "takeaway": "Der Pendlerfrust auf der Bahnstrecke zwischen Berlin und Hamburg ist fast schon deutsches Kulturgut. Neue Zahlen zeigen, dass Verspätungen dort immer noch die Regel sind – trotz milliardenschwerer …",
+      "topic": "Deutsche",
+      "tags": [
+        "Deutsche",
+        "Hamburg",
+        "Berlin",
+        "Bahn"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Hacker-stehlen-Daten-von-fast-600-000-Billigflieger-Kunden-id31638372.html",
+      "headline": "Ryanair und Wizz Air betroffen: Hacker stehlen Daten von fast 600.000 Billigflieger-Kunden",
+      "takeaway": "Über einen Zahlungsdienstleister gelangen Hacker offenbar an die persönlichen Daten von rund 575.000 Passagieren der Airlines Ryanair, Wizz Air und Jet2. Die Angreifer erbeuten Namen, Kontaktdaten …",
+      "topic": "Billigflieger-Kunden",
+      "tags": [
+        "Billigflieger-Kunden",
+        "Ryanair",
+        "Hacker",
+        "Daten"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Hacker-stehlen-Daten-von-fast-600-000-Billigflieger-Kunden-id31638372.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/amazon-staffel-3-von-fallout-startet-im-sommer-2027-2612-216291.html",
-      "headline": "Amazon: Staffel 3 von Fallout startet im Sommer 2027",
-      "takeaway": "Amazon zeigt den ersten Teaser zu Staffel 3 von Fallout. Darin ist ein Kampfroboter zu sehen, der an Liberty Prime aus den Spielen erinnert. ( Filme & Serien , Amazon )",
-      "topic": "Staffel",
+      "url": "https://www.golem.de/news/30-jahre-daggerfall-als-the-elder-scrolls-die-grenzen-der-open-world-sprengte-2612-216250.html",
+      "headline": "30 Jahre Daggerfall: Als The Elder Scrolls die Grenzen der Open World sprengte",
+      "takeaway": "15.000 Schauplätze, enorme Freiheiten und gnadenlose Dungeons: Wir haben Bethesdas ambitioniertes Rollenspiel nach 30 Jahren erneut ausprobiert. Von Benedikt Plass-Fleßenkämper ( The Elder Scrolls  …",
+      "topic": "Daggerfall",
       "tags": [
-        "Staffel",
-        "Fallout",
-        "Amazon",
-        "Sommer"
+        "Daggerfall",
+        "Scrolls",
+        "Grenzen",
+        "Elder"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/amazon-staffel-3-von-fallout-startet-im-sommer-2027-2612-216291.html"
+          "url": "https://www.golem.de/news/30-jahre-daggerfall-als-the-elder-scrolls-die-grenzen-der-open-world-sprengte-2612-216250.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/uber-eats-promo-code/",
+      "headline": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "takeaway": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+      "topic": "December",
+      "tags": [
+        "December",
+        "Promo",
+        "Codes",
+        "Uber"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/uber-eats-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/adorama-promo-code/",
+      "headline": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+      "takeaway": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
+      "topic": "December",
+      "tags": [
+        "December",
+        "Adorama",
+        "Camera",
+        "Coupon"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/adorama-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/windows-11-datei-explorer-blockierende-apps-anzeigen-1777241/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Windows 11: So löst Microsoft ein Jahrzehnte altes Explorer-Problem",
+      "takeaway": "Wer in Windows 11 einen Ordner bearbeiten wollte, scheiterte oft an der Fehlermeldung, dass dieser aktuell von einer App verwendet wird. Welche das war, blieb offen. Das soll sich mit einem Update …",
+      "topic": "Explorer-Problem",
+      "tags": [
+        "Explorer-Problem",
+        "Jahrzehnte",
+        "Microsoft",
+        "Windows"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/windows-11-datei-explorer-blockierende-apps-anzeigen-1777241/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "heise",
+      "url": "https://www.heise.de/news/Was-schenkt-man-IT-Nerds-c-t-uplink-11557476.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "headline": "Was schenkt man IT-Nerds? | c’t uplink",
+      "takeaway": "Im c’t uplink sprechen wir über unsere Geschenkideen für Technikfans.",
+      "topic": "IT-Nerds",
+      "tags": [
+        "IT-Nerds",
+        "schenkt",
+        "uplink",
+        "man"
+      ],
+      "sources": [
+        {
+          "src": "heise",
+          "url": "https://www.heise.de/news/Was-schenkt-man-IT-Nerds-c-t-uplink-11557476.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "takeaway": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "topic": "Zoox",
+      "tags": [
+        "Zoox",
+        "shape-shifting",
+        "co-founder",
+        "delivery"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
         }
       ]
     }
