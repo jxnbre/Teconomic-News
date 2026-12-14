@@ -1,326 +1,342 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T14:07:48.518417+01:00",
-  "updatedAtLabel": "13.12.2026, 14:07 Uhr",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T23:16:17.799867+01:00",
+  "updatedAtLabel": "14.12.2026, 23:16 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-spd-spd-praesidium-will-schwesig-und-gibt-ihr-freie-hand/100277387.html",
-      "headline": "Führungswechsel bei der SPD: SPD-Präsidium will Schwesig - und gibt ihr freie Hand",
-      "takeaway": "Manuela Schwesig soll für die SPD an der Parteispitze stehen – das Präsidium nominiert sie einstimmig. Die „Frau gegen Blau“ soll selbst schauen, wer dort künftig an ihrer Seite stehen könnte.",
-      "topic": "Führungswechsel",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "takeaway": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+      "topic": "Google",
       "tags": [
-        "Führungswechsel",
-        "SPD-Präsidium",
-        "Schwesig",
-        "Hand"
+        "Google",
+        "Gemini",
+        "Muse",
+        "Dots"
       ],
       "sources": [
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-spd-spd-praesidium-will-schwesig-und-gibt-ihr-freie-hand/100277387.html"
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
         },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/parteivorsitz-spd-praesidium-will-schwesig-und-gibt-ihr-freie-hand/100277167.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/service/immobilien-kaeufer-koennen-auf-preisnachlaesse-hoffen-zinsen-steigen-a-4d907800-f8ac-4606-b70a-3081e7e4a324#ref=rss",
-      "headline": "Immobilien: Käufer können auf Preisnachlässe hoffen – Zinsen steigen",
-      "takeaway": "Fast 10.000 Euro weniger bei Wohnungen, rund 25.000 Euro bei Häusern: Angesichts steigender Immobilienzinsen lohnt sich für Käufer laut einer neuen Auswertung das Verhandeln. Dabei gilt jedoch eine …",
-      "topic": "Preisnachlässe",
-      "tags": [
-        "Preisnachlässe",
-        "Immobilien",
-        "Käufer",
-        "Zinsen"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/service/immobilien-kaeufer-koennen-auf-preisnachlaesse-hoffen-zinsen-steigen-a-4d907800-f8ac-4606-b70a-3081e7e4a324#ref=rss"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/finanzen/immobilien/immobilien-kaeufer-koennen-auf-preisnachlaesse-hoffen-zinsen-steigen-a-76c26775-816d-4887-8c53-173c54d15c8c#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/historiker-laesst-gpt-6-3-astra-200-000-mikrofilm-bilder-fuer-100-dollar-scannen/",
-      "headline": "Historiker lässt GPT-6.3 Astra 200.000 Mikrofilm-Bilder für 100 Dollar scannen",
-      "takeaway": "OpenAIs GPT-6.3 Astra hat in einem Test des Historikers Mark Humphries gelernt, einen Mikrofilm-Scanner per Computer Use eigenständig zu bedienen, inklusive Fokus, Zoom und Dateibenennung. Pro Seite …",
-      "topic": "Mikrofilm-Bilder",
-      "tags": [
-        "Mikrofilm-Bilder",
-        "Historiker",
-        "GPT-6",
-        "Astra"
-      ],
-      "sources": [
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/historiker-laesst-gpt-6-3-astra-200-000-mikrofilm-bilder-fuer-100-dollar-scannen/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/konjunktur/hde-umfrage-stimmung-im-weihnachtsgeschaeft-truebt-sich-weiter-ein/100277393.html",
-      "headline": "HDE-Umfrage: HDE-Unternehmensumfrage zeigt: Stimmung im Weihnachtsgeschäft trübt sich weiter ein",
-      "takeaway": "Bei einer Befragung von Unternehmen zum Weihnachtsgeschäft scheint sich kein Aufwärtstrend zu zeigen. Auch die Ergebnisse vor dem dritten Advent zeigen eine getrübte Handelsstimmung.",
-      "topic": "HDE-Unternehmensumfrage",
-      "tags": [
-        "HDE-Unternehmensumfrage",
-        "Weihnachtsgeschäft",
-        "HDE-Umfrage",
-        "Stimmung"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/konjunktur/hde-umfrage-stimmung-im-weihnachtsgeschaeft-truebt-sich-weiter-ein/100277393.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/politik/weltwirtschaft/russland-umging-sanktionen-per-milliarden-geldwaesche-via-tether-a-39a7ab17-009d-475d-a38a-3b7cab2dc4f1#ref=rss",
-      "headline": "Russland umging Sanktionen per Milliarden-Geldwäsche via Tether",
-      "takeaway": "Aufgrund von Sanktionen sind viele russische Unternehmen eigentlich vom westlichen Zahlungsverkehr abgeschnitten. Mithilfe eines Moskauer Fintechs gelang es jedoch offenbar, dennoch …",
-      "topic": "Milliarden-Geldwäsche",
-      "tags": [
-        "Milliarden-Geldwäsche",
-        "Sanktionen",
-        "Russland",
-        "Tether"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/russland-umging-sanktionen-per-milliarden-geldwaesche-via-tether-a-39a7ab17-009d-475d-a38a-3b7cab2dc4f1#ref=rss"
+          "src": "wired",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html",
-      "headline": "IPO: OpenAI könnte Anfang 2027 an die Börse gehen",
-      "takeaway": "Nach Zögern versucht OpenAI wohl, so schnell wie möglich auch an die Börse zu kommen. Anlass könnte der Erfolg von Anthropic sein. ( OpenAI , Börse )",
-      "topic": "OpenAI",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "takeaway": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "topic": "Skydive",
       "tags": [
+        "Skydive",
         "OpenAI",
-        "Anfang",
-        "Börse",
-        "IPO"
+        "voice-controlled",
+        "high-speed"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "takeaway": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "topic": "Rewind",
+      "tags": [
+        "Rewind",
+        "Apple",
+        "Recap",
+        "Siri"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        },
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "zeit",
-      "url": "https://www.zeit.de/2026-12/elektroflugzeug-china-deutsche-wirtschaft",
-      "headline": "Elektroflugzeug in China: Bald kommen auch die E-Flugzeuge aus China",
-      "takeaway": "Nach den E-Autos sind E-Flugzeuge und Flugtaxis das nächste große Ding. China hat das längst verstanden. Doch Deutschland sitzt tief in der Anti-Öko-Falle.",
-      "topic": "Elektroflugzeug",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/euro-banknoten-ezb-motive-christine-lagarde",
+      "headline": "Euro-Banknoten: Vögel und Flüsse zieren künftig neue Euro-Geldscheine",
+      "takeaway": "Die Entscheidung ist gefallen: Auf den neuen Euronoten sind Vögel und Flüsse zu sehen. Zudem zeigen sie EU-Institutionen, wie die EZB mitteilte.",
+      "topic": "Euro-Geldscheine",
       "tags": [
-        "Elektroflugzeug",
-        "E-Flugzeuge",
-        "China",
-        "Bald"
+        "Euro-Geldscheine",
+        "Euro-Banknoten",
+        "Flüsse",
+        "Vögel"
       ],
       "sources": [
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/2026-12/elektroflugzeug-china-deutsche-wirtschaft"
-        }
-      ]
-    },
-    {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/neue-analyse-widerspricht-ki-kritikern-kreativitaet-und-urteilsvermoegen-sind-kein-dauerhaftes-hindernis/",
-      "headline": "Neue Analyse widerspricht KI-Kritikern: Kreativität und Urteilsvermögen sind kein dauerhaftes Hindernis",
-      "takeaway": "Benjamin Todd argumentiert in einer umfassenden Analyse, dass KI sich auch bei schwer überprüfbaren Aufgaben wie philosophischem Denken oder Rechtsanalysen rapide verbessert, nur mit Zeitverzug. Laut …",
-      "topic": "Urteilsvermögen",
-      "tags": [
-        "Urteilsvermögen",
-        "KI-Kritikern",
-        "Kreativität",
-        "Hindernis"
-      ],
-      "sources": [
+          "url": "https://www.zeit.de/wirtschaft/2026-12/euro-banknoten-ezb-motive-christine-lagarde"
+        },
         {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/neue-analyse-widerspricht-ki-kritikern-kreativitaet-und-urteilsvermoegen-sind-kein-dauerhaftes-hindernis/"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/europa/gemeinschaftswaehrung-eisvogel-oder-maria-callas-ezb-zeigt-neue-euro-banknoten/100277438.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/service/einzelhandel-beklagt-schleppendes-weihnachtsgeschaeft-a-38f8f971-5c14-46e5-860f-ccef038e4aaa#ref=rss",
-      "headline": "Einzelhandel beklagt schleppendes Weihnachtsgeschäft",
-      "takeaway": "Fast drei von vier Einzelhändlern sind einer Umfrage zufolge unzufrieden mit den bisherigen Verkäufen in der Weihnachtszeit. Dennoch hofft ihr Verband noch auf einen »versöhnlichen Jahresabschluss«.",
-      "topic": "Weihnachtsgeschäft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Boeing-kassiert-naechsten-Rueckschlag-bei-der-777X-id31644738.html",
+      "headline": "Folgen für die Lufthansa?: Boeing kassiert nächsten Rückschlag bei der 777X",
+      "takeaway": "Eigentlich sollte die 777X bereits seit 2020 fliegen. Doch technische Probleme werfen Hersteller Boeing immer wieder zurück. Nun gibt es wieder schlechte Nachrichten. Für den Erstkunden Lufthansa …",
+      "topic": "Rückschlag",
       "tags": [
-        "Weihnachtsgeschäft",
-        "Einzelhandel",
-        "schleppendes",
-        "beklagt"
+        "Rückschlag",
+        "Lufthansa",
+        "Folgen",
+        "Boeing"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/service/einzelhandel-beklagt-schleppendes-weihnachtsgeschaeft-a-38f8f971-5c14-46e5-860f-ccef038e4aaa#ref=rss"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Boeing-kassiert-naechsten-Rueckschlag-bei-der-777X-id31644738.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/industrie/grossraumjet-777x-neuer-rueckschlag-bei-boeings-777x-lufthansa-wartet/100277689.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "takeaway": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "topic": "Instagram",
+      "tags": [
+        "Instagram",
+        "Facebook",
+        "WhatsApp",
+        "Meta"
+      ],
+      "sources": [
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "gruenderszene",
+      "url": "https://www.businessinsider.de/gruenderszene/dhdl-dieses-gruenderpaar-macht-millionen-mit-krimispielen-doch-der-deal-mit-judith-williams-platzte/x4zvgfq/",
+      "headline": "Krimi Games: Judith Williams schlägt zu, die Gründer sagen Ja – doch nach DHDL platzt der Deal",
+      "takeaway": "Weihnachten ist die Zeit der Besinnlichkeit. Oder eben die Zeit, in der die Familie gemeinsam einen Mordfall aufklärt. Das Gründerpaar Timothy Friedl (32) und Stephanie Friedl (30) aus Putzbrunn …",
+      "topic": "Williams",
+      "tags": [
+        "Williams",
+        "Gründer",
+        "Judith",
+        "Krimi"
+      ],
+      "sources": [
+        {
+          "src": "gruenderszene",
+          "url": "https://www.businessinsider.de/gruenderszene/dhdl-dieses-gruenderpaar-macht-millionen-mit-krimispielen-doch-der-deal-mit-judith-williams-platzte/x4zvgfq/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "gruenderszene",
+      "url": "https://www.businessinsider.de/gruenderszene/baetter-bei-dhdl-matcha-startup-begeistert-die-loewen-doch-einen-deal-schlagen-sie-aus/d77fwmr/",
+      "headline": "Influencerin Jo Wünsche bringt Matcha mit Zimtbrötchen-Geschmack zu DHDL – für einen Deal reicht es nicht",
+      "takeaway": "Matcha mit Erdbeer-, Schokoladen- oder Zimtbrötchen-Geschmack: Mit ungewöhnlichen Sorten wollen Jo Wünsche (27) und Alexander Djordjevic (38) eine neue Zielgruppe für das japanische Grünteepulver …",
+      "topic": "Zimtbrötchen-Geschmack",
+      "tags": [
+        "Zimtbrötchen-Geschmack",
+        "Influencerin",
+        "Wünsche",
+        "Matcha"
+      ],
+      "sources": [
+        {
+          "src": "gruenderszene",
+          "url": "https://www.businessinsider.de/gruenderszene/baetter-bei-dhdl-matcha-startup-begeistert-die-loewen-doch-einen-deal-schlagen-sie-aus/d77fwmr/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html",
+      "headline": "Software: Oracle übertrifft trotz KI-Sorgen Markterwartungen",
+      "takeaway": "Der US-Technologiekonzern stellt für das laufende Quartal ein Umsatzwachstum von 36 bis 40 Prozent in Aussicht. Oracle-Aktien legen nachbörslich deutlich zu.",
+      "topic": "Markterwartungen",
+      "tags": [
+        "Markterwartungen",
+        "KI-Sorgen",
+        "Software",
+        "Oracle"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "headline": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "takeaway": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "topic": "Oracle",
+      "tags": [
+        "Oracle",
+        "earnings",
+        "revenue",
+        "stock"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "arstechnica",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "headline": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "takeaway": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "topic": "surveillance",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "takeaway": "The NemesIIS fallout is still very much in play.",
+      "topic": "Windows",
       "tags": [
-        "surveillance",
-        "outbreaks",
-        "trigger",
-        "disease"
+        "Windows",
+        "One",
+        "vulnerabilities",
+        "critical"
       ],
       "sources": [
         {
           "src": "arstechnica",
-          "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/review/rocco-essential-fridge/",
-      "headline": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "takeaway": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "topic": "Essential",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "headline": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "takeaway": "\"The booster is meant to land with tiny residuals.\"",
+      "topic": "Starship",
       "tags": [
-        "Essential",
-        "Fridge",
-        "Review",
-        "Rocco"
+        "Starship",
+        "SpaceX",
+        "engines",
+        "earlier"
       ],
       "sources": [
         {
-          "src": "wired",
-          "url": "https://www.wired.com/review/rocco-essential-fridge/"
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "headline": "Kodiak launches daily driverless freight runs in Texas",
+      "takeaway": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The …",
+      "topic": "Kodiak",
+      "tags": [
+        "Kodiak",
+        "Texas",
+        "driverless",
+        "launches"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "headline": "The EPA is about to pull the plug on 30 years of environmental records",
+      "takeaway": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and …",
+      "topic": "EPA",
+      "tags": [
+        "EPA",
+        "environmental",
+        "records",
+        "about"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/nordkorea-ki-chatbot-analyse-1775899/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Nordkorea startet KI-Chatbot: Propaganda oder echter Fortschritt?",
-      "takeaway": "Die nordkoreanische Regierung schottet ihre Bürger:innen ab und beschränkt dabei, auf welche Online-Inhalte sie zugreifen dürfen. Dasselbe soll auch für den ersten öffentlich vorgestellten Chatbot …",
-      "topic": "Fortschritt",
+      "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Project Vellum: Was hinter Metas geheimem KI-Buchprojekt steckt",
+      "takeaway": "Um ihre KI-Modelle zu trainieren, sind Anbieter wie Anthropic, Apple oder Meta auf immer neue Inhalte angewiesen. Eine günstige und legale Art der Beschaffung scheint das Einscannen von Büchern zu …",
+      "topic": "KI-Buchprojekt",
       "tags": [
-        "Fortschritt",
-        "KI-Chatbot",
-        "Propaganda",
-        "Nordkorea"
+        "KI-Buchprojekt",
+        "Project",
+        "Vellum",
+        "Metas"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/nordkorea-ki-chatbot-analyse-1775899/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
-      "headline": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-      "takeaway": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
-      "topic": "Community",
-      "tags": [
-        "Community",
-        "Started",
-        "Threads",
-        "Gilded"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/pharma/astrazeneca-plant-milliardenuebernahme-in-den-usa-a-34c59587-fbdf-4040-8faa-30ef93a54554#ref=rss",
-      "headline": "AstraZeneca plant Milliardenübernahme in den USA",
-      "takeaway": "In der Pharmabranche kündigt sich eine weitere Milliardenübernahme an: Mit dem Kauf des US-Unternehmens Rhythm Pharmaceuticals will sich AstraZeneca aus Großbritannien im Geschäft mit Präparaten …",
-      "topic": "Milliardenübernahme",
-      "tags": [
-        "Milliardenübernahme",
-        "AstraZeneca",
-        "USA",
-        "plant"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/pharma/astrazeneca-plant-milliardenuebernahme-in-den-usa-a-34c59587-fbdf-4040-8faa-30ef93a54554#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/energie/enercon-in-indien-wie-der-windriese-ohne-partner-neu-startet/100274697.html",
-      "headline": "Windkraftkonzern: Was Enercon aus dem Joint-Venture-Streit in Indien lernte",
-      "takeaway": "Nach dem Debakel um das Joint Venture fertigt Enercon wieder in Indien: Warum der Windkonzern nun auf Auftragsfertigung und weltweiten Export setzt.",
-      "topic": "Joint-Venture-Streit",
-      "tags": [
-        "Joint-Venture-Streit",
-        "Windkraftkonzern",
-        "Enercon",
-        "Indien"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/energie/enercon-in-indien-wie-der-windriese-ohne-partner-neu-startet/100274697.html"
+          "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Wirtschaft: Die zwei Wirklichkeiten der Deutschen",
-    "dateLabel": "Folge vom 11.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2264-wirtschaft-die-zwei-wirklichkeiten-der-deutschen",
+    "title": "G20: Gipfel der Nebensächlichkeiten / SPD: Die verzweifelte Suche nach einem Chef",
+    "dateLabel": "Folge vom 14.12. · 9 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2265-g20-gipfel-der-nebensachlichkeiten-spd-die-verzweifelte-suche-nach-einem-chef",
     "takeaways": [
-      "Die deutsche Wirtschaft lebt in zwei Wirklichkeiten gleichzeitig: Hier ein marodes Land in Stagnation, dort die Hochburg für Zukunftsindustrien.",
-      "Zwischen beiden fehlt eine entscheidende Sache.",
-      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/50 Weitere Informationen zu Werbeeinblendungen"
+      "Ab heute treffen sich die Staats- und Regierungschefs der großen Industrie- und Schwellenländer in Miami.",
+      "Erwartungen gibt es wenige, dafür um so mehr Konflikte.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/mehrerfahren Weitere Informationen zu Werbeeinblendungen"
     ]
   }
 }
