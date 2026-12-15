@@ -1,342 +1,330 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T23:16:17.799867+01:00",
-  "updatedAtLabel": "14.12.2026, 23:16 Uhr",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T17:39:57.970296+01:00",
+  "updatedAtLabel": "15.12.2026, 17:39 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "takeaway": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-      "topic": "Google",
+      "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "takeaway": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+      "topic": "Houston",
       "tags": [
-        "Google",
-        "Gemini",
-        "Muse",
-        "Dots"
+        "Houston",
+        "Apple",
+        "Mac",
+        "shipping"
       ],
       "sources": [
         {
           "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
-        },
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "takeaway": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "topic": "Skydive",
-      "tags": [
-        "Skydive",
-        "OpenAI",
-        "voice-controlled",
-        "high-speed"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-        },
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "takeaway": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "topic": "Rewind",
-      "tags": [
-        "Rewind",
-        "Apple",
-        "Recap",
-        "Siri"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+          "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
         },
         {
           "src": "theverge",
-          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+          "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/euro-banknoten-ezb-motive-christine-lagarde",
-      "headline": "Euro-Banknoten: Vögel und Flüsse zieren künftig neue Euro-Geldscheine",
-      "takeaway": "Die Entscheidung ist gefallen: Auf den neuen Euronoten sind Vögel und Flüsse zu sehen. Zudem zeigen sie EU-Institutionen, wie die EZB mitteilte.",
-      "topic": "Euro-Geldscheine",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+      "headline": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+      "takeaway": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der …",
+      "topic": "Fahrassistenten",
       "tags": [
-        "Euro-Geldscheine",
-        "Euro-Banknoten",
-        "Flüsse",
-        "Vögel"
+        "Fahrassistenten",
+        "Teslas",
+        "Licht",
+        "grünes"
       ],
       "sources": [
         {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/euro-banknoten-ezb-motive-christine-lagarde"
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html"
         },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/europa/gemeinschaftswaehrung-eisvogel-oder-maria-callas-ezb-zeigt-neue-euro-banknoten/100277438.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/assisted-driving-eu-gibt-gruenes-licht-fuer-teslas-fahrassistenzsystem-1778741/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Boeing-kassiert-naechsten-Rueckschlag-bei-der-777X-id31644738.html",
-      "headline": "Folgen für die Lufthansa?: Boeing kassiert nächsten Rückschlag bei der 777X",
-      "takeaway": "Eigentlich sollte die 777X bereits seit 2020 fliegen. Doch technische Probleme werfen Hersteller Boeing immer wieder zurück. Nun gibt es wieder schlechte Nachrichten. Für den Erstkunden Lufthansa …",
-      "topic": "Rückschlag",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss",
+      "headline": "EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+      "takeaway": "Das Aus für Diesel und Benziner soll gelockert werden: Das Europaparlament hat sich für eine Aufweichung europäischer Klimaregeln für Neuwagen ausgesprochen. Nun muss der Kompromiss noch mit den …",
+      "topic": "Verbrenner-Aus",
       "tags": [
-        "Rückschlag",
-        "Lufthansa",
-        "Folgen",
-        "Boeing"
+        "Verbrenner-Aus",
+        "EU-Parlament",
+        "Abkehr",
+        "stimmt"
       ],
       "sources": [
         {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Boeing-kassiert-naechsten-Rueckschlag-bei-der-777X-id31644738.html"
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss"
         },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/industrie/grossraumjet-777x-neuer-rueckschlag-bei-boeings-777x-lufthansa-wartet/100277689.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "takeaway": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "topic": "Instagram",
-      "tags": [
-        "Instagram",
-        "Facebook",
-        "WhatsApp",
-        "Meta"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "gruenderszene",
-      "url": "https://www.businessinsider.de/gruenderszene/dhdl-dieses-gruenderpaar-macht-millionen-mit-krimispielen-doch-der-deal-mit-judith-williams-platzte/x4zvgfq/",
-      "headline": "Krimi Games: Judith Williams schlägt zu, die Gründer sagen Ja – doch nach DHDL platzt der Deal",
-      "takeaway": "Weihnachten ist die Zeit der Besinnlichkeit. Oder eben die Zeit, in der die Familie gemeinsam einen Mordfall aufklärt. Das Gründerpaar Timothy Friedl (32) und Stephanie Friedl (30) aus Putzbrunn …",
-      "topic": "Williams",
-      "tags": [
-        "Williams",
-        "Gründer",
-        "Judith",
-        "Krimi"
-      ],
-      "sources": [
-        {
-          "src": "gruenderszene",
-          "url": "https://www.businessinsider.de/gruenderszene/dhdl-dieses-gruenderpaar-macht-millionen-mit-krimispielen-doch-der-deal-mit-judith-williams-platzte/x4zvgfq/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "gruenderszene",
-      "url": "https://www.businessinsider.de/gruenderszene/baetter-bei-dhdl-matcha-startup-begeistert-die-loewen-doch-einen-deal-schlagen-sie-aus/d77fwmr/",
-      "headline": "Influencerin Jo Wünsche bringt Matcha mit Zimtbrötchen-Geschmack zu DHDL – für einen Deal reicht es nicht",
-      "takeaway": "Matcha mit Erdbeer-, Schokoladen- oder Zimtbrötchen-Geschmack: Mit ungewöhnlichen Sorten wollen Jo Wünsche (27) und Alexander Djordjevic (38) eine neue Zielgruppe für das japanische Grünteepulver …",
-      "topic": "Zimtbrötchen-Geschmack",
-      "tags": [
-        "Zimtbrötchen-Geschmack",
-        "Influencerin",
-        "Wünsche",
-        "Matcha"
-      ],
-      "sources": [
-        {
-          "src": "gruenderszene",
-          "url": "https://www.businessinsider.de/gruenderszene/baetter-bei-dhdl-matcha-startup-begeistert-die-loewen-doch-einen-deal-schlagen-sie-aus/d77fwmr/"
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/europa/autoindustrie-eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus-a-486b8203-8521-43c9-a9c2-93babd119010#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html",
-      "headline": "Software: Oracle übertrifft trotz KI-Sorgen Markterwartungen",
-      "takeaway": "Der US-Technologiekonzern stellt für das laufende Quartal ein Umsatzwachstum von 36 bis 40 Prozent in Aussicht. Oracle-Aktien legen nachbörslich deutlich zu.",
-      "topic": "Markterwartungen",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-nach-hackerangriff-internetauftritt-von-ergo-deutschland-bleibt-abgeschaltet/100278052.html",
+      "headline": "Versicherung: Nach Hackerangriff: Internetauftritt von Ergo bleibt abgeschaltet",
+      "takeaway": "Der Munich-Re‑Konzern kommt beim Hochfahren seiner Onlinedienste voran. Beim Versicherer Ergo läuft der operative Geschäftsbetrieb weiter, auch wenn Kunden die App nicht nutzen können.",
+      "topic": "Internetauftritt",
       "tags": [
-        "Markterwartungen",
-        "KI-Sorgen",
-        "Software",
-        "Oracle"
+        "Internetauftritt",
+        "Hackerangriff",
+        "Versicherung",
+        "Ergo"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html"
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-nach-hackerangriff-internetauftritt-von-ergo-deutschland-bleibt-abgeschaltet/100278052.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-etwa-1.000-personen-zu-beginn-des-gefangenenaustauschs-frei/27982126.html",
+      "headline": "+++ Ukraine-Krieg +++: Etwa 1.000 Personen zu Beginn des Gefangenenaustauschs frei",
+      "takeaway": "Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen an ukrainischen Kindern vor ++ Kreml widerspricht Merz' Kritik an Putin +++ Der Newsblog.",
+      "topic": "Gefangenenaustauschs",
+      "tags": [
+        "Gefangenenaustauschs",
+        "Ukraine-Krieg",
+        "Personen",
+        "Beginn"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-etwa-1.000-personen-zu-beginn-des-gefangenenaustauschs-frei/27982126.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/unternehmen/auto/vor-verhandlungen-in-zwickau-vw-tarifkonflikt-erklaert-das-sind-die-groessten-streitpunkte/100277447.html",
+      "headline": "Volkswagen-Tarifkonflikt: IG Metall droht während VW-Verhandlungsrunde mit Warnstreiks",
+      "takeaway": "Nullrunden, Arbeitszeit, gestrichene Zulagen: Volkswagen verlangt von seiner Belegschaft weitreichende Zugeständnisse – und das schnell. Die Gegenseite droht mit Eskalation.",
+      "topic": "Volkswagen-Tarifkonflikt",
+      "tags": [
+        "Volkswagen-Tarifkonflikt",
+        "VW-Verhandlungsrunde",
+        "Warnstreiks",
+        "Metall"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/auto/vor-verhandlungen-in-zwickau-vw-tarifkonflikt-erklaert-das-sind-die-groessten-streitpunkte/100277447.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "headline": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+      "takeaway": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like …",
+      "topic": "Insta360",
+      "tags": [
+        "Insta360",
+        "Toast",
+        "Ink",
+        "pocket-sized"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "headline": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-      "takeaway": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "topic": "Oracle",
+      "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+      "takeaway": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
+      "topic": "Carolina",
       "tags": [
-        "Oracle",
-        "earnings",
-        "revenue",
-        "stock"
+        "Carolina",
+        "Airbus",
+        "North",
+        "production"
       ],
       "sources": [
         {
           "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+          "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/handel/kourtney-kardashian-the-quality-group-uebernimmt-supplement-marke-des-reality-stars-a-6a5d4800-40a6-4cb3-8933-7a475119d5c9#ref=rss",
+      "headline": "Kourtney Kardashian: The Quality Group übernimmt Supplement-Marke des Reality-Stars",
+      "takeaway": "Der Supplement-Konzern aus Elmshorn expandiert weiter im US-Markt. Mit der neuerlichen Übernahme steuert der Finanzinvestor CVC auf einen Milliardenexit zu.",
+      "topic": "Supplement-Marke",
+      "tags": [
+        "Supplement-Marke",
+        "Reality-Stars",
+        "Kardashian",
+        "Kourtney"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/handel/kourtney-kardashian-the-quality-group-uebernimmt-supplement-marke-des-reality-stars-a-6a5d4800-40a6-4cb3-8933-7a475119d5c9#ref=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "headline": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "takeaway": "The NemesIIS fallout is still very much in play.",
-      "topic": "Windows",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+      "headline": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+      "takeaway": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest large retailer to be hit by a …",
+      "topic": "Sainsbury",
       "tags": [
-        "Windows",
-        "One",
-        "vulnerabilities",
-        "critical"
+        "Sainsbury",
+        "Hackers",
+        "cyber-attack",
+        "customers"
       ],
       "sources": [
         {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+          "src": "guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "headline": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "takeaway": "\"The booster is meant to land with tiny residuals.\"",
-      "topic": "Starship",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "headline": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "takeaway": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "topic": "Apple",
       "tags": [
-        "Starship",
-        "SpaceX",
-        "engines",
-        "earlier"
+        "Apple",
+        "Store",
+        "App",
+        "subscriptions"
       ],
       "sources": [
         {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/strompreise-schweden-redet-ueber-kernkraft-und-vergisst-energieausbau-2612-216416.html",
+      "headline": "Strompreise: Schweden redet über Kernkraft und vergisst Energieausbau",
+      "takeaway": "In Schweden steigen die Strompreise und das Land sieht die Schuld im deutschen Atomausstieg. Die tatsächlichen Gründe sind vertraut. ( Strom , Rechenzentrum )",
+      "topic": "Energieausbau",
+      "tags": [
+        "Energieausbau",
+        "Strompreise",
+        "Kernkraft",
+        "Schweden"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/strompreise-schweden-redet-ueber-kernkraft-und-vergisst-energieausbau-2612-216416.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "theverge",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "headline": "Kodiak launches daily driverless freight runs in Texas",
-      "takeaway": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The …",
-      "topic": "Kodiak",
+      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+      "headline": "Tesla gets the green light for FSD rollout in Europe",
+      "takeaway": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to …",
+      "topic": "Europe",
       "tags": [
-        "Kodiak",
-        "Texas",
-        "driverless",
-        "launches"
+        "Europe",
+        "Tesla",
+        "FSD",
+        "rollout"
       ],
       "sources": [
         {
           "src": "theverge",
-          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+          "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "headline": "The EPA is about to pull the plug on 30 years of environmental records",
-      "takeaway": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and …",
-      "topic": "EPA",
+      "src": "wired",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "headline": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "takeaway": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
+      "topic": "Science",
       "tags": [
-        "EPA",
-        "environmental",
-        "records",
-        "about"
+        "Science",
+        "Implant",
+        "Making",
+        "Living"
       ],
       "sources": [
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
+          "src": "wired",
+          "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Project Vellum: Was hinter Metas geheimem KI-Buchprojekt steckt",
-      "takeaway": "Um ihre KI-Modelle zu trainieren, sind Anbieter wie Anthropic, Apple oder Meta auf immer neue Inhalte angewiesen. Eine günstige und legale Art der Beschaffung scheint das Einscannen von Büchern zu …",
-      "topic": "KI-Buchprojekt",
+      "src": "golem",
+      "url": "https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html",
+      "headline": "KI im US-Verteidigungsministerium: IT-Chefin des Pentagon hält Anthropic-Aktien",
+      "takeaway": "Zuvor half Kirsten Davies, Anthropic im Pentagon zu verbieten. Die Aktien sollen verkauft werden, falls sie als Cyberdirektorin der USA bestätigt wird. ( KI , Politik )",
+      "topic": "US-Verteidigungsministerium",
       "tags": [
-        "KI-Buchprojekt",
-        "Project",
-        "Vellum",
-        "Metas"
+        "US-Verteidigungsministerium",
+        "Anthropic-Aktien",
+        "IT-Chefin",
+        "Pentagon"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "golem",
+          "url": "https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "G20: Gipfel der Nebensächlichkeiten / SPD: Die verzweifelte Suche nach einem Chef",
-    "dateLabel": "Folge vom 14.12. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2265-g20-gipfel-der-nebensachlichkeiten-spd-die-verzweifelte-suche-nach-einem-chef",
+    "title": "Anleihen: Unternehmen leihen sich Rekordsummen",
+    "dateLabel": "Folge vom 15.12. · 9 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2266-anleihen-unternehmen-leihen-sich-rekordsummen",
     "takeaways": [
-      "Ab heute treffen sich die Staats- und Regierungschefs der großen Industrie- und Schwellenländer in Miami.",
-      "Erwartungen gibt es wenige, dafür um so mehr Konflikte.",
-      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/mehrerfahren Weitere Informationen zu Werbeeinblendungen"
+      "Unternehmen werden im kommenden Jahr Anleihen in Rekordhöhe begeben.",
+      "Vor allem eine Branche fragt Geld nach - und stellt den Schuldenmarkt auf eine Bewährungsprobe.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
 }
