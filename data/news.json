@@ -1,333 +1,332 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T08:58:06.127989+01:00",
-  "updatedAtLabel": "16.12.2026, 08:58 Uhr",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T08:03:48.595681+01:00",
+  "updatedAtLabel": "17.12.2026, 08:03 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-nvidia-chef-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss",
-      "headline": "USA und China vereinbaren offenbar Chip-Kooperation - Nvidia-Chef Jensen Huang soll weitere Affären eingeräumt haben",
-      "takeaway": "Donald Trump und Xi Jinping sollen sich laut chinesischer Seite darauf geeinigt haben, bei Halbleitern zu kooperieren. Unterdessen hat der Chef des Chipriesen Nvidia offenbar weitere Affären mit …",
-      "topic": "Chip-Kooperation",
-      "tags": [
-        "Chip-Kooperation",
-        "Nvidia-Chef",
-        "Affären",
-        "Jensen"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-nvidia-chef-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Insider-Nvidia-Chef-raeumt-weitere-Affaeren-ein-Trump-spricht-mit-Xi-id31650215.html"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/nvidia-chef-jensen-huang-raeumte-offenbar-weitere-affaeren-ein-a-b372b73d-6354-4be7-857f-1c4c9f1ab01b#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-verhaertete-fronten-bei-tarifverhandlungen-a-32ed2ab5-59af-4716-a7db-5fe1bb7248bf#ref=rss",
-      "headline": "Volkswagen: Verhärtete Fronten bei Tarifverhandlungen",
-      "takeaway": "Die zweite Runde der Tarifverhandlungen bei Volkswagen ist ohne Ergebnis beendet worden. IG-Metall-Verhandlungsführer Thorsten Gröger hält Warnstreiks für wahrscheinlich.",
-      "topic": "Tarifverhandlungen",
-      "tags": [
-        "Tarifverhandlungen",
-        "Volkswagen",
-        "Verhärtete",
-        "Fronten"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-verhaertete-fronten-bei-tarifverhandlungen-a-32ed2ab5-59af-4716-a7db-5fe1bb7248bf#ref=rss"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-verhaertete-fronten-bei-tarifverhandlungen-1797403223-a-5f70b13d-4937-42b0-a84f-532dac90a4e4#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
       "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
-      "headline": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
-      "takeaway": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der …",
-      "topic": "Fahrassistenten",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+      "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
+      "takeaway": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von …",
+      "topic": "Freihandelsabkommen",
       "tags": [
-        "Fahrassistenten",
-        "Teslas",
-        "Licht",
-        "grünes"
+        "Freihandelsabkommen",
+        "Indien",
+        "unterzeichnen"
       ],
       "sources": [
         {
           "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html"
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
         },
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/assisted-driving-eu-gibt-gruenes-licht-fuer-teslas-fahrassistenzsystem-1778741/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html",
-      "headline": "Simsalasim: Unbegrenzte Datenflatrate für 10 Euro startet in Kürze mit Rewards",
-      "takeaway": "Wer den Simsalasim-Tarif buchen möchte, sollte sich besser werben lassen. Mit dem Prämienprogramm sind mehrere Gratismonate möglich. ( Simsalasim , Mobilfunk )",
-      "topic": "Datenflatrate",
-      "tags": [
-        "Datenflatrate",
-        "Unbegrenzte",
-        "Simsalasim",
-        "Rewards"
-      ],
-      "sources": [
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss"
+        },
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/rente-so-lohnt-sich-das-altersvorsorgedepot-auch-fuer-gutverdiener/100222434.html",
-      "headline": "Altersvorsorge: Wie sich der Riester-Nachfolger für Gutverdiener lohnen kann",
-      "takeaway": "In das Altersvorsorgedepot kann mehr eingezahlt werden, als für die Förderung notwendig ist. Im Ruhestand sind dann die Steuersätze niedrig – mitunter werden sie aber teuer bezahlt.",
-      "topic": "Riester-Nachfolger",
-      "tags": [
-        "Riester-Nachfolger",
-        "Altersvorsorge",
-        "Gutverdiener",
-        "lohnen"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/rente-so-lohnt-sich-das-altersvorsorgedepot-auch-fuer-gutverdiener/100222434.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "headline": "Government to propose £150 fee on all households to fund BBC",
-      "takeaway": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "topic": "Government",
-      "tags": [
-        "Government",
-        "BBC",
-        "households",
-        "propose"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-bleibt-im-rueckwaertsgang-gerresheimer-ziehen-an-a-ea525716-04b6-4e3b-8933-fc79a4ac0476#ref=rss",
-      "headline": "Börse: Dax bleibt im Rückwärtsgang, Gerresheimer ziehen an",
-      "takeaway": "Mit schwachen Vorgaben aus Übersee wird der Dax am Mittwoch niedriger erwartet. Im Fokus stehen weiter die Aktien von Gerresheimer, die durch Interesse von Finanzinvestoren Auftrieb erhalten.",
-      "topic": "Rückwärtsgang",
-      "tags": [
-        "Rückwärtsgang",
-        "Gerresheimer",
-        "Börse",
-        "Dax"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-bleibt-im-rueckwaertsgang-gerresheimer-ziehen-an-a-ea525716-04b6-4e3b-8933-fc79a4ac0476#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "headline": "Tesco plans grocery deliveries by drone",
-      "takeaway": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "topic": "Tesco",
-      "tags": [
-        "Tesco",
-        "deliveries",
-        "grocery",
-        "plans"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html",
-      "headline": "Raketenabwehr: Bundeswehr will Raketenstarts aus dem All erkennen",
-      "takeaway": "Satelliten sollen ballistische Raketen schon beim Start erkennen. Der Haushaltsausschuss soll heute über 2,7 Milliarden Euro entscheiden. ( Bundeswehr , Politik )",
-      "topic": "Raketenabwehr",
-      "tags": [
-        "Raketenabwehr",
-        "Raketenstarts",
-        "Bundeswehr",
-        "All"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html"
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/freihandelsabkommen-eu-indien-maros-sefcovic-piyush-goyal"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/industrie/wohnraum-auftragsmangel-daempft-stimmung-im-deutschen-wohnungsbau/100278200.html",
-      "headline": "Wohnraum: Auftragsmangel dämpft Stimmung im deutschen Wohnungsbau",
-      "takeaway": "Das ifo Institut sieht aufgrund einer Umfrage keine Trendwende im Wohnungsbau. Fehlende Aufträge bremsen die Erholung, obwohl Baugenehmigungen zulegen.",
-      "topic": "Auftragsmangel",
+      "url": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278438.html",
+      "headline": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+      "takeaway": "Google integrierte KI-Funktionen in seine Suchmaschine – und löste damit in den USA heftigen Gegenwind aus. Nach dem Einschreiten der US-Regierung gibt es eine Kehrtwende und eine Milliardenzahlung.",
+      "topic": "Intelligenz",
       "tags": [
-        "Auftragsmangel",
-        "Wohnungsbau",
-        "Wohnraum",
-        "Stimmung"
+        "Intelligenz",
+        "Künstliche",
+        "Milliarde",
+        "Schulen"
       ],
       "sources": [
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/industrie/wohnraum-auftragsmangel-daempft-stimmung-im-deutschen-wohnungsbau/100278200.html"
+          "url": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278438.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/tech/google-techriese-zahlt-eine-milliarde-dollar-wegen-ki-in-suchmaschinen-an-schulen-a-2eb53db3-d165-4943-9e7e-53f1c3d0a0aa#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/EU-und-Indien-unterzeichnen-Mutter-aller-Deals-id31653404.html",
+      "headline": "Freihandelskommen beschlossen: EU und Indien unterzeichnen \"Mutter aller Deals\"",
+      "takeaway": "Die EU und Indien wollen eine riesige neue Freihandelszone schaffen. Die \"Mutter aller Deals\" birgt Chancen für die deutsche Auto- und Pharmaindustrie. Doch es bleiben Hürden.",
+      "topic": "Freihandelskommen",
+      "tags": [
+        "Freihandelskommen",
+        "Indien",
+        "Mutter",
+        "Deals"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/EU-und-Indien-unterzeichnen-Mutter-aller-Deals-id31653404.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/freihandel-eu-und-indien-besiegeln-mutter-aller-deals-a-81d991e5-6b39-4ed9-af72-8d9a5952d0f8#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/car-ban-us-senat-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss",
+      "headline": "Car Ban: US-Senat für Verbot chinesischer Autos",
+      "takeaway": "Der US-Senat hat für ein Gesetz votiert, das Import und Verkauf chinesischer Fahrzeuge bis mindestens 2042 verbieten soll. In der EU wird zum Schutz der heimischen Industrie noch über die Einfuhr …",
+      "topic": "US-Senat",
+      "tags": [
+        "US-Senat",
+        "Verbot",
+        "Autos",
+        "Car"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/car-ban-us-senat-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/digitaler-fuehrerschein-startet-was-du-brauchst-um-das-dokument-aufs-smartphone-zu-laden-1778810/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Digitaler Führerschein startet: Was du brauchst, um das Dokument aufs Smartphone zu laden",
-      "takeaway": "Den digitalen Fahrzeugschein gibt es schon, nun kommt der digitale Führerschein. Was das bedeutet und wie Deutschland bei der Digitalisierung dasteht. weiterlesen auf t3n.de",
-      "topic": "Führerschein",
+      "src": "golem",
+      "url": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html",
+      "headline": "Gefechtsführungssystem Delta: Kriegssoftware der Ukraine weckt Interesse der Bundeswehr",
+      "takeaway": "Die ukrainische Software Delta vernetzt Drohnen, Aufklärung und Kommandostellen. Auch die Bundeswehr zeigt Interesse. ( Ukrainekrieg , KI )",
+      "topic": "Gefechtsführungssystem",
       "tags": [
+        "Gefechtsführungssystem",
+        "Kriegssoftware",
+        "Bundeswehr",
+        "Interesse"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+      "headline": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+      "takeaway": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
+      "topic": "Marktbericht",
+      "tags": [
+        "Marktbericht",
+        "Vorgaben",
+        "Street",
+        "Gute"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/renault-megane-e-tech-mehr-reichweite-und-trotzdem-6000-euro-guenstiger-als-vorher/100278497.html",
+      "headline": "Elektromobiltät: Renault macht den elektrischen Mégane deutlich günstiger",
+      "takeaway": "Der Renault Mégane E-Tech ist vielleicht nicht so beliebt wie seine Retro-Brüder R4, R5 und Twingo. Doch mit dem neuen Facelift wird das Modell zur günstigen Alternative zum VW ID.4.",
+      "topic": "Elektromobiltät",
+      "tags": [
+        "Elektromobiltät",
+        "Renault",
+        "elektrischen",
+        "günstiger"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/renault-megane-e-tech-mehr-reichweite-und-trotzdem-6000-euro-guenstiger-als-vorher/100278497.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Robotaxi-von-Tesla-faehrt-auf-Fussgaengerpromenade-id31654415.html",
+      "headline": "\"Hätte tragisch ausgehen können\": Robotaxi von Tesla fährt auf Fußgängerpromenade",
+      "takeaway": "Erst vor wenigen Tagen startet Tesla seinen Robotaxi-Dienst in Miami. Doch das Debüt des Elektroautobauers läuft nicht ganz nach Plan. Eines der fahrerlosen Taxis verirrt sich in eine Fußgängerzone.",
+      "topic": "Fußgängerpromenade",
+      "tags": [
+        "Fußgängerpromenade",
+        "Robotaxi",
+        "Hätte",
+        "Tesla"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Robotaxi-von-Tesla-faehrt-auf-Fussgaengerpromenade-id31654415.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/erfolg/management/junge-fuehrungskraefte-viele-chefs-neigen-zu-mikromanagement/100213524.html",
+      "headline": "Junge Chefs: „Niemand erwartet, dass eine neue Führungskraft alles weiß“",
+      "takeaway": "Wer Chef wird, hat häufig mit Vorbehalten im Team zu kämpfen. Ein Experte erklärt, wie der Umgang damit gelingt und warum nicht jedem Führung liegt.",
+      "topic": "Führungskraft",
+      "tags": [
+        "Führungskraft",
+        "Niemand",
+        "Junge",
+        "Chefs"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/erfolg/management/junge-fuehrungskraefte-viele-chefs-neigen-zu-mikromanagement/100213524.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html",
+      "headline": "Digitalisierung: Führerschein kommt in die i-Kfz-App",
+      "takeaway": "Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. ( E-Personalausweis , Bitkom )",
+      "topic": "Digitalisierung",
+      "tags": [
+        "Digitalisierung",
         "Führerschein",
-        "Smartphone",
-        "Digitaler",
-        "Dokument"
+        "i-Kfz-App",
+        "kommt"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/digitaler-fuehrerschein-startet-was-du-brauchst-um-das-dokument-aufs-smartphone-zu-laden-1778810/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "golem",
+          "url": "https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/fuer-freiheitliche-grundrechte-staatliche-ueberwachung-zu-beleuchten-ist-teil-unserer-dna/",
-      "headline": "Für freiheitliche Grundrechte: Staatliche Überwachung zu beleuchten, ist Teil unserer DNA",
-      "takeaway": "Innenminister Dobrindt hat weitreichende neue Befugnisse für die Geheimdienste durchgesetzt, auch in den Bundesländern wurde automatisierte Überwachung kräftig ausgebaut. Darüber haben wir uns fast …",
-      "topic": "Grundrechte",
+      "src": "wired",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "headline": "Home Depot Promo Codes: 30% Off in December 2026",
+      "takeaway": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "topic": "December",
       "tags": [
-        "Grundrechte",
-        "Überwachung",
-        "Staatliche",
-        "Teil"
+        "December",
+        "Depot",
+        "Promo",
+        "Codes"
       ],
       "sources": [
         {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/fuer-freiheitliche-grundrechte-staatliche-ueberwachung-zu-beleuchten-ist-teil-unserer-dna/"
+          "src": "wired",
+          "url": "https://www.wired.com/story/home-depot-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/pura-promo-code/",
+      "headline": "Pura Promo Codes: $20 Off December 2026",
+      "takeaway": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
+      "topic": "December",
+      "tags": [
+        "December",
+        "Promo",
+        "Codes",
+        "Pura"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/pura-promo-code/"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "headline": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "takeaway": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-      "topic": "Vanta",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "headline": "How Higgsfield built a fast-growing business around AI video",
+      "takeaway": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "topic": "Higgsfield",
       "tags": [
-        "Vanta",
-        "CEO",
-        "sluggish",
-        "company"
+        "Higgsfield",
+        "fast-growing",
+        "business",
+        "around"
       ],
       "sources": [
         {
           "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/ein-merklich-anderes-gefuehl-wie-klingt-eine-digital-gitarre-ohne-saiten-1778775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "„Ein merklich anderes Gefühl“: Wie klingt eine Digital-Gitarre ohne Saiten?",
-      "takeaway": "Das Gadget namens S1 Mini möchte gerne eine Gitarre sein. Im besten Falle könnten auch Laien ihren Zugang zu Musik entdecken. Unser Autor hat das Instrument aus weiterlesen auf t3n.de",
-      "topic": "Digital-Gitarre",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "takeaway": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "topic": "Vision",
       "tags": [
-        "Digital-Gitarre",
-        "Gefühl",
-        "Saiten",
-        "merklich"
+        "Vision",
+        "Apple",
+        "Pro",
+        "product"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/ein-merklich-anderes-gefuehl-wie-klingt-eine-digital-gitarre-ohne-saiten-1778775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
-      "headline": "Betting on rage: the rogue gambling website making millions off toxic online content",
-      "takeaway": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial …",
-      "topic": "Betting",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "takeaway": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple …",
+      "topic": "Vision",
       "tags": [
-        "Betting",
-        "gambling",
-        "millions",
-        "website"
+        "Vision",
+        "Apple",
+        "Pro",
+        "availability"
       ],
       "sources": [
         {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls"
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
-    "dateLabel": "Folge vom 16.12. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2267-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems",
+    "title": "Das Problem des Kanzlers ist jetzt die SPD, nicht die AfD",
+    "dateLabel": "Folge vom 17.12. · 9 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2268-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd",
     "takeaways": [
-      "Eine Expertenkommission schlägt 76 Punkte vor, um das Gesundheitssystem besser zu machen.",
-      "Doch klar scheint auch: Günstiger wird es nicht mehr werden.",
+      "Manuela Schwesig wird mit dem Langzeitfunktionär Hubertus Heil eine Doppelspitze der Sozialdemokraten bilden.",
+      "Inhaltlich ist das keine überzeugende Lösung – machtpolitisch schon.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
