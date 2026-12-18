@@ -1,332 +1,341 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T08:03:48.595681+01:00",
-  "updatedAtLabel": "17.12.2026, 08:03 Uhr",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T12:07:13.742842+01:00",
+  "updatedAtLabel": "18.12.2026, 12:07 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-      "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
-      "takeaway": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von …",
-      "topic": "Freihandelsabkommen",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/unternehmer-martin-herrenknecht-hausverbot-fuer-cem-oezdemir-wegen-wahlkampfvideo-a-ce1916a4-7e9c-406e-843b-7ba1a08bb399#ref=rss",
+      "headline": "Unternehmer Martin Herrenknecht: Hausverbot für Cem Özdemir wegen Wahlkampfvideo",
+      "takeaway": "Tunnelbauer Martin Herrenknecht möchte Ministerpräsident Cem Özdemir vorerst nicht in seiner Firma sehen. Als Grund nennt er ein Video im Landtagswahlkampf, das eine Parteifreundin des Grünen …",
+      "topic": "Wahlkampfvideo",
       "tags": [
-        "Freihandelsabkommen",
-        "Indien",
-        "unterzeichnen"
+        "Wahlkampfvideo",
+        "Herrenknecht",
+        "Unternehmer",
+        "Hausverbot"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/unternehmer-martin-herrenknecht-hausverbot-fuer-cem-oezdemir-wegen-wahlkampfvideo-a-ce1916a4-7e9c-406e-843b-7ba1a08bb399#ref=rss"
+        },
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Unternehmer-Herrenknecht-erteilt-Oezdemir-Hausverbot-und-attackiert-Rentenpolitik-id31659476.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/unternehmer-martin-herrenknecht-hausverbot-fuer-cem-oezdemir-wegen-wahlkampfvideo-a-caca6c13-8b36-4e3c-acbc-39ceff6ee242#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+      "headline": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+      "takeaway": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das …",
+      "topic": "Spritpreisdeckel",
+      "tags": [
+        "Spritpreisdeckel",
+        "Zugeständnissen",
+        "Regierung",
+        "Bundesrat"
       ],
       "sources": [
         {
           "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
         },
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss"
-        },
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/freihandelsabkommen-eu-indien-maros-sefcovic-piyush-goyal"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278438.html",
-      "headline": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-      "takeaway": "Google integrierte KI-Funktionen in seine Suchmaschine – und löste damit in den USA heftigen Gegenwind aus. Nach dem Einschreiten der US-Regierung gibt es eine Kehrtwende und eine Milliardenzahlung.",
-      "topic": "Intelligenz",
-      "tags": [
-        "Intelligenz",
-        "Künstliche",
-        "Milliarde",
-        "Schulen"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278438.html"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/google-techriese-zahlt-eine-milliarde-dollar-wegen-ki-in-suchmaschinen-an-schulen-a-2eb53db3-d165-4943-9e7e-53f1c3d0a0aa#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/EU-und-Indien-unterzeichnen-Mutter-aller-Deals-id31653404.html",
-      "headline": "Freihandelskommen beschlossen: EU und Indien unterzeichnen \"Mutter aller Deals\"",
-      "takeaway": "Die EU und Indien wollen eine riesige neue Freihandelszone schaffen. Die \"Mutter aller Deals\" birgt Chancen für die deutsche Auto- und Pharmaindustrie. Doch es bleiben Hürden.",
-      "topic": "Freihandelskommen",
-      "tags": [
-        "Freihandelskommen",
-        "Indien",
-        "Mutter",
-        "Deals"
-      ],
-      "sources": [
         {
           "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/EU-und-Indien-unterzeichnen-Mutter-aller-Deals-id31653404.html"
+          "url": "https://www.n-tv.de/wirtschaft/Bundesrat-beschliesst-Spritpreisdeckel-ohne-Umweg-id31659781.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
+      "headline": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
+      "takeaway": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.",
+      "topic": "WM-Übertragungsrechte",
+      "tags": [
+        "WM-Übertragungsrechte",
+        "Netflix",
+        "USA",
+        "sichert"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html"
         },
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/freihandel-eu-und-indien-besiegeln-mutter-aller-deals-a-81d991e5-6b39-4ed9-af72-8d9a5952d0f8#ref=rss"
+          "url": "https://www.manager-magazin.de/unternehmen/industrie/netflix-streamingdienst-sichert-sich-us-uebertragungsrechte-fuer-fussball-wm-a-c2370709-7d34-429f-913f-37b55e505cd2#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/car-ban-us-senat-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss",
-      "headline": "Car Ban: US-Senat für Verbot chinesischer Autos",
-      "takeaway": "Der US-Senat hat für ein Gesetz votiert, das Import und Verkauf chinesischer Fahrzeuge bis mindestens 2042 verbieten soll. In der EU wird zum Schutz der heimischen Industrie noch über die Einfuhr …",
-      "topic": "US-Senat",
+      "url": "https://www.spiegel.de/wirtschaft/hohe-energiepreise-wirtschaftsweise-schnitzer-warnt-vor-neuen-gasheizungen-a-4a1ef5dc-a731-4102-a70d-5e3a4b084086#ref=rss",
+      "headline": "Hohe Energiepreise: Wirtschaftsweise Schnitzer warnt vor neuen Gasheizungen",
+      "takeaway": "Die Kosten für Gas steigen, zugleich wächst die Sorge vor einem Energiepreisschock in diesem Winter. Das sieht auch die Wirtschaftsweise Monika Schnitzer so: Sie appelliert an Privathaushalte.",
+      "topic": "Wirtschaftsweise",
       "tags": [
-        "US-Senat",
-        "Verbot",
-        "Autos",
-        "Car"
+        "Wirtschaftsweise",
+        "Energiepreise",
+        "Gasheizungen",
+        "Schnitzer"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/car-ban-us-senat-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/hohe-energiepreise-wirtschaftsweise-schnitzer-warnt-vor-neuen-gasheizungen-a-4a1ef5dc-a731-4102-a70d-5e3a4b084086#ref=rss"
+        },
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/gaspreise-gasspeicher-monika-schnitzer-gasheizung-katherina-reiche-gxe"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk",
+      "headline": "Scout Motors von Audi: Audi investiert weitere 800 Millionen Dollar in den USA",
+      "takeaway": "In South Carolina soll ein Geländewagen speziell für Kunden in Nordamerika produziert werden. Audi will dort in das Werk einer anderen VW-Tochter investieren.",
+      "topic": "Motors",
+      "tags": [
+        "Motors",
+        "Scout",
+        "Audi",
+        "USA"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk"
+        },
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "thedecoder",
+      "url": "https://the-decoder.de/metas-neues-audiomodell-gibt-schwierige-aufgaben-mitten-im-gespraech-an-textmodelle-ab/",
+      "headline": "Metas neues Audiomodell gibt schwierige Aufgaben mitten im Gespräch an Textmodelle ab",
+      "takeaway": "Entwickler können jetzt Muse Realtime Voice nutzen, das Audiomodell für Stimmen hinter den Sprachfunktionen von Metas KI-Agent Muse. Der Artikel Metas neues Audiomodell gibt schwierige Aufgaben …",
+      "topic": "Audiomodell",
+      "tags": [
+        "Audiomodell",
+        "Textmodelle",
+        "Aufgaben",
+        "Gespräch"
+      ],
+      "sources": [
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/metas-neues-audiomodell-gibt-schwierige-aufgaben-mitten-im-gespraech-an-textmodelle-ab/"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html",
-      "headline": "Gefechtsführungssystem Delta: Kriegssoftware der Ukraine weckt Interesse der Bundeswehr",
-      "takeaway": "Die ukrainische Software Delta vernetzt Drohnen, Aufklärung und Kommandostellen. Auch die Bundeswehr zeigt Interesse. ( Ukrainekrieg , KI )",
-      "topic": "Gefechtsführungssystem",
+      "url": "https://www.golem.de/news/probleme-mit-dem-ex60-startschwierigkeiten-bei-volvos-wichtigstem-neuen-e-auto-2612-216535.html",
+      "headline": "Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto",
+      "takeaway": "Volvo gerät in finanzielle Schwierigkeiten, weil der Start seines Hoffnungsträgers EX60 misslingt. Doch Produktions- und Softwareprobleme gibt es schon länger bei neuen Modellen. Eine Analyse von …",
+      "topic": "Startschwierigkeiten",
       "tags": [
-        "Gefechtsführungssystem",
-        "Kriegssoftware",
-        "Bundeswehr",
-        "Interesse"
+        "Startschwierigkeiten",
+        "Probleme",
+        "Volvos",
+        "E-Auto"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-      "headline": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
-      "takeaway": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
-      "topic": "Marktbericht",
-      "tags": [
-        "Marktbericht",
-        "Vorgaben",
-        "Street",
-        "Gute"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/renault-megane-e-tech-mehr-reichweite-und-trotzdem-6000-euro-guenstiger-als-vorher/100278497.html",
-      "headline": "Elektromobiltät: Renault macht den elektrischen Mégane deutlich günstiger",
-      "takeaway": "Der Renault Mégane E-Tech ist vielleicht nicht so beliebt wie seine Retro-Brüder R4, R5 und Twingo. Doch mit dem neuen Facelift wird das Modell zur günstigen Alternative zum VW ID.4.",
-      "topic": "Elektromobiltät",
-      "tags": [
-        "Elektromobiltät",
-        "Renault",
-        "elektrischen",
-        "günstiger"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/renault-megane-e-tech-mehr-reichweite-und-trotzdem-6000-euro-guenstiger-als-vorher/100278497.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Robotaxi-von-Tesla-faehrt-auf-Fussgaengerpromenade-id31654415.html",
-      "headline": "\"Hätte tragisch ausgehen können\": Robotaxi von Tesla fährt auf Fußgängerpromenade",
-      "takeaway": "Erst vor wenigen Tagen startet Tesla seinen Robotaxi-Dienst in Miami. Doch das Debüt des Elektroautobauers läuft nicht ganz nach Plan. Eines der fahrerlosen Taxis verirrt sich in eine Fußgängerzone.",
-      "topic": "Fußgängerpromenade",
-      "tags": [
-        "Fußgängerpromenade",
-        "Robotaxi",
-        "Hätte",
-        "Tesla"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Robotaxi-von-Tesla-faehrt-auf-Fussgaengerpromenade-id31654415.html"
+          "url": "https://www.golem.de/news/probleme-mit-dem-ex60-startschwierigkeiten-bei-volvos-wichtigstem-neuen-e-auto-2612-216535.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "wiwo",
-      "url": "https://www.wiwo.de/erfolg/management/junge-fuehrungskraefte-viele-chefs-neigen-zu-mikromanagement/100213524.html",
-      "headline": "Junge Chefs: „Niemand erwartet, dass eine neue Führungskraft alles weiß“",
-      "takeaway": "Wer Chef wird, hat häufig mit Vorbehalten im Team zu kämpfen. Ein Experte erklärt, wie der Umgang damit gelingt und warum nicht jedem Führung liegt.",
-      "topic": "Führungskraft",
+      "url": "https://www.wiwo.de/unternehmen/auto/deutsche-autoindustrie-bis-2030-wie-viele-jobs-uebrig-bleiben/100278694.html",
+      "headline": "Autobranche: So viele Menschen haben 2030 noch einen Job in der deutschen Autoindustrie",
+      "takeaway": "Die hiesige Autoindustrie ist weltweit führend. Lange wird sie ihre Position aber nicht mehr halten können. Was am Ende der Dekade von der einstigen Leitindustrie noch übrig ist.",
+      "topic": "Autoindustrie",
       "tags": [
-        "Führungskraft",
-        "Niemand",
-        "Junge",
-        "Chefs"
+        "Autoindustrie",
+        "Autobranche",
+        "Menschen",
+        "Job"
       ],
       "sources": [
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/erfolg/management/junge-fuehrungskraefte-viele-chefs-neigen-zu-mikromanagement/100213524.html"
+          "url": "https://www.wiwo.de/unternehmen/auto/deutsche-autoindustrie-bis-2030-wie-viele-jobs-uebrig-bleiben/100278694.html"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "thedecoder",
+      "url": "https://the-decoder.de/mistral-bringt-europa-bei-offenen-ki-modellen-mit-mistral-5-nano-und-flash-zurueck-ins-rennen/",
+      "headline": "Mistral bringt Europa bei offenen KI-Modellen mit Mistral 5 Nano und Flash zurück ins Rennen",
+      "takeaway": "Mistral veröffentlicht mit Mistral 5 Flash und Nano zwei neue Open-Weight-Modelle, die das eigene Flaggschiff Large 4 bei deutlich geringerer Größe übertreffen. Flash erreicht im Intelligence Index …",
+      "topic": "KI-Modellen",
+      "tags": [
+        "KI-Modellen",
+        "Mistral",
+        "Europa",
+        "Rennen"
+      ],
+      "sources": [
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/mistral-bringt-europa-bei-offenen-ki-modellen-mit-mistral-5-nano-und-flash-zurueck-ins-rennen/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/best-gifts-under-25-2026/",
+      "headline": "The Best Gifts Under $25 for Everyone on Your List (2026)",
+      "takeaway": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
+      "topic": "Everyone",
+      "tags": [
+        "Everyone",
+        "Gifts",
+        "Under",
+        "Best"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/best-gifts-under-25-2026/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
+      "headline": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "takeaway": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "topic": "Technology",
+      "tags": [
+        "Technology",
+        "Editors",
+        "Sci-Fi",
+        "Picked"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "takeaway": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "topic": "Iranian",
+      "tags": [
+        "Iranian",
+        "Strait",
+        "Hormuz",
+        "Brent"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-oeffnet-unveraendert-bei-ueber-25.000-punkten/100278870.html",
+      "headline": "Dax aktuell: Dax notiert leicht im Plus – KI-Werte mit Gewinnen",
+      "takeaway": "Am Freitagmorgen notiert der Dax leicht im Plus. Anlegerinnen und Anleger warten auf die Konjunkturprognose der Bundesbank. Kann der deutsche Leitindex die Marke von 25.000 Punkten halten?",
+      "topic": "KI-Werte",
+      "tags": [
+        "KI-Werte",
+        "Gewinnen",
+        "Plus",
+        "Dax"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-oeffnet-unveraendert-bei-ueber-25.000-punkten/100278870.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/speicherpflicht-ip-adressen-beschlossen-daten-nachhalten-1779295/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Speicherpflicht für IP-Adressen beschlossen: Wer deine Daten wie lange nachhalten soll",
+      "takeaway": "Seit zwei Jahrzehnten streiten Abgeordnete über die sogenannte Vorratsdatenspeicherung. Sie soll bald wieder gelten, allerdings in einer deutlich abgespeckten Form. weiterlesen auf t3n.de",
+      "topic": "Speicherpflicht",
+      "tags": [
+        "Speicherpflicht",
+        "IP-Adressen",
+        "Daten",
+        "beschlossen"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/speicherpflicht-ip-adressen-beschlossen-daten-nachhalten-1779295/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html",
-      "headline": "Digitalisierung: Führerschein kommt in die i-Kfz-App",
-      "takeaway": "Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. ( E-Personalausweis , Bitkom )",
-      "topic": "Digitalisierung",
+      "url": "https://www.golem.de/news/vertrauliche-beweismittel-und-ki-gericht-untersagt-codex-zugriff-auf-airbnb-akten-2612-216544.html",
+      "headline": "Vertrauliche Beweismittel und KI: Gericht untersagt Codex-Zugriff auf Airbnb-Akten",
+      "takeaway": "Auch wer einem KI-Agenten lediglich Zugriff auf einen lokalen Ordner gewährt, kann damit gegen Geheimhaltungsvorschriften verstoßen. ( KI , Datenschutz )",
+      "topic": "Codex-Zugriff",
       "tags": [
-        "Digitalisierung",
-        "Führerschein",
-        "i-Kfz-App",
-        "kommt"
+        "Codex-Zugriff",
+        "Vertrauliche",
+        "Beweismittel",
+        "Airbnb-Akten"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/home-depot-promo-code/",
-      "headline": "Home Depot Promo Codes: 30% Off in December 2026",
-      "takeaway": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-      "topic": "December",
-      "tags": [
-        "December",
-        "Depot",
-        "Promo",
-        "Codes"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/home-depot-promo-code/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/pura-promo-code/",
-      "headline": "Pura Promo Codes: $20 Off December 2026",
-      "takeaway": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
-      "topic": "December",
-      "tags": [
-        "December",
-        "Promo",
-        "Codes",
-        "Pura"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/pura-promo-code/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "headline": "How Higgsfield built a fast-growing business around AI video",
-      "takeaway": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "topic": "Higgsfield",
-      "tags": [
-        "Higgsfield",
-        "fast-growing",
-        "business",
-        "around"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "takeaway": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "topic": "Vision",
-      "tags": [
-        "Vision",
-        "Apple",
-        "Pro",
-        "product"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "takeaway": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple …",
-      "topic": "Vision",
-      "tags": [
-        "Vision",
-        "Apple",
-        "Pro",
-        "availability"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+          "url": "https://www.golem.de/news/vertrauliche-beweismittel-und-ki-gericht-untersagt-codex-zugriff-auf-airbnb-akten-2612-216544.html"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Das Problem des Kanzlers ist jetzt die SPD, nicht die AfD",
-    "dateLabel": "Folge vom 17.12. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2268-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd",
+    "title": "Industrie: Die Wut des Martin Herrenknecht / USA: Der Machtverlust des Donald Trump",
+    "dateLabel": "Folge vom 18.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2269-industrie-die-wut-des-martin-herrenknecht-usa-der-machtverlust-des-donald-trump",
     "takeaways": [
-      "Manuela Schwesig wird mit dem Langzeitfunktionär Hubertus Heil eine Doppelspitze der Sozialdemokraten bilden.",
-      "Inhaltlich ist das keine überzeugende Lösung – machtpolitisch schon.",
+      "Nirgends wird der Reformstau der Bundesregierung so deutlich sichtbar wie in der mittelständischen Industrie.",
+      "Eine einfache Rechnung macht vor, warum Deutschland den Anschluss verliert.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
