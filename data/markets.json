@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:01:13.632830+01:00",
-  "updatedAtLabel": "19.12.2026, 15:01 Uhr",
+  "updatedAt": "2026-12-19T19:13:46.134056+01:00",
+  "updatedAtLabel": "19.12.2026, 19:13 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -18,51 +18,51 @@
   },
   "quotes": {
     "btc": {
-      "price": "44.298 €",
+      "price": "43.728 €",
       "change": {
-        "week": 4.11,
-        "month": -18.27,
-        "year": -41.11
+        "week": 2.77,
+        "month": -19.32,
+        "year": -41.86
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.463,64 €",
+      "price": "1.438,92 €",
       "change": {
-        "week": 13.64,
-        "month": -2.67,
-        "year": -42.43
+        "week": 11.72,
+        "month": -4.32,
+        "year": -43.41
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "56,47 €",
+      "price": "55,72 €",
       "change": {
-        "week": 8.62,
-        "month": -12.27,
-        "year": -47.59
+        "week": 7.18,
+        "month": -13.43,
+        "year": -48.29
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,7438 €",
+      "price": "0,7353 €",
       "change": {
-        "week": 7.18,
-        "month": -13.29,
-        "year": -54.33
+        "week": 5.95,
+        "month": -14.3,
+        "year": -54.86
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "426,10 €",
+      "price": "421,44 €",
       "change": {
-        "week": 5.26,
-        "month": -15.47,
-        "year": -41.69
+        "week": 4.11,
+        "month": -16.39,
+        "year": -42.33
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
