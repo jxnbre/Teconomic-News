@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T19:13:46.134056+01:00",
-  "updatedAtLabel": "19.12.2026, 19:13 Uhr",
+  "updatedAt": "2026-12-19T22:59:13.026903+01:00",
+  "updatedAtLabel": "19.12.2026, 22:59 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -13,56 +13,56 @@
     "errors": [
       "Yahoo (gebündelt): HTTPError: HTTP Error 429: Too Many Requests",
       "Yahoo 1COV.DE: HTTPError: HTTP Error 429: Too Many Requests",
-      "Stooq 1COV.DE: URLError: <urlopen error timed out>"
+      "Stooq liefert eine Webseite statt Kursdaten (Sperre oder Captcha)"
     ]
   },
   "quotes": {
     "btc": {
-      "price": "43.728 €",
+      "price": "44.222 €",
       "change": {
-        "week": 2.77,
-        "month": -19.32,
-        "year": -41.86
+        "week": 3.93,
+        "month": -18.41,
+        "year": -41.21
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.438,92 €",
+      "price": "1.462,43 €",
       "change": {
-        "week": 11.72,
-        "month": -4.32,
-        "year": -43.41
+        "week": 13.55,
+        "month": -2.75,
+        "year": -42.48
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "55,72 €",
+      "price": "56,54 €",
       "change": {
-        "week": 7.18,
-        "month": -13.43,
-        "year": -48.29
+        "week": 8.76,
+        "month": -12.16,
+        "year": -47.53
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,7353 €",
+      "price": "0,7445 €",
       "change": {
-        "week": 5.95,
-        "month": -14.3,
-        "year": -54.86
+        "week": 7.27,
+        "month": -13.22,
+        "year": -54.29
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "421,44 €",
+      "price": "425,95 €",
       "change": {
-        "week": 4.11,
-        "month": -16.39,
-        "year": -42.33
+        "week": 5.22,
+        "month": -15.5,
+        "year": -41.71
       },
       "asOf": "2026-12-19",
       "src": "CoinGecko"
