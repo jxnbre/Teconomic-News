@@ -1,322 +1,304 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T08:44:53.164725+01:00",
-  "updatedAtLabel": "19.12.2026, 08:44 Uhr",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T07:03:46.093183+01:00",
+  "updatedAtLabel": "20.12.2026, 07:03 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-      "headline": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-      "takeaway": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer …",
-      "topic": "Panzerbauer",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-was-fuer-ein-jahr-2026-1/100279217.html",
+      "headline": "Beyond the obvious: Was für ein Jahr 2026 (1)",
+      "takeaway": "Der bto-Jahresrückblick: Januar bis Juni.",
+      "topic": "Beyond",
       "tags": [
-        "Panzerbauer",
-        "Bund",
-        "KNDS",
-        "steigt"
+        "Beyond",
+        "obvious"
       ],
       "sources": [
         {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Bund-kauft-Eigentuemeranteile-von-Panzerbauer-KNDS-id31662183.html"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/industrie/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279066.html"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-was-fuer-ein-jahr-2026-1/100279217.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-a-e572460c-8da1-4bf0-b598-de3c59d4e09b#ref=rss",
-      "headline": "Gastronomie: Trinkgeld-Vorschläge bei Kartenzahlungen unbeliebt",
-      "takeaway": "Gib doch 5, 10 oder gleich 15 Prozent extra: In vielen Cafés und Restaurants wird bei der Kartenzahlung auf dem Display gefragt, wie hoch das Trinkgeld sein soll. Die meisten Kunden finden das nicht …",
-      "topic": "Trinkgeld-Vorschläge",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsprojekte-ruestungschef-will-mehr-von-der-industrie-das-aeusserste-tun/100279216.html",
+      "headline": "Rüstungsprojekte: Rüstungschef will mehr von der Industrie: das Äußerste tun",
+      "takeaway": "Die Kritik aus dem Verteidigungsministerium wird deutlicher: Bei einigen Rüstungsprojekten sind Verzögerungen mehr als ärgerlich. Der zuständige Direktor fordert, dass mehr gehen muss.",
+      "topic": "Rüstungsprojekte",
       "tags": [
-        "Trinkgeld-Vorschläge",
-        "Kartenzahlungen",
-        "Gastronomie",
-        "unbeliebt"
+        "Rüstungsprojekte",
+        "Rüstungschef",
+        "Industrie",
+        "Äußerste"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-a-e572460c-8da1-4bf0-b598-de3c59d4e09b#ref=rss"
-        },
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsprojekte-ruestungschef-will-mehr-von-der-industrie-das-aeusserste-tun/100279216.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/2026/55/stiftung-trias-immobilien-schenkung-bezahlbarer-wohnraum",
+      "headline": "Stiftung Trias: Du kriegst das Haus, ich die Miete",
+      "takeaway": "Wolfgang Heiermann hat keine Kinder, dafür ein Haus voller Mieter. Er fürchtete, dass die nach seinem Tod ausziehen müssten. Und fand eine ungewöhnliche Lösung.",
+      "topic": "Stiftung",
+      "tags": [
+        "Stiftung",
+        "Trias",
+        "Miete",
+        "Haus"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/2026/55/stiftung-trias-immobilien-schenkung-bezahlbarer-wohnraum"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“",
+      "takeaway": "Grok hat schon mehrfach für Skandale gesorgt. Jetzt steht der Chatbot im Verdacht, einen Nutzer zu Spielwetten animiert zu haben. Der daraus resultierende Schuldenberg sei „unüberwindbar“ für ihn …",
+      "topic": "Tötung",
+      "tags": [
+        "Tötung",
+        "SpaceX",
+        "Kinder",
+        "Klage"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html",
+      "headline": "100.000 Zulassungen im November: Umweltminister freut sich über E-Auto-Boom",
+      "takeaway": "Daten des Kraftfahrtbundesamtes zeigen einen drastischen Anstieg bei der Zulassung neuer E-Autos. Umweltminister Schneider spricht von einem Boom, bei dem er für das kommende Jahr eine Fortsetzung …",
+      "topic": "Umweltminister",
+      "tags": [
+        "Umweltminister",
+        "Zulassungen",
+        "E-Auto-Boom",
+        "November"
+      ],
+      "sources": [
         {
           "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Trinkgeld-Vorschlaege-sind-bei-Kartenzahlungen-unbeliebt-id31662995.html"
+          "url": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "theverge",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "headline": "007 First Light is getting a sequel",
-      "takeaway": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a …",
-      "topic": "First",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "headline": "The year AI got better, and the backlash got worse",
+      "takeaway": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went …",
+      "topic": "backlash",
       "tags": [
-        "First",
-        "Light",
-        "getting",
-        "sequel"
+        "backlash",
+        "better",
+        "worse",
+        "year"
       ],
       "sources": [
         {
           "src": "theverge",
-          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-geht-doch-berlin-und-bruessel-koennen-liefern-wenn-alle-wollen/100278510.html",
-      "headline": "Morning Briefing Plus: Geht doch! Berlin und Brüssel können liefern, wenn alle wollen",
-      "takeaway": "Merz kontert Putin, die EU besiegelt die „Mutter aller Abkommen“ mit Indien und greift gegen Tiktok durch. Das alles geschah in dieser Woche – und hilft gegen den Politikfrust.",
-      "topic": "Briefing",
-      "tags": [
-        "Briefing",
-        "Morning",
-        "Brüssel",
-        "Berlin"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-geht-doch-berlin-und-bruessel-koennen-liefern-wenn-alle-wollen/100278510.html"
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/kw-51-die-woche-in-der-uns-rund-220-000-euro-fehlen/",
-      "headline": "KW 51: Die Woche, in der uns rund 220.000 Euro fehlen",
-      "takeaway": "Die 51. Kalenderwoche geht zu Ende. Wir haben 20 neue Texte mit insgesamt 186.684 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
-      "topic": "Woche",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "takeaway": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "topic": "Review",
       "tags": [
-        "Woche",
-        "fehlen",
-        "rund",
-        "uns"
+        "Review",
+        "Dune",
+        "Part",
+        "III"
       ],
       "sources": [
         {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/kw-51-die-woche-in-der-uns-rund-220-000-euro-fehlen/"
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-      "headline": "Is it still affordable to study in Bristol?",
-      "takeaway": "Students explain how they cope with life one of the UK's least affordable places to rent.",
-      "topic": "Bristol",
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "headline": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "takeaway": "NYC passed a separate ban on December 12.",
+      "topic": "Hochul",
       "tags": [
-        "Bristol",
-        "affordable",
-        "still",
-        "study"
+        "Hochul",
+        "Kathy",
+        "NYC",
+        "surveillance"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-      "headline": "Flat owners complain about 'unfair' service charges",
-      "takeaway": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-      "topic": "Flat",
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "takeaway": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "topic": "FAA",
       "tags": [
-        "Flat",
-        "complain",
-        "service",
-        "charges"
+        "FAA",
+        "whistleblower",
+        "controllers",
+        "frustrated"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
-      "headline": "Demokratie: Wer führt, wenn die Ordnung zerbricht? – Mit Haltung gegen Kulturkrieger und Neoimperialisten",
-      "takeaway": "Kriege, dezimierte Demokratien, geschwächte Wirtschaft – wir erleben eine Polykrise. Doch es gibt Hoffnung, weil es integre, kraftvolle und kreative Menschen gibt, die bereit sind, zu kämpfen.",
-      "topic": "Neoimperialisten",
-      "tags": [
-        "Neoimperialisten",
-        "Kulturkrieger",
-        "Demokratie",
-        "Ordnung"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/deutschland/haushalt-koalitionaere-wollen-mehrwertsteuer-erhoehen/100278594.html",
-      "headline": "Haushalt: Koalitionäre wollen Mehrwertsteuer erhöhen",
-      "takeaway": "Bis zu 45 Milliarden Euro könnte eine höhere Mehrwertsteuer einbringen. Das Geld bräuchte die Regierung dringend. Doch es gibt riskante Nebenwirkungen.",
-      "topic": "Mehrwertsteuer",
-      "tags": [
-        "Mehrwertsteuer",
-        "Koalitionäre",
-        "Haushalt",
-        "erhöhen"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/haushalt-koalitionaere-wollen-mehrwertsteuer-erhoehen/100278594.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/finanzen/boerse/boersenwoche-so-haben-sich-die-musterdepots-der-boersenwoche-geschlagen/100278738.html",
-      "headline": "BörsenWoche 590: Editorial: So haben sich die Musterdepots der BörsenWoche geschlagen",
-      "takeaway": "Ein weiteres Börsenjahr neigt sich dem Ende zu. Die Performance unserer Musterdepots zeigt: Die Zeit der leichten Renditen ist vorbei.",
-      "topic": "Musterdepots",
-      "tags": [
-        "Musterdepots",
-        "BörsenWoche",
-        "Editorial",
-        "geschlagen"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/finanzen/boerse/boersenwoche-so-haben-sich-die-musterdepots-der-boersenwoche-geschlagen/100278738.html"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html",
-      "headline": "RC-Auto Arrma Limitless 120 im Test: Komplett absurd und schneller als ein echtes Auto",
-      "takeaway": "Der Limitless 120 soll 190 km/h schnell sein und hat mich erst einmal stutzen lassen. Ich habe mich als Laie trotzdem ans Steuer gewagt. Ein Erfahrungsbericht von Oliver Nickel ( Unterhaltung & Hobby …",
-      "topic": "Limitless",
+      "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
+      "headline": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
+      "takeaway": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. ( iOS , Apple )",
+      "topic": "HomePod",
       "tags": [
-        "Limitless",
-        "Komplett",
-        "RC-Auto",
-        "Arrma"
+        "HomePod",
+        "Siri",
+        "könnte",
+        "kommen"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html"
+          "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+      "headline": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+      "takeaway": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom …",
+      "topic": "Wasserstoff",
+      "tags": [
+        "Wasserstoff",
+        "Diesel",
+        "Bus",
+        "rechnet"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/apple-week-bei-mediamarkt-hier-sind-ipad-macbook-und-co-jetzt-wirklich-am-guenstigsten-1779225/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Apple Week bei Mediamarkt: Hier sind iPad, Macbook und Co. jetzt wirklich am günstigsten",
-      "takeaway": "Wer Apple-Geräte zu Weihnachten verschenken möchte, kann jetzt in vielen Shops sparen. Hier erfährst du, welche Angebote sich am meisten lohnen – und wie du sicherstellst, dass deine Bestellung …",
-      "topic": "Mediamarkt",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "headline": "Our favorite Installer things of 2026",
+      "takeaway": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the …",
+      "topic": "Installer",
       "tags": [
-        "Mediamarkt",
-        "Macbook",
-        "Apple",
-        "Week"
+        "Installer",
+        "Our",
+        "favorite",
+        "things"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/apple-week-bei-mediamarkt-hier-sind-ipad-macbook-und-co-jetzt-wirklich-am-guenstigsten-1779225/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/vevor-promo-code/",
-      "headline": "Vevor Coupon Codes & Discounts for January 2027",
-      "takeaway": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-      "topic": "Discounts",
+      "cat": "ki",
+      "src": "thedecoder",
+      "url": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
+      "headline": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
+      "takeaway": "OpenAIs KI-System Codex traf zwischen April und November sechzehnmal mehr Designentscheidungen als zuvor und legte nur knapp die Hälfte davon offen. In Tests erkannten 94 Forscher die wichtigsten …",
+      "topic": "OpenAI-Forscher",
       "tags": [
-        "Discounts",
-        "January",
-        "Coupon",
-        "Vevor"
+        "OpenAI-Forscher",
+        "Entscheidungen",
+        "KI-Agenten",
+        "treffen"
       ],
       "sources": [
         {
-          "src": "wired",
-          "url": "https://www.wired.com/story/vevor-promo-code/"
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/dazn-promo-code/",
-      "headline": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-      "takeaway": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-      "topic": "January",
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "takeaway": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "topic": "Street",
       "tags": [
-        "January",
-        "Promo",
-        "Deals",
-        "Trial"
+        "Street",
+        "Wall",
+        "navigated",
+        "market"
       ],
       "sources": [
         {
-          "src": "wired",
-          "url": "https://www.wired.com/story/dazn-promo-code/"
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/schlechtes-wlan-trotz-fritzbox-mit-diesen-apps-verbesserst-du-den-empfang-1777546/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Schlechtes WLAN trotz Fritzbox: So optimierst du dein Netz",
-      "takeaway": "Mit den Fritz-Apps gibt es mehrere praktische Anwendungen, um mögliche Fehlerquellen im Heimnetzwerk aufzuspüren. Wie Fritzbox-User:innen diese Features richtig weiterlesen auf t3n.de",
-      "topic": "Schlechtes",
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html",
+      "headline": "Berufliche Neuerfindung: Fahrplan für die Umorientierung nach der Abfindung – so sieht er aus",
+      "takeaway": "In der Autobranche sieht es für viele Beschäftigte düster aus, Abfindungen bieten ihnen eine Chance zum Neustart. Manche nutzen sie – und finden eine ganz neue Bestimmung.",
+      "topic": "Umorientierung",
       "tags": [
-        "Schlechtes",
-        "Fritzbox",
-        "WLAN",
-        "Netz"
+        "Umorientierung",
+        "Neuerfindung",
+        "Berufliche",
+        "Abfindung"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/schlechtes-wlan-trotz-fritzbox-mit-diesen-apps-verbesserst-du-den-empfang-1777546/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html"
         }
       ]
     }
