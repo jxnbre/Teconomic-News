@@ -1,104 +1,306 @@
 {
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-20T07:03:46.093183+01:00",
-  "updatedAtLabel": "20.12.2026, 07:03 Uhr",
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-21T08:10:22.679197+01:00",
+  "updatedAtLabel": "21.12.2026, 08:10 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-was-fuer-ein-jahr-2026-1/100279217.html",
-      "headline": "Beyond the obvious: Was für ein Jahr 2026 (1)",
-      "takeaway": "Der bto-Jahresrückblick: Januar bis Juni.",
-      "topic": "Beyond",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss",
+      "headline": "Deutsche Bahn soll Ticketschranken testen",
+      "takeaway": "In Ländern wie Frankreich oder Großbritannien kommen Reisende im Fernverkehr nur mit einem gültigen Ticket auf den Bahnsteig. Der Bundesverkehrsminister will das nun auch in Deutschland probieren.",
+      "topic": "Ticketschranken",
       "tags": [
-        "Beyond",
-        "obvious"
+        "Ticketschranken",
+        "Deutsche",
+        "Bahn",
+        "testen"
       ],
       "sources": [
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-was-fuer-ein-jahr-2026-1/100279217.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsprojekte-ruestungschef-will-mehr-von-der-industrie-das-aeusserste-tun/100279216.html",
-      "headline": "Rüstungsprojekte: Rüstungschef will mehr von der Industrie: das Äußerste tun",
-      "takeaway": "Die Kritik aus dem Verteidigungsministerium wird deutlicher: Bei einigen Rüstungsprojekten sind Verzögerungen mehr als ärgerlich. Der zuständige Direktor fordert, dass mehr gehen muss.",
-      "topic": "Rüstungsprojekte",
-      "tags": [
-        "Rüstungsprojekte",
-        "Rüstungschef",
-        "Industrie",
-        "Äußerste"
-      ],
-      "sources": [
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss"
+        },
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/deutsche-bahn-bilger-will-ticketschranken-an-bahnhoefen-testen-2612-216587.html"
+        },
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsprojekte-ruestungschef-will-mehr-von-der-industrie-das-aeusserste-tun/100279216.html"
+          "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-bilger-plant-ticketschranken-wie-in-paris-an-grossen-bahnhoefen/100279222.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-lassen-a-7aa0777a-2741-42c7-9acb-97849944d9bf#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "zeit",
-      "url": "https://www.zeit.de/2026/55/stiftung-trias-immobilien-schenkung-bezahlbarer-wohnraum",
-      "headline": "Stiftung Trias: Du kriegst das Haus, ich die Miete",
-      "takeaway": "Wolfgang Heiermann hat keine Kinder, dafür ein Haus voller Mieter. Er fürchtete, dass die nach seinem Tod ausziehen müssten. Und fand eine ungewöhnliche Lösung.",
-      "topic": "Stiftung",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe",
+      "headline": "Automobilindustrie: Tesla will Tausende neue Mitarbeiter für Werksausbau einstellen",
+      "takeaway": "Im Zuge des Ausbaus seines Werks in Grünheide will Tesla »eine substanzielle vierstellige Anzahl« neuer Jobs schaffen. Ein Bauantrag steht aber noch aus.",
+      "topic": "Automobilindustrie",
       "tags": [
-        "Stiftung",
-        "Trias",
-        "Miete",
-        "Haus"
+        "Automobilindustrie",
+        "Mitarbeiter",
+        "Werksausbau",
+        "Tausende"
       ],
       "sources": [
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/2026/55/stiftung-trias-immobilien-schenkung-bezahlbarer-wohnraum"
+          "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe"
+        },
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-warum-tesla-in-brandenburg-bald-tausende-mitarbeiter-sucht/100279227.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-autobauer-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-a-7d215590-7e7c-4cd7-9556-1580347b335f#ref=rss"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“",
-      "takeaway": "Grok hat schon mehrfach für Skandale gesorgt. Jetzt steht der Chatbot im Verdacht, einen Nutzer zu Spielwetten animiert zu haben. Der daraus resultierende Schuldenberg sei „unüberwindbar“ für ihn …",
-      "topic": "Tötung",
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss",
+      "headline": "Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant",
+      "takeaway": "Tesla plant eine neue Produktionshalle in Grünheide bei Berlin, in der langfristig bis zu einer Million Robotaxis entstehen könnten. Dazu will das Unternehmen Tausende Beschäftigte einstellen.",
+      "topic": "Grünheide",
       "tags": [
-        "Tötung",
-        "SpaceX",
-        "Kinder",
-        "Klage"
+        "Grünheide",
+        "Robotaxis",
+        "Tausende",
+        "Tesla"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss"
+        },
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Tesla-will-in-Gruenheide-Tausende-Menschen-einstellen-id31665472.html"
+        },
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland",
+      "headline": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
+      "takeaway": "Trotz eines Erlöses von 100 Milliarden Dollar hat Alphabet 2025 in der EU außerhalb Irlands kaum Ertragsteuer gezahlt. Google verweist auf Investitionen am Arbeitsmarkt.",
+      "topic": "Google-Mutterkonzern",
+      "tags": [
+        "Google-Mutterkonzern",
+        "Alphabet",
+        "Steuern",
+        "Google"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/tech/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-a-86140056-09e7-4131-886a-5a5ada77843f#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html",
-      "headline": "100.000 Zulassungen im November: Umweltminister freut sich über E-Auto-Boom",
-      "takeaway": "Daten des Kraftfahrtbundesamtes zeigen einen drastischen Anstieg bei der Zulassung neuer E-Autos. Umweltminister Schneider spricht von einem Boom, bei dem er für das kommende Jahr eine Fortsetzung …",
-      "topic": "Umweltminister",
+      "url": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html",
+      "headline": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
+      "takeaway": "Bei bisherigen Tests der SpaceX-Rakete Starship ist es noch nicht gelungen, beide Raketenstufen wieder unzerstört auf der Erde aufzufangen. Nun soll es einen neuen Versuch geben. Doch der muss …",
+      "topic": "Starship-Testflug",
       "tags": [
-        "Umweltminister",
-        "Zulassungen",
-        "E-Auto-Boom",
-        "November"
+        "Starship-Testflug",
+        "Problem",
+        "SpaceX",
+        "Boden"
       ],
       "sources": [
         {
           "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Umweltminister-freut-sich-ueber-E-Auto-Boom-id31664417.html"
+          "url": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/industrie/spacex-starship-testflug-abgesagt-problem-am-boden/100279341.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Google-Mutter-Alphabet-zahlt-kaum-Steuern-in-der-EU-id31666683.html",
+      "headline": "Hohe Erlöse, wenig Abgaben: Google-Mutter Alphabet zahlt kaum Steuern in der EU",
+      "takeaway": "Aus einem EU-Bericht geht hervor: Die Google-Mutter Alphabet zahlt lediglich in Irland einen nennenswerten Betrag an Steuern. Im gesamten Rest der EU führt das Unternehmen läppische 362 Millionen …",
+      "topic": "Google-Mutter",
+      "tags": [
+        "Google-Mutter",
+        "Alphabet",
+        "Abgaben",
+        "Steuern"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Google-Mutter-Alphabet-zahlt-kaum-Steuern-in-der-EU-id31666683.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/europa/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279336.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html",
+      "headline": "Pharmakonzern: Roche beendet Investitions-Embargo in Standort Deutschland",
+      "takeaway": "Aus Verärgerung über einen Beschluss der Bundesregierung wollte der Pharmakonzern nicht mehr in Deutschland investieren. Nun hat das Management es sich anders überlegt.",
+      "topic": "Investitions-Embargo",
+      "tags": [
+        "Investitions-Embargo",
+        "Pharmakonzern",
+        "Deutschland",
+        "Standort"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-sich-fuer-hauskaeufer-gerade-gute-gelegenheiten-bieten/100277615.html",
+      "headline": "Immobilien: Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen",
+      "takeaway": "Während die Leitzinsen weiter steigen, sind die Finanzierungskonditionen für Immobilien zuletzt wieder gesunken. Worauf Käufer jetzt achten müssen.",
+      "topic": "EZB-Zinserhöhung",
+      "tags": [
+        "EZB-Zinserhöhung",
+        "Käufermarkt",
+        "Immobilien",
+        "Bauzinsen"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-sich-fuer-hauskaeufer-gerade-gute-gelegenheiten-bieten/100277615.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/5-dinge-die-ihr-diese-woche-wissen-muesst-die-angst-von-ki-ersetzt-zu-werden-1779250/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "5 Dinge, die ihr diese Woche wissen müsst: Die Angst, von KI ersetzt zu werden",
+      "takeaway": "Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um die Angst, wegen KI überflüssig zu werden, eine mögliche KI-Katastrophe, vier vielversprechende …",
+      "topic": "Dinge",
+      "tags": [
+        "Dinge",
+        "Woche",
+        "Angst",
+        "ersetzt"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/5-dinge-die-ihr-diese-woche-wissen-muesst-die-angst-von-ki-ersetzt-zu-werden-1779250/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/die-groesste-zeit-fliesst-in-die-kontextpflege-in-meinen-projekten-wie-diese-coo-ihr-second-brain-pflegt-1778789/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "“Die größte Zeit fließt in die Kontextpflege in meinen Projekten”: Wie diese COO ihr Second Brain pflegt",
+      "takeaway": "Viele arbeiten mittlerweile mit einem Second Brain, um sich im Arbeitsalltag besser zu strukturieren und aufzustellen. Den eigenen Kontext zu pflegen, ist hier weiterlesen auf t3n.de",
+      "topic": "Kontextpflege",
+      "tags": [
+        "Kontextpflege",
+        "Projekten",
+        "Second",
+        "Brain"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/die-groesste-zeit-fliesst-in-die-kontextpflege-in-meinen-projekten-wie-diese-coo-ihr-second-brain-pflegt-1778789/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "takeaway": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal …",
+      "topic": "OpenAI",
+      "tags": [
+        "OpenAI",
+        "experimental",
+        "unexpectedly",
+        "daughter"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "takeaway": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "topic": "India",
+      "tags": [
+        "India",
+        "astrology",
+        "overtaken",
+        "dating"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "headline": "US Senate passes export-control bill amid Nvidia concerns",
+      "takeaway": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on …",
+      "topic": "Senate",
+      "tags": [
+        "Senate",
+        "Nvidia",
+        "export-control",
+        "concerns"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
         }
       ]
     },
@@ -124,192 +326,32 @@
     },
     {
       "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "takeaway": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-      "topic": "Review",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "headline": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "takeaway": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit …",
+      "topic": "Vulnpocalypse",
       "tags": [
-        "Review",
-        "Dune",
-        "Part",
-        "III"
+        "Vulnpocalypse",
+        "Spargo-Ryan",
+        "Welcome",
+        "Anna"
       ],
       "sources": [
         {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "headline": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "takeaway": "NYC passed a separate ban on December 12.",
-      "topic": "Hochul",
-      "tags": [
-        "Hochul",
-        "Kathy",
-        "NYC",
-        "surveillance"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "takeaway": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "topic": "FAA",
-      "tags": [
-        "FAA",
-        "whistleblower",
-        "controllers",
-        "frustrated"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
-      "headline": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
-      "takeaway": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. ( iOS , Apple )",
-      "topic": "HomePod",
-      "tags": [
-        "HomePod",
-        "Siri",
-        "könnte",
-        "kommen"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
-      "headline": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
-      "takeaway": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom …",
-      "topic": "Wasserstoff",
-      "tags": [
-        "Wasserstoff",
-        "Diesel",
-        "Bus",
-        "rechnet"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "headline": "Our favorite Installer things of 2026",
-      "takeaway": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the …",
-      "topic": "Installer",
-      "tags": [
-        "Installer",
-        "Our",
-        "favorite",
-        "things"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
-        }
-      ]
-    },
-    {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
-      "headline": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
-      "takeaway": "OpenAIs KI-System Codex traf zwischen April und November sechzehnmal mehr Designentscheidungen als zuvor und legte nur knapp die Hälfte davon offen. In Tests erkannten 94 Forscher die wichtigsten …",
-      "topic": "OpenAI-Forscher",
-      "tags": [
-        "OpenAI-Forscher",
-        "Entscheidungen",
-        "KI-Agenten",
-        "treffen"
-      ],
-      "sources": [
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "takeaway": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-      "topic": "Street",
-      "tags": [
-        "Street",
-        "Wall",
-        "navigated",
-        "market"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html",
-      "headline": "Berufliche Neuerfindung: Fahrplan für die Umorientierung nach der Abfindung – so sieht er aus",
-      "takeaway": "In der Autobranche sieht es für viele Beschäftigte düster aus, Abfindungen bieten ihnen eine Chance zum Neustart. Manche nutzen sie – und finden eine ganz neue Bestimmung.",
-      "topic": "Umorientierung",
-      "tags": [
-        "Umorientierung",
-        "Neuerfindung",
-        "Berufliche",
-        "Abfindung"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html"
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Industrie: Die Wut des Martin Herrenknecht / USA: Der Machtverlust des Donald Trump",
-    "dateLabel": "Folge vom 18.12. · 8 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2269-industrie-die-wut-des-martin-herrenknecht-usa-der-machtverlust-des-donald-trump",
+    "title": "Öl und Gas: Fast ein Drittel billiger / Koalition: Streit über AfD-Verbot",
+    "dateLabel": "Folge vom 21.12. · 7 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2270-ol-und-gas-fast-ein-drittel-billiger-koalition-streit-uber-afd-verbot",
     "takeaways": [
-      "Nirgends wird der Reformstau der Bundesregierung so deutlich sichtbar wie in der mittelständischen Industrie.",
-      "Eine einfache Rechnung macht vor, warum Deutschland den Anschluss verliert.",
+      "Monatelang herrschte Sorge mit Blick auf die Versorgungslage in diesem Winter.",
+      "Jetzt sind Öl und Gas fast um ein Drittel billiger.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
