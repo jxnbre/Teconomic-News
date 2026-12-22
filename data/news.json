@@ -1,358 +1,358 @@
 {
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T08:10:22.679197+01:00",
-  "updatedAtLabel": "21.12.2026, 08:10 Uhr",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T08:29:07.845807+01:00",
+  "updatedAtLabel": "22.12.2026, 08:29 Uhr",
   "ai": false,
   "topStories": [
     {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss",
-      "headline": "Deutsche Bahn soll Ticketschranken testen",
-      "takeaway": "In Ländern wie Frankreich oder Großbritannien kommen Reisende im Fernverkehr nur mit einem gültigen Ticket auf den Bahnsteig. Der Bundesverkehrsminister will das nun auch in Deutschland probieren.",
-      "topic": "Ticketschranken",
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "US-Kongress erschwert Chiplieferungen nach China – und trifft damit auch Europa",
+      "takeaway": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch. weiterlesen auf t3n.de",
+      "topic": "Chiplieferungen",
       "tags": [
-        "Ticketschranken",
-        "Deutsche",
-        "Bahn",
-        "testen"
+        "Chiplieferungen",
+        "US-Kongress",
+        "Europa",
+        "China"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss"
-        },
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/deutsche-bahn-bilger-will-ticketschranken-an-bahnhoefen-testen-2612-216587.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         },
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-bilger-plant-ticketschranken-wie-in-paris-an-grossen-bahnhoefen/100279222.html"
+          "url": "https://www.handelsblatt.com/technik/it-internet/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279596.html"
         },
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-lassen-a-7aa0777a-2741-42c7-9acb-97849944d9bf#ref=rss"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/technologie/digitale-welt/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279597.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe",
-      "headline": "Automobilindustrie: Tesla will Tausende neue Mitarbeiter für Werksausbau einstellen",
-      "takeaway": "Im Zuge des Ausbaus seines Werks in Grünheide will Tesla »eine substanzielle vierstellige Anzahl« neuer Jobs schaffen. Ein Bauantrag steht aber noch aus.",
-      "topic": "Automobilindustrie",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/meyer-werft-msc-cruises-kreuzfahrtschiffe-milliardenauftrag",
+      "headline": "Kreuzfahrtschiffe: Meyer Werft bekommt Milliardenauftrag für vier neue Kreuzfahrtschiffe",
+      "takeaway": "Nach langen Verhandlungen hat die Meyer Werft einen Vertrag mit der Reederei MSC Cruises in Milliardenhöhe unterzeichnet. Ab 2030 sollen vier Luxusschiffe gebaut werden.",
+      "topic": "Kreuzfahrtschiffe",
       "tags": [
-        "Automobilindustrie",
-        "Mitarbeiter",
-        "Werksausbau",
-        "Tausende"
+        "Kreuzfahrtschiffe",
+        "Milliardenauftrag",
+        "Meyer",
+        "Werft"
       ],
       "sources": [
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe"
+          "url": "https://www.zeit.de/wirtschaft/2026-12/meyer-werft-msc-cruises-kreuzfahrtschiffe-milliardenauftrag"
         },
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-warum-tesla-in-brandenburg-bald-tausende-mitarbeiter-sucht/100279227.html"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Gerettete-Meyer-Werft-zieht-Milliardenauftrag-an-Land-id31669260.html"
         },
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-autobauer-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-a-7d215590-7e7c-4cd7-9556-1580347b335f#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss",
-      "headline": "Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant",
-      "takeaway": "Tesla plant eine neue Produktionshalle in Grünheide bei Berlin, in der langfristig bis zu einer Million Robotaxis entstehen könnten. Dazu will das Unternehmen Tausende Beschäftigte einstellen.",
-      "topic": "Grünheide",
-      "tags": [
-        "Grünheide",
-        "Robotaxis",
-        "Tausende",
-        "Tesla"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Tesla-will-in-Gruenheide-Tausende-Menschen-einstellen-id31665472.html"
-        },
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland",
-      "headline": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
-      "takeaway": "Trotz eines Erlöses von 100 Milliarden Dollar hat Alphabet 2025 in der EU außerhalb Irlands kaum Ertragsteuer gezahlt. Google verweist auf Investitionen am Arbeitsmarkt.",
-      "topic": "Google-Mutterkonzern",
-      "tags": [
-        "Google-Mutterkonzern",
-        "Alphabet",
-        "Steuern",
-        "Google"
-      ],
-      "sources": [
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-a-86140056-09e7-4131-886a-5a5ada77843f#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html",
-      "headline": "Problem am Boden: SpaceX sagt Starship-Testflug kurzfristig ab",
-      "takeaway": "Bei bisherigen Tests der SpaceX-Rakete Starship ist es noch nicht gelungen, beide Raketenstufen wieder unzerstört auf der Erde aufzufangen. Nun soll es einen neuen Versuch geben. Doch der muss …",
-      "topic": "Starship-Testflug",
-      "tags": [
-        "Starship-Testflug",
-        "Problem",
-        "SpaceX",
-        "Boden"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/SpaceX-sagt-Starship-Testflug-kurzfristig-ab-id31666315.html"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/industrie/spacex-starship-testflug-abgesagt-problem-am-boden/100279341.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Google-Mutter-Alphabet-zahlt-kaum-Steuern-in-der-EU-id31666683.html",
-      "headline": "Hohe Erlöse, wenig Abgaben: Google-Mutter Alphabet zahlt kaum Steuern in der EU",
-      "takeaway": "Aus einem EU-Bericht geht hervor: Die Google-Mutter Alphabet zahlt lediglich in Irland einen nennenswerten Betrag an Steuern. Im gesamten Rest der EU führt das Unternehmen läppische 362 Millionen …",
-      "topic": "Google-Mutter",
-      "tags": [
-        "Google-Mutter",
-        "Alphabet",
-        "Abgaben",
-        "Steuern"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Google-Mutter-Alphabet-zahlt-kaum-Steuern-in-der-EU-id31666683.html"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/europa/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279336.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html",
-      "headline": "Pharmakonzern: Roche beendet Investitions-Embargo in Standort Deutschland",
-      "takeaway": "Aus Verärgerung über einen Beschluss der Bundesregierung wollte der Pharmakonzern nicht mehr in Deutschland investieren. Nun hat das Management es sich anders überlegt.",
-      "topic": "Investitions-Embargo",
-      "tags": [
-        "Investitions-Embargo",
-        "Pharmakonzern",
-        "Deutschland",
-        "Standort"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-sich-fuer-hauskaeufer-gerade-gute-gelegenheiten-bieten/100277615.html",
-      "headline": "Immobilien: Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen",
-      "takeaway": "Während die Leitzinsen weiter steigen, sind die Finanzierungskonditionen für Immobilien zuletzt wieder gesunken. Worauf Käufer jetzt achten müssen.",
-      "topic": "EZB-Zinserhöhung",
-      "tags": [
-        "EZB-Zinserhöhung",
-        "Käufermarkt",
-        "Immobilien",
-        "Bauzinsen"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-sich-fuer-hauskaeufer-gerade-gute-gelegenheiten-bieten/100277615.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/5-dinge-die-ihr-diese-woche-wissen-muesst-die-angst-von-ki-ersetzt-zu-werden-1779250/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "5 Dinge, die ihr diese Woche wissen müsst: Die Angst, von KI ersetzt zu werden",
-      "takeaway": "Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um die Angst, wegen KI überflüssig zu werden, eine mögliche KI-Katastrophe, vier vielversprechende …",
-      "topic": "Dinge",
-      "tags": [
-        "Dinge",
-        "Woche",
-        "Angst",
-        "ersetzt"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/5-dinge-die-ihr-diese-woche-wissen-muesst-die-angst-von-ki-ersetzt-zu-werden-1779250/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/die-groesste-zeit-fliesst-in-die-kontextpflege-in-meinen-projekten-wie-diese-coo-ihr-second-brain-pflegt-1778789/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "“Die größte Zeit fließt in die Kontextpflege in meinen Projekten”: Wie diese COO ihr Second Brain pflegt",
-      "takeaway": "Viele arbeiten mittlerweile mit einem Second Brain, um sich im Arbeitsalltag besser zu strukturieren und aufzustellen. Den eigenen Kontext zu pflegen, ist hier weiterlesen auf t3n.de",
-      "topic": "Kontextpflege",
-      "tags": [
-        "Kontextpflege",
-        "Projekten",
-        "Second",
-        "Brain"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/die-groesste-zeit-fliesst-in-die-kontextpflege-in-meinen-projekten-wie-diese-coo-ihr-second-brain-pflegt-1778789/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://www.manager-magazin.de/unternehmen/industrie/meyer-werft-msc-bestellt-vier-neue-luxus-kreuzfahrtschiffe-in-papenburg-a-5b08917b-1e2e-41ee-babd-cb4c0a914fc0#ref=rss"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "theverge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "takeaway": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal …",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+      "takeaway": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House …",
+      "topic": "Congress",
+      "tags": [
+        "Congress",
+        "Nvidia",
+        "scandal",
+        "propels"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/anthropic-claude-opus-5-6-und-sonnet-5-6-sollen-besser-programmieren-2612-216629.html",
+      "headline": "Anthropic: Claude Opus 5.6 und Sonnet 5.6 sollen besser programmieren",
+      "takeaway": "Anthropic hat zwei neue KI-Modelle vorgestellt. Opus 5.6 und Sonnet 5.6 sollen vor allem bei Code, Appdesign und 3D-Objekten punkten. ( Claude , KI )",
+      "topic": "Anthropic",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Sonnet",
+        "Opus"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/anthropic-claude-opus-5-6-und-sonnet-5-6-sollen-besser-programmieren-2612-216629.html"
+        },
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/chip-game-openai-gpt-ada-1779641/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Für Chipdesign und Game-Entwicklung: OpenAI öffnet KI-Modell GPT-Ada nur für Partner",
+      "takeaway": "OpenAI hat mit GPT-Ada ein neues KI-Modell vorgestellt, das seine Stärken vor allem in den Bereichen Chipdesign sowie Game- und Softwareentwicklung entfalten soll. Zugang erhalten aber nur …",
+      "topic": "Game-Entwicklung",
+      "tags": [
+        "Game-Entwicklung",
+        "Chipdesign",
+        "KI-Modell",
+        "GPT-Ada"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/chip-game-openai-gpt-ada-1779641/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        },
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "takeaway": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "topic": "Congress",
+      "tags": [
+        "Congress",
+        "prediction",
+        "operations",
+        "contracts"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "takeaway": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "topic": "OpenAI",
       "tags": [
         "OpenAI",
-        "experimental",
-        "unexpectedly",
-        "daughter"
+        "created",
+        "virtual",
+        "wedding"
       ],
       "sources": [
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "takeaway": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "topic": "India",
-      "tags": [
-        "India",
-        "astrology",
-        "overtaken",
-        "dating"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "headline": "US Senate passes export-control bill amid Nvidia concerns",
-      "takeaway": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on …",
-      "topic": "Senate",
-      "tags": [
-        "Senate",
-        "Nvidia",
-        "export-control",
-        "concerns"
-      ],
-      "sources": [
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "src": "guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+      "headline": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
+      "takeaway": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant deutliche Einschnitte. Die IG Metall fordert dagegen mehr Gehalt für die Beschäftigten. Nun will die Gewerkschaft den …",
+      "topic": "Jahresanfang",
+      "tags": [
+        "Jahresanfang",
+        "Warnstreiks",
+        "Metall",
+        "aufrufen"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
+        },
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-zu-warnstreiks-auf-a-c7fe6303-2a1d-4444-90e4-5a2c635a01fe#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/unternehmen/dienstleister/spionage-so-nutzen-agenten-aus-russland-und-china-menschliche-schwaechen-aus/100269216.html",
+      "headline": "Wirtschaftsspionage: Agenten nutzen menschliche Schwächen aus",
+      "takeaway": "Es trifft nicht nur Nvidia: Ausländische Agenten nehmen auch deutsche Unternehmen ins Visier – durch Verführung, Verrat und Sabotage. Wie Firmen sich schützen können.",
+      "topic": "Wirtschaftsspionage",
+      "tags": [
+        "Wirtschaftsspionage",
+        "Schwächen",
+        "Agenten",
+        "menschliche"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/dienstleister/spionage-so-nutzen-agenten-aus-russland-und-china-menschliche-schwaechen-aus/100269216.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html",
+      "headline": "Gehaltsreport 2026: In diesen Branchen verdienen Informatiker am meisten",
+      "takeaway": "Künstliche Intelligenz verändert den Arbeitsmarkt radikal – besonders in der IT. In diesen Branchen winken trotzdem noch Spitzengehälter.",
+      "topic": "Gehaltsreport",
+      "tags": [
+        "Gehaltsreport",
+        "Informatiker",
+        "Branchen",
+        "verdienen"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "headline": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "takeaway": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "topic": "spotted",
+      "tags": [
+        "spotted",
+        "handing",
+        "before",
+        "signs"
+      ],
+      "sources": [
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/karriere/karriere-wie-ein-simpler-brief-kurze-fehlzeiten-im-job-stark-reduzieren-kann/100197584.html",
+      "headline": "Führungskräfte: Das hilft gegen auffällig häufige Krankmeldungen im Team",
+      "takeaway": "Niemand darf Beschäftigten unterstellen, dass sie blaumachen. Was aber tun, wenn Teammitglieder auffällig oft fehlen? Ein Experiment zeigt, welche überraschend simple Methode hilft.",
+      "topic": "Führungskräfte",
+      "tags": [
+        "Führungskräfte",
+        "Krankmeldungen",
+        "Team",
+        "auffällig"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/karriere/karriere-wie-ein-simpler-brief-kurze-fehlzeiten-im-job-stark-reduzieren-kann/100197584.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "headline": "The year AI got better, and the backlash got worse",
-      "takeaway": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went …",
-      "topic": "backlash",
+      "src": "golem",
+      "url": "https://www.golem.de/news/meta-ki-agenten-machen-jetzt-untereinander-termine-aus-2612-216632.html",
+      "headline": "Meta: KI-Agenten machen jetzt untereinander Termine aus",
+      "takeaway": "Metas KI-Agent Muse stimmt sich mit den Agenten von Bekannten ab. Was er dabei verraten darf, lässt sich je nach Kontakt festlegen. ( Meta , KI )",
+      "topic": "KI-Agenten",
       "tags": [
-        "backlash",
-        "better",
-        "worse",
-        "year"
+        "KI-Agenten",
+        "Termine",
+        "Meta",
+        "untereinander"
       ],
       "sources": [
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+          "src": "golem",
+          "url": "https://www.golem.de/news/meta-ki-agenten-machen-jetzt-untereinander-termine-aus-2612-216632.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-      "headline": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-      "takeaway": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit …",
-      "topic": "Vulnpocalypse",
+      "src": "heise",
+      "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "headline": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
+      "takeaway": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
+      "topic": "KI-Angriffen",
       "tags": [
-        "Vulnpocalypse",
-        "Spargo-Ryan",
-        "Welcome",
-        "Anna"
+        "KI-Angriffen",
+        "Systeme",
+        "Signal",
+        "Iduna"
       ],
       "sources": [
         {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks"
+          "src": "heise",
+          "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "thedecoder",
+      "url": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/",
+      "headline": "Metas KI-Agent Muse verhandelt Termine künftig mit den Agenten von Freunden",
+      "takeaway": "Meta verbindet seinen KI-Agenten Muse über das neue Muse Network mit den Agenten anderer Nutzer, etwa für Terminabstimmung oder Reiseplanung. Ein zweites Modell prüft dabei jede ausgehende Nachricht …",
+      "topic": "KI-Agent",
+      "tags": [
+        "KI-Agent",
+        "Freunden",
+        "Termine",
+        "Agenten"
+      ],
+      "sources": [
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Öl und Gas: Fast ein Drittel billiger / Koalition: Streit über AfD-Verbot",
-    "dateLabel": "Folge vom 21.12. · 7 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2270-ol-und-gas-fast-ein-drittel-billiger-koalition-streit-uber-afd-verbot",
+    "title": "Brüssel streitet, Peking plant",
+    "dateLabel": "Folge vom 22.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2271-brussel-streitet-peking-plant",
     "takeaways": [
-      "Monatelang herrschte Sorge mit Blick auf die Versorgungslage in diesem Winter.",
-      "Jetzt sind Öl und Gas fast um ein Drittel billiger.",
-      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
+      "Die EU-Staaten streiten weiter um Made-in-Europe-Regeln.",
+      "China baut dagegen gezielt Weltmarktführer auf.",
+      "Bei Windturbinen kommen heute schon 80 Prozent der weltweit neu installierten Anlagen aus China."
     ]
   }
 }
