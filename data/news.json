@@ -1,334 +1,334 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T09:42:51.351737+01:00",
-  "updatedAtLabel": "23.12.2026, 09:42 Uhr",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T11:05:26.956026+01:00",
+  "updatedAtLabel": "24.12.2026, 11:05 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/nvidia-jensen-huang-legt-plan-fuer-seine-nachfolge-vor-a-03aed883-43a7-4b16-aaf5-83b85d97e9a4#ref=rss",
-      "headline": "Nvidia: Jensen Huang legt Plan für seine Nachfolge vor",
-      "takeaway": "Als Nvidia-Gründer Jensen Huang zuletzt wegen einer Affäre zeitweilig abtreten musste, erschien der Konzern kopflos. In Zukunft will der Chiphersteller besser vorbereitet sein.",
-      "topic": "Nachfolge",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/adlon-berlin-gesellschafter-stimmen-fuer-verkauf-des-luxushotels-a-25eabdd1-894b-4ed0-b3e4-b4645a231380#ref=rss",
+      "headline": "Hotel Adlon Kempinski in Berlin: Gesellschafter stimmen Verkauf des Luxushotels zu",
+      "takeaway": "Die Immobiliengesellschaft Jagdfeld treibt den Verkauf des Berliner Adlon voran. Der derzeitige Pachtvertrag soll davon unberührt bleiben.",
+      "topic": "Gesellschafter",
       "tags": [
-        "Nachfolge",
-        "Nvidia",
-        "Jensen",
-        "Huang"
+        "Gesellschafter",
+        "Luxushotels",
+        "Kempinski",
+        "Verkauf"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/nvidia-jensen-huang-legt-plan-fuer-seine-nachfolge-vor-a-03aed883-43a7-4b16-aaf5-83b85d97e9a4#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/adlon-berlin-gesellschafter-stimmen-fuer-verkauf-des-luxushotels-a-25eabdd1-894b-4ed0-b3e4-b4645a231380#ref=rss"
         },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/it/nvidia-chef-jensen-huang-plant-nachfolge-und-bildet-ein-uebergangsteam/100279908.html"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/nvidia-jensen-huang-legt-plan-fuer-seine-nachfolge-vor-a-857e6713-3b58-40ba-9d9c-e496684d3528#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
-      "headline": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
-      "takeaway": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
-      "topic": "Frühstartrente",
-      "tags": [
-        "Frühstartrente",
-        "Kinder",
-        "Worauf",
-        "Eltern"
-      ],
-      "sources": [
-        {
-          "src": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Gesellschafter-stimmen-fuer-Verkauf-des-Luxushotels-Adlon-id31675617.html"
         },
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/finanzen/boerse/wann-wird-sich-gold-wieder-erholen-a-17399397-ab44-4aaf-af20-c4928d22e146#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "headline": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "takeaway": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "topic": "Roblox",
-      "tags": [
-        "Roblox",
-        "FTC",
-        "allegedly",
-        "deceiving"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-        },
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "headline": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-      "takeaway": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "topic": "Starship",
-      "tags": [
-        "Starship",
-        "SpaceX",
-        "spacecraft",
-        "recovers"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
-        },
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "headline": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "takeaway": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks …",
-      "topic": "Hyrule",
-      "tags": [
-        "Hyrule",
-        "Legend",
-        "Zelda",
-        "trailer"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-        },
-        {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "headline": "China and EU criticise US move to restrict AI chip exports",
-      "takeaway": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "topic": "China",
-      "tags": [
-        "China",
-        "criticise",
-        "restrict",
-        "exports"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+          "url": "https://www.manager-magazin.de/unternehmen/hotel-adlon-kempinski-in-berlin-gesellschafter-stimmen-verkauf-des-luxushotels-zu-a-da5f36b8-a8fb-4da5-a33c-21387042dc9d#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/karriere/karriere-wenn-sich-keiner-beschwert-ist-das-nicht-ein-zeichen-fuer-harmonie/100260478.html",
-      "headline": "Führung: „Motivation lässt sich erstaunlich effektiv zerstören“",
-      "takeaway": "Viele Chefs entmutigen ihre Mitarbeiter mit bestimmten Verhaltensweisen. Welche das sind und wie wir uns selbst die Freude am Job erhalten, weiß Organisationsforscher Hans Rusinek.",
-      "topic": "Motivation",
+      "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html",
+      "headline": "Bundespräsident: Steinmeier würdigt in Weihnachtsansprache Vielfalt und ruft zu Dankbarkeit auf",
+      "takeaway": "Der Bundespräsident dankt Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das weiter zu tun – „ganz gleich, wer regiert“. Woraus das Staatsoberhaupt Hoffnung schöpft.",
+      "topic": "Weihnachtsansprache",
       "tags": [
-        "Motivation",
-        "Führung",
-        "erstaunlich",
-        "zerstören"
+        "Weihnachtsansprache",
+        "Bundespräsident",
+        "Dankbarkeit",
+        "Steinmeier"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/karriere/karriere-wenn-sich-keiner-beschwert-ist-das-nicht-ein-zeichen-fuer-harmonie/100260478.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html",
-      "headline": "Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen",
-      "takeaway": "Auch Kontroll-KIs geben teils bewusst falsche Antworten: Eine Prüfung hat ergeben, dass Anthropic seine Agenten nicht vollständig kontrollieren kann. ( Anthropic , KI )",
-      "topic": "Anthropics",
-      "tags": [
-        "Anthropics",
-        "KI-Agenten",
-        "Menschen",
-        "Externe"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/politik/ausland/us-chipsanktionen-gegen-china-warum-asml-co.-um-ihre-geschaefte-bangen/100279893.html",
-      "headline": "KI-Chips: Washington greift China an – und verprellt seine engsten Verbündeten",
-      "takeaway": "Der US-Kongress will China bei KI-Chips ausbremsen. Peking droht mit Vergeltung. Auf dem Spiel steht auch das Milliardengeschäft europäischer Konzerne.",
-      "topic": "Verbündeten",
-      "tags": [
-        "Verbündeten",
-        "Washington",
-        "KI-Chips",
-        "China"
-      ],
-      "sources": [
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html"
+        },
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/ausland/us-chipsanktionen-gegen-china-warum-asml-co.-um-ihre-geschaefte-bangen/100279893.html"
+          "url": "https://www.wiwo.de/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280119.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/wohnimmobilienpreise-deutschland-staedte-eigentumswohnungen-bauzinsen-gxe",
-      "headline": "Wohnen: Immobilienpreise sinken erstmals seit zwei Jahren",
-      "takeaway": "Die Preise für Häuser und Wohnungen sind leicht zurückgegangen. Im dritten Quartal 2026 kosteten Immobilien 0,3 Prozent weniger als im Vorjahreszeitraum.",
-      "topic": "Immobilienpreise",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
+      "headline": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+      "takeaway": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
+      "topic": "Handelsfrieden",
       "tags": [
-        "Immobilienpreise",
-        "Wohnen",
-        "erstmals",
-        "sinken"
+        "Handelsfrieden",
+        "Zollstreit",
+        "Busan",
+        "China"
       ],
       "sources": [
         {
           "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/wohnimmobilienpreise-deutschland-staedte-eigentumswohnungen-bauzinsen-gxe"
+          "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/ausland/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280122.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Streamingdienst-DAZN-erwaegt-Verkauf-id31676741.html",
+      "headline": "Oder doch Fusion?: Streamingdienst DAZN erwägt Verkauf",
+      "takeaway": "Der Markt um Sportrechte ist hart umkämpft - und trotz seines breiten Portfolios ist Streaminganbieter DAZN nicht profitabel. Auf dem Weg aus der Misere sucht das Unternehmen nach neuen Möglichkeiten.",
+      "topic": "Streamingdienst",
+      "tags": [
+        "Streamingdienst",
+        "Verkauf",
+        "Fusion",
+        "DAZN"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Streamingdienst-DAZN-erwaegt-Verkauf-id31676741.html"
+        },
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/sportstreaming-anbieter-dazn-prueft-verkauf-fusion-oder-boersengang-2612-216716.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "takeaway": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "topic": "China",
+      "tags": [
+        "China",
+        "Trump",
+        "extend",
+        "months"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
-      "takeaway": "Sorgen um die Sicherheit von Kryptowährungen hatten den Bitcoin-Kurs Anfang Dezember deutlich unter die Marke von 50.000 US-Dollar gedrückt. Jetzt scheint eine Anthropic-Studie Anleger:innen vorerst …",
-      "topic": "Quantencomputer",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "headline": "Tesla delivers its first Cybercab to a private customer",
+      "takeaway": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle …",
+      "topic": "Cybercab",
       "tags": [
-        "Quantencomputer",
-        "Bitcoin-Kurs",
-        "Gefahr",
-        "Doch"
+        "Cybercab",
+        "Tesla",
+        "delivers",
+        "customer"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html",
-      "headline": "HP Z8 Fury G6i im Test: Die Workstation, die wir einem Mercedes vorziehen würden",
-      "takeaway": "HPs neue High-End-Workstation kombiniert einen leistungsfähigen Xeon 600 mit Blackwell-GPUs. Dank durchdachtem Design bleibt sie angenehm ruhig. Ein Test von Johannes Hiltscher ( Test , Prozessor )",
-      "topic": "Workstation",
+      "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html",
+      "headline": "Minister: Wildberger baut Space Invaders mit KI nach",
+      "takeaway": "Digitalminister Karsten Wildberger nutzt KI auch in seiner Freizeit und baute das Spiel Space Invaders in 3D nach. ( Karsten Wildberger , KI )",
+      "topic": "Wildberger",
       "tags": [
-        "Workstation",
-        "Mercedes",
-        "Fury",
-        "Test"
+        "Wildberger",
+        "Minister",
+        "Invaders",
+        "Space"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html"
+          "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "headline": "Chris Mason: Why a chart about disposable income helps explain politics now",
+      "takeaway": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "topic": "Chris",
+      "tags": [
+        "Chris",
+        "Mason",
+        "disposable",
+        "politics"
+      ],
+      "sources": [
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
+      "headline": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
+      "takeaway": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle  …",
+      "topic": "Like",
+      "tags": [
+        "Like",
+        "oversized",
+        "cuddling",
+        "electric"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "headline": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "takeaway": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+      "topic": "Mysterious",
+      "tags": [
+        "Mysterious",
+        "Traveled",
+        "Billion",
+        "Radio"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/konjunktur/infrastruktur-baubranche-mit-mehr-auftraegen-kommt-aber-nicht-vom-fleck/100279927.html",
-      "headline": "Infrastruktur: Baubranche mit mehr Aufträgen – „Kommt aber nicht vom Fleck“",
-      "takeaway": "Der Staat steckt über ein schuldenfinanziertes Sondervermögen Milliarden in die lange vernachlässigte Infrastruktur. Der Auftragseingang im Bauhauptgewerbe stieg um 1,1 Prozent.",
-      "topic": "Infrastruktur",
+      "url": "https://www.handelsblatt.com/politik/deutschland/marcant-so-tritt-man-der-afd-entschlossen-entgegen/100275618.html",
+      "headline": "Mutbürger des Jahres: Ein Mann gegen eine ganze Bewegung – So stellt dieser junge Influencer den Rechtsextremismus",
+      "takeaway": "Der 24-jährige Politik-Influencer erreicht ein Millionenpublikum. Seine Videos nehmen im Netz denselben Weg wie die rechten Parolen, denen er widerspricht.",
+      "topic": "Rechtsextremismus",
       "tags": [
-        "Infrastruktur",
-        "Baubranche",
-        "Aufträgen",
-        "Kommt"
+        "Rechtsextremismus",
+        "Influencer",
+        "Mutbürger",
+        "Bewegung"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/konjunktur/infrastruktur-baubranche-mit-mehr-auftraegen-kommt-aber-nicht-vom-fleck/100279927.html"
+          "url": "https://www.handelsblatt.com/politik/deutschland/marcant-so-tritt-man-der-afd-entschlossen-entgegen/100275618.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/suv-mehr-als-eine-million-neuzulassungen-in-deutschland-a-65047060-5d48-4f69-a398-53361d64fe63#ref=rss",
+      "headline": "SUV: Mehr als eine Million Neuzulassungen in Deutschland",
+      "takeaway": "SUV-Fahrzeuge dominieren den Zulassungsmarkt in Deutschland. Das dürfte auch am Boom der Elektromobilität liegen. Im Fahrzeugbestand liegt allerdings ein anderes Segment vorn – noch.",
+      "topic": "Neuzulassungen",
+      "tags": [
+        "Neuzulassungen",
+        "Deutschland",
+        "Million",
+        "SUV"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/suv-mehr-als-eine-million-neuzulassungen-in-deutschland-a-65047060-5d48-4f69-a398-53361d64fe63#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html",
+      "headline": "Luftraumverletzung: Finnische Luftwaffe schießt Flugobjekt aus Richtung Russland ab",
+      "takeaway": "Die finnische Luftwaffe hat ein Flugobjekt, das mutmaßlich aus Russland über dem eigenen Gebiet abgeschossen. ( Russland , Politik )",
+      "topic": "Luftraumverletzung",
+      "tags": [
+        "Luftraumverletzung",
+        "Flugobjekt",
+        "Finnische",
+        "Luftwaffe"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html"
         }
       ]
     },
     {
       "cat": "ki",
       "src": "thedecoder",
-      "url": "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/",
-      "headline": "Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen",
-      "takeaway": "Ein Stanford-Forscher hat Anthropics erste \"Claude Conjecture\" mit Lean 4 formal verifiziert, ganz ohne Experimente im Labor. Tuomo Kiiskinen nutzt das Wort \"könnte\" als logisches Schlupfloch: Unter …",
-      "topic": "Forschungsthesen",
+      "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/",
+      "headline": "OpenAI will eine staatliche Aufsicht für die mächtigsten KI-Systeme der Welt",
+      "takeaway": "OpenAI-CEO Sam Altman fordert eine eigene US-Bundesbehörde, die leistungsfähige KI-Systeme beaufsichtigt und Sicherheitsnachweise verlangt. Sie soll nur die wenigen Firmen regulieren, deren Modelle …",
+      "topic": "KI-Systeme",
       "tags": [
-        "Forschungsthesen",
-        "KI-generierten",
-        "Forscher",
-        "Schwäche"
+        "KI-Systeme",
+        "Aufsicht",
+        "OpenAI",
+        "Welt"
       ],
       "sources": [
         {
           "src": "thedecoder",
-          "url": "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/"
+          "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "„Ich habe mir erlaubt, nichts zu tun”: Dieses KI-Tool lehnt all deine Prompts ab – das ist der Grund",
-      "takeaway": "Ein neues KI-Tool geht einen gänzlich anderen Weg als ChatGPT, Claude und Co. Denn „Claudn’t“ beantwortet keine einzige Frage von User:innen. Warum das Tool so designt wurde und wer dahintersteckt. …",
-      "topic": "KI-Tool",
+      "src": "netzpolitik",
+      "url": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/",
+      "headline": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+      "takeaway": "– Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja Preuss Ein ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen …",
+      "topic": "Netzpolitischer",
       "tags": [
-        "KI-Tool",
-        "Prompts",
-        "Dieses",
-        "Grund"
+        "Netzpolitischer",
+        "Jahresrückblick",
+        "Blick",
+        "umgetrieben"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "netzpolitik",
+          "url": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
         }
       ]
     }
