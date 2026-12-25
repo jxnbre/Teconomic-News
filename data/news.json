@@ -1,334 +1,322 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T11:05:26.956026+01:00",
-  "updatedAtLabel": "24.12.2026, 11:05 Uhr",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T11:12:06.827687+01:00",
+  "updatedAtLabel": "25.12.2026, 11:12 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/adlon-berlin-gesellschafter-stimmen-fuer-verkauf-des-luxushotels-a-25eabdd1-894b-4ed0-b3e4-b4645a231380#ref=rss",
-      "headline": "Hotel Adlon Kempinski in Berlin: Gesellschafter stimmen Verkauf des Luxushotels zu",
-      "takeaway": "Die Immobiliengesellschaft Jagdfeld treibt den Verkauf des Berliner Adlon voran. Der derzeitige Pachtvertrag soll davon unberührt bleiben.",
-      "topic": "Gesellschafter",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss",
+      "headline": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
+      "takeaway": "Nummer zwei möchte Nummer fünf übernehmen, die Tabakindustrie könnte sich neu ordnen. Zuvor hatte der Gauloises-Konzern die Offerte mehrmals abgelehnt.",
+      "topic": "Marlboro-Konzern",
       "tags": [
-        "Gesellschafter",
-        "Luxushotels",
-        "Kempinski",
-        "Verkauf"
+        "Marlboro-Konzern",
+        "Gauloises-Mutter",
+        "Tabakindustrie",
+        "kaufen"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/adlon-berlin-gesellschafter-stimmen-fuer-verkauf-des-luxushotels-a-25eabdd1-894b-4ed0-b3e4-b4645a231380#ref=rss"
-        },
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Gesellschafter-stimmen-fuer-Verkauf-des-Luxushotels-Adlon-id31675617.html"
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss"
         },
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/hotel-adlon-kempinski-in-berlin-gesellschafter-stimmen-verkauf-des-luxushotels-zu-a-da5f36b8-a8fb-4da5-a33c-21387042dc9d#ref=rss"
+          "url": "https://www.manager-magazin.de/unternehmen/handel/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-6c274e86-b9f9-43fd-9b3a-af9024fdf0e1#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html",
-      "headline": "Bundespräsident: Steinmeier würdigt in Weihnachtsansprache Vielfalt und ruft zu Dankbarkeit auf",
-      "takeaway": "Der Bundespräsident dankt Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das weiter zu tun – „ganz gleich, wer regiert“. Woraus das Staatsoberhaupt Hoffnung schöpft.",
-      "topic": "Weihnachtsansprache",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
+      "headline": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+      "takeaway": "Doch keine Waffenruhe im Handelsstreit? US-Präsident Trump will ein Gesetz für strengere Kontrollen von Chipexporten unterschreiben. China kritisiert die Entscheidung scharf und erwägt eigene …",
+      "topic": "Gegenmaßnahmen",
       "tags": [
-        "Weihnachtsansprache",
-        "Bundespräsident",
-        "Dankbarkeit",
-        "Steinmeier"
+        "Gegenmaßnahmen",
+        "KI-Chips",
+        "Donald",
+        "Gesetz"
       ],
       "sources": [
         {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html"
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
         },
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280119.html"
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-1798187381-a-62a40bd1-807e-45b2-aee9-02ca3f536de7#ref=rss"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
-      "headline": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
-      "takeaway": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
-      "topic": "Handelsfrieden",
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "takeaway": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and …",
+      "topic": "Netherlands",
       "tags": [
-        "Handelsfrieden",
-        "Zollstreit",
-        "Busan",
-        "China"
+        "Netherlands",
+        "Meta",
+        "ordered",
+        "selling"
       ],
       "sources": [
         {
-          "src": "zeit",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/politik/ausland/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280122.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Streamingdienst-DAZN-erwaegt-Verkauf-id31676741.html",
-      "headline": "Oder doch Fusion?: Streamingdienst DAZN erwägt Verkauf",
-      "takeaway": "Der Markt um Sportrechte ist hart umkämpft - und trotz seines breiten Portfolios ist Streaminganbieter DAZN nicht profitabel. Auf dem Weg aus der Misere sucht das Unternehmen nach neuen Möglichkeiten.",
-      "topic": "Streamingdienst",
-      "tags": [
-        "Streamingdienst",
-        "Verkauf",
-        "Fusion",
-        "DAZN"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Streamingdienst-DAZN-erwaegt-Verkauf-id31676741.html"
-        },
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/sportstreaming-anbieter-dazn-prueft-verkauf-fusion-oder-boersengang-2612-216716.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "takeaway": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "topic": "China",
-      "tags": [
-        "China",
-        "Trump",
-        "extend",
-        "months"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
         },
         {
           "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "headline": "Tesla delivers its first Cybercab to a private customer",
-      "takeaway": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle …",
-      "topic": "Cybercab",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "takeaway": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "topic": "Dutch",
       "tags": [
-        "Cybercab",
-        "Tesla",
-        "delivers",
-        "customer"
+        "Dutch",
+        "Meta",
+        "pervert",
+        "glasses"
       ],
       "sources": [
         {
           "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
         },
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html",
-      "headline": "Minister: Wildberger baut Space Invaders mit KI nach",
-      "takeaway": "Digitalminister Karsten Wildberger nutzt KI auch in seiner Freizeit und baute das Spiel Space Invaders in 3D nach. ( Karsten Wildberger , KI )",
-      "topic": "Wildberger",
-      "tags": [
-        "Wildberger",
-        "Minister",
-        "Invaders",
-        "Space"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html"
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-      "headline": "Chris Mason: Why a chart about disposable income helps explain politics now",
-      "takeaway": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "topic": "Chris",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/unternehmen/handel/zigaretten-imperial-brands-lehnt-auch-viertes-kaufangebot-von-altria-ab/100279680.html",
+      "headline": "Zigaretten: Altria scheitert auch mit viertem Griff nach Gauloises und Gitanes",
+      "takeaway": "Weniger Raucher und neue Nikotinprodukte verändern das Geschäft der Tabakkonzerne. Der Übernahmepoker zeigt, wie hart die Branche um ihre Zukunft ringt.",
+      "topic": "Zigaretten",
       "tags": [
-        "Chris",
-        "Mason",
-        "disposable",
-        "politics"
+        "Zigaretten",
+        "Gauloises",
+        "Gitanes",
+        "Altria"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
-      "headline": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
-      "takeaway": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle  …",
-      "topic": "Like",
-      "tags": [
-        "Like",
-        "oversized",
-        "cuddling",
-        "electric"
-      ],
-      "sources": [
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-      "headline": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "takeaway": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
-      "topic": "Mysterious",
-      "tags": [
-        "Mysterious",
-        "Traveled",
-        "Billion",
-        "Radio"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/"
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/handel/zigaretten-imperial-brands-lehnt-auch-viertes-kaufangebot-von-altria-ab/100279680.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/marcant-so-tritt-man-der-afd-entschlossen-entgegen/100275618.html",
-      "headline": "Mutbürger des Jahres: Ein Mann gegen eine ganze Bewegung – So stellt dieser junge Influencer den Rechtsextremismus",
-      "takeaway": "Der 24-jährige Politik-Influencer erreicht ein Millionenpublikum. Seine Videos nehmen im Netz denselben Weg wie die rechten Parolen, denen er widerspricht.",
-      "topic": "Rechtsextremismus",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html",
+      "headline": "M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten",
+      "takeaway": "Rechenzentren, Konzernabspaltungen und Beteiligungsgesellschaften unter Verkaufsdruck: Die Banker gehen von weiteren Großdeals aus. Weltweit warten 4,7 Billionen Dollar auf Investoren.",
+      "topic": "Deutschland",
       "tags": [
-        "Rechtsextremismus",
-        "Influencer",
-        "Mutbürger",
-        "Bewegung"
+        "Deutschland",
+        "Übernahmen",
+        "Experten",
+        "A-Markt"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/marcant-so-tritt-man-der-afd-entschlossen-entgegen/100275618.html"
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "headline": "This Is What a Quantum Guitar Sounds Like",
+      "takeaway": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "topic": "Quantum",
+      "tags": [
+        "Quantum",
+        "Guitar",
+        "Sounds",
+        "This"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-meldet-erneute-explosionen-an-tankern/100136895.html",
+      "headline": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
+      "takeaway": "Kuwait meldet erneut Abwehr feindlicher Drohnen +++ Huthi melden Angriffe auf Saudi-Arabien +++ Israel nimmt Krypto-Geldbörsen ins Visier +++ Der Newsblog.",
+      "topic": "Nahost-Konflikt",
+      "tags": [
+        "Nahost-Konflikt",
+        "US-Seedrohne",
+        "Straße",
+        "Hormus"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-meldet-erneute-explosionen-an-tankern/100136895.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
+      "headline": "Wohnungsbau: „An wirklich günstige Bauzinsen ist nicht zu denken“",
+      "takeaway": "Bau-Flaute, Kosten, neue Gesetze: Wie Ifo-Immobilienexperte Ludwig Dorffmeister die Zukunft des Wohnungsbaus einschätzt. Ein professioneller Blick in die Glaskugel.",
+      "topic": "Wohnungsbau",
+      "tags": [
+        "Wohnungsbau",
+        "Bauzinsen",
+        "wirklich",
+        "günstige"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/suv-mehr-als-eine-million-neuzulassungen-in-deutschland-a-65047060-5d48-4f69-a398-53361d64fe63#ref=rss",
-      "headline": "SUV: Mehr als eine Million Neuzulassungen in Deutschland",
-      "takeaway": "SUV-Fahrzeuge dominieren den Zulassungsmarkt in Deutschland. Das dürfte auch am Boom der Elektromobilität liegen. Im Fahrzeugbestand liegt allerdings ein anderes Segment vorn – noch.",
-      "topic": "Neuzulassungen",
+      "url": "https://www.manager-magazin.de/politik/pflegekosten-eigenanteil-im-heim-steigt-hausverkauf-rueckt-in-den-fokus-a-c16ee734-b736-4f86-9d9f-dce8004f5323#ref=rss",
+      "headline": "Pflegekosten: Eigenanteil im Heim steigt – Hausverkauf rückt in den Fokus",
+      "takeaway": "Der Eigenanteil bei Unterbringung im Pflegeheim liegt im Schnitt bei 3300 Euro pro Monat. Forderungen, auch den Verkauf des Eigenheims zur Finanzierung der Pflege heranzuziehen, werden lauter.",
+      "topic": "Pflegekosten",
       "tags": [
-        "Neuzulassungen",
-        "Deutschland",
-        "Million",
-        "SUV"
+        "Pflegekosten",
+        "Eigenanteil",
+        "Hausverkauf",
+        "Fokus"
       ],
       "sources": [
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/suv-mehr-als-eine-million-neuzulassungen-in-deutschland-a-65047060-5d48-4f69-a398-53361d64fe63#ref=rss"
+          "url": "https://www.manager-magazin.de/politik/pflegekosten-eigenanteil-im-heim-steigt-hausverkauf-rueckt-in-den-fokus-a-c16ee734-b736-4f86-9d9f-dce8004f5323#ref=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html",
-      "headline": "Luftraumverletzung: Finnische Luftwaffe schießt Flugobjekt aus Richtung Russland ab",
-      "takeaway": "Die finnische Luftwaffe hat ein Flugobjekt, das mutmaßlich aus Russland über dem eigenen Gebiet abgeschossen. ( Russland , Politik )",
-      "topic": "Luftraumverletzung",
+      "src": "t3n",
+      "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
+      "takeaway": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltun weiterlesen auf t3n.de",
+      "topic": "bringen",
       "tags": [
-        "Luftraumverletzung",
-        "Flugobjekt",
-        "Finnische",
-        "Luftwaffe"
+        "bringen",
+        "darfst",
+        "lügen",
+        "böse"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "ki",
       "src": "thedecoder",
-      "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/",
-      "headline": "OpenAI will eine staatliche Aufsicht für die mächtigsten KI-Systeme der Welt",
-      "takeaway": "OpenAI-CEO Sam Altman fordert eine eigene US-Bundesbehörde, die leistungsfähige KI-Systeme beaufsichtigt und Sicherheitsnachweise verlangt. Sie soll nur die wenigen Firmen regulieren, deren Modelle …",
-      "topic": "KI-Systeme",
+      "url": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/",
+      "headline": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
+      "takeaway": "Slashy Labs und EcoGPT heizen das Wettrüsten um KI-Texte an: Drei neue Modelle sollen maschinelle Entwürfe vermenschlichen oder KI-Texte aufspüren. EcoGPT liefert mit EcoHuman-1 und EcoSlop-9B sogar …",
+      "topic": "EcoHuman-1",
       "tags": [
-        "KI-Systeme",
-        "Aufsicht",
-        "OpenAI",
-        "Welt"
+        "EcoHuman-1",
+        "Detektoren",
+        "KI-Texte",
+        "Prose"
       ],
       "sources": [
         {
           "src": "thedecoder",
-          "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
+          "url": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/industrie/dax-top-konzerne-mit-umsatzplus-telekom-siemens-und-sap-bei-gewinnen-vorn-a-a7848290-f80a-433c-9d24-1fb7cafb55af#ref=rss",
+      "headline": "Dax: Top-Konzerne mit Umsatzplus, Telekom, Siemens und SAP bei Gewinnen vorn",
+      "takeaway": "Deutschlands größte börsennotierten Konzerne melden steigende Umsätze. Die Gewinne gingen jedoch leicht zurück. Gewinnchampions sind Telekom, Siemens und SAP.",
+      "topic": "Top-Konzerne",
+      "tags": [
+        "Top-Konzerne",
+        "Umsatzplus",
+        "Gewinnen",
+        "Telekom"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/industrie/dax-top-konzerne-mit-umsatzplus-telekom-siemens-und-sap-bei-gewinnen-vorn-a-a7848290-f80a-433c-9d24-1fb7cafb55af#ref=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/",
-      "headline": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
-      "takeaway": "– Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja Preuss Ein ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen …",
-      "topic": "Netzpolitischer",
+      "src": "t3n",
+      "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+      "takeaway": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen …",
+      "topic": "Bundesbehörde",
       "tags": [
-        "Netzpolitischer",
-        "Jahresrückblick",
-        "Blick",
-        "umgetrieben"
+        "Bundesbehörde",
+        "Überwachung",
+        "OpenAI-CEO",
+        "Altman"
       ],
       "sources": [
         {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/"
+          "src": "t3n",
+          "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
+      "headline": "(g+) Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC",
+      "takeaway": "Der Mini-PC mit SteamOS ist leise und sparsam, schafft Spiele in Full HD und WQHD, kostet aber mehr als 1.000 Euro. Ein Test von Marius Quabeck ( Steam Machine , Steam )",
+      "topic": "Linux-PC",
+      "tags": [
+        "Linux-PC",
+        "Machine",
+        "Valves",
+        "Steam"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html"
         }
       ]
     }
