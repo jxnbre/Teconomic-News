@@ -1,33 +1,9 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T11:12:06.827687+01:00",
-  "updatedAtLabel": "25.12.2026, 11:12 Uhr",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T10:42:26.264159+01:00",
+  "updatedAtLabel": "26.12.2026, 10:42 Uhr",
   "ai": false,
   "topStories": [
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss",
-      "headline": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
-      "takeaway": "Nummer zwei möchte Nummer fünf übernehmen, die Tabakindustrie könnte sich neu ordnen. Zuvor hatte der Gauloises-Konzern die Offerte mehrmals abgelehnt.",
-      "topic": "Marlboro-Konzern",
-      "tags": [
-        "Marlboro-Konzern",
-        "Gauloises-Mutter",
-        "Tabakindustrie",
-        "kaufen"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/handel/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-6c274e86-b9f9-43fd-9b3a-af9024fdf0e1#ref=rss"
-        }
-      ]
-    },
     {
       "cat": "wirtschaft",
       "src": "spiegel",
@@ -54,269 +30,280 @@
     },
     {
       "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "takeaway": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and …",
-      "topic": "Netherlands",
+      "src": "golem",
+      "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
+      "headline": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
+      "takeaway": "Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. ( Windows 11 , Microsoft )",
+      "topic": "Windows-Treiber",
       "tags": [
-        "Netherlands",
-        "Meta",
-        "ordered",
-        "selling"
+        "Windows-Treiber",
+        "Speichermedien",
+        "SSDs",
+        "schneller"
       ],
       "sources": [
         {
-          "src": "theverge",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-        },
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+          "src": "golem",
+          "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "takeaway": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "topic": "Dutch",
+      "src": "netzpolitik",
+      "url": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/",
+      "headline": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
+      "takeaway": "– : Fraktal, generiert mit MandelBrowser von Tomasz Śmigielski Die 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen …",
+      "topic": "Optimismus",
       "tags": [
-        "Dutch",
-        "Meta",
-        "pervert",
-        "glasses"
+        "Optimismus",
+        "Woche",
+        "angesteckt",
+        "uns"
       ],
       "sources": [
         {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+          "src": "netzpolitik",
+          "url": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/handel/zigaretten-imperial-brands-lehnt-auch-viertes-kaufangebot-von-altria-ab/100279680.html",
-      "headline": "Zigaretten: Altria scheitert auch mit viertem Griff nach Gauloises und Gitanes",
-      "takeaway": "Weniger Raucher und neue Nikotinprodukte verändern das Geschäft der Tabakkonzerne. Der Übernahmepoker zeigt, wie hart die Branche um ihre Zukunft ringt.",
-      "topic": "Zigaretten",
+      "src": "zeit",
+      "url": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao",
+      "headline": "Schokolade: Und ab wann verzichten Sie auf Schokolade?",
+      "takeaway": "Lindt, Ritter Sport und Milka haben die Preise so stark erhöht, dass viele Kunden nicht mehr mitmachen. Nun sollen Sonderangebote helfen. Dabei steht mehr auf dem Spiel.",
+      "topic": "Schokolade",
       "tags": [
-        "Zigaretten",
-        "Gauloises",
-        "Gitanes",
-        "Altria"
+        "Schokolade",
+        "verzichten",
+        "wann"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/handel/zigaretten-imperial-brands-lehnt-auch-viertes-kaufangebot-von-altria-ab/100279680.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html",
-      "headline": "M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten",
-      "takeaway": "Rechenzentren, Konzernabspaltungen und Beteiligungsgesellschaften unter Verkaufsdruck: Die Banker gehen von weiteren Großdeals aus. Weltweit warten 4,7 Billionen Dollar auf Investoren.",
-      "topic": "Deutschland",
-      "tags": [
-        "Deutschland",
-        "Übernahmen",
-        "Experten",
-        "A-Markt"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "headline": "This Is What a Quantum Guitar Sounds Like",
-      "takeaway": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-      "topic": "Quantum",
-      "tags": [
-        "Quantum",
-        "Guitar",
-        "Sounds",
-        "This"
-      ],
-      "sources": [
-        {
-          "src": "wired",
-          "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-meldet-erneute-explosionen-an-tankern/100136895.html",
-      "headline": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
-      "takeaway": "Kuwait meldet erneut Abwehr feindlicher Drohnen +++ Huthi melden Angriffe auf Saudi-Arabien +++ Israel nimmt Krypto-Geldbörsen ins Visier +++ Der Newsblog.",
-      "topic": "Nahost-Konflikt",
-      "tags": [
-        "Nahost-Konflikt",
-        "US-Seedrohne",
-        "Straße",
-        "Hormus"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-meldet-erneute-explosionen-an-tankern/100136895.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
-      "headline": "Wohnungsbau: „An wirklich günstige Bauzinsen ist nicht zu denken“",
-      "takeaway": "Bau-Flaute, Kosten, neue Gesetze: Wie Ifo-Immobilienexperte Ludwig Dorffmeister die Zukunft des Wohnungsbaus einschätzt. Ein professioneller Blick in die Glaskugel.",
-      "topic": "Wohnungsbau",
-      "tags": [
-        "Wohnungsbau",
-        "Bauzinsen",
-        "wirklich",
-        "günstige"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/politik/pflegekosten-eigenanteil-im-heim-steigt-hausverkauf-rueckt-in-den-fokus-a-c16ee734-b736-4f86-9d9f-dce8004f5323#ref=rss",
-      "headline": "Pflegekosten: Eigenanteil im Heim steigt – Hausverkauf rückt in den Fokus",
-      "takeaway": "Der Eigenanteil bei Unterbringung im Pflegeheim liegt im Schnitt bei 3300 Euro pro Monat. Forderungen, auch den Verkauf des Eigenheims zur Finanzierung der Pflege heranzuziehen, werden lauter.",
-      "topic": "Pflegekosten",
-      "tags": [
-        "Pflegekosten",
-        "Eigenanteil",
-        "Hausverkauf",
-        "Fokus"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/pflegekosten-eigenanteil-im-heim-steigt-hausverkauf-rueckt-in-den-fokus-a-c16ee734-b736-4f86-9d9f-dce8004f5323#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
-      "takeaway": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltun weiterlesen auf t3n.de",
-      "topic": "bringen",
-      "tags": [
-        "bringen",
-        "darfst",
-        "lügen",
-        "böse"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "zeit",
+          "url": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao"
         }
       ]
     },
     {
       "cat": "ki",
       "src": "thedecoder",
-      "url": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/",
-      "headline": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
-      "takeaway": "Slashy Labs und EcoGPT heizen das Wettrüsten um KI-Texte an: Drei neue Modelle sollen maschinelle Entwürfe vermenschlichen oder KI-Texte aufspüren. EcoGPT liefert mit EcoHuman-1 und EcoSlop-9B sogar …",
-      "topic": "EcoHuman-1",
+      "url": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/",
+      "headline": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
+      "takeaway": "Ein Update von Mistrals Agentensoftware Vibe hebt das Modell Mistral 5 Nano im Coding Agent Index von Artificial Analysis von 31 auf 42 Punkte. Der Artikel Mistrals aktuelle Modelle programmieren …",
+      "topic": "Harness-Update",
       "tags": [
-        "EcoHuman-1",
-        "Detektoren",
-        "KI-Texte",
-        "Prose"
+        "Harness-Update",
+        "Mistrals",
+        "Modelle",
+        "programmieren"
       ],
       "sources": [
         {
           "src": "thedecoder",
-          "url": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/"
+          "url": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
+      "headline": "Standort: Lage in der Industrie spitzt sich zu – Produktion geht zurück",
+      "takeaway": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Immer mehr Betriebe schließen und jetzt stellen sich große Fragen um den Produktionsstandort Deutschland.",
+      "topic": "Produktion",
+      "tags": [
+        "Produktion",
+        "Industrie",
+        "Standort",
+        "Lage"
+      ],
+      "sources": [
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
+      "headline": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
+      "takeaway": "»Einmal verlorene Produktion kommt nicht mehr zurück«: Der BDI sieht die deutsche Industrie in einer Existenzkrise. Die Produktion ging das fünfte Mal in Folge zurück.",
+      "topic": "Industrieverband",
+      "tags": [
+        "Industrieverband",
+        "Abwanderung",
+        "Produktion",
+        "Industrie"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/industrie/dax-top-konzerne-mit-umsatzplus-telekom-siemens-und-sap-bei-gewinnen-vorn-a-a7848290-f80a-433c-9d24-1fb7cafb55af#ref=rss",
-      "headline": "Dax: Top-Konzerne mit Umsatzplus, Telekom, Siemens und SAP bei Gewinnen vorn",
-      "takeaway": "Deutschlands größte börsennotierten Konzerne melden steigende Umsätze. Die Gewinne gingen jedoch leicht zurück. Gewinnchampions sind Telekom, Siemens und SAP.",
-      "topic": "Top-Konzerne",
+      "url": "https://www.manager-magazin.de/lifestyle/leute/restaurants-warum-so-viele-sternerestaurants-ums-ueberleben-kaempfen-a-992abb6d-b727-44d8-938e-0b9104ed45af#ref=rss",
+      "headline": "Restaurants: Warum so viele Sternerestaurants ums Überleben kämpfen",
+      "takeaway": "Kulinarische Exzellenz garantiert keinen wirtschaftlichen Erfolg, etliche Sterneköche geben auf. Die Kosten steigen, kreative Konzepte sind rar: Die extravagante Szene mit Stars wie Alexander …",
+      "topic": "Sternerestaurants",
       "tags": [
-        "Top-Konzerne",
-        "Umsatzplus",
-        "Gewinnen",
-        "Telekom"
+        "Sternerestaurants",
+        "Restaurants",
+        "Überleben",
+        "kämpfen"
       ],
       "sources": [
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/industrie/dax-top-konzerne-mit-umsatzplus-telekom-siemens-und-sap-bei-gewinnen-vorn-a-a7848290-f80a-433c-9d24-1fb7cafb55af#ref=rss"
+          "url": "https://www.manager-magazin.de/lifestyle/leute/restaurants-warum-so-viele-sternerestaurants-ums-ueberleben-kaempfen-a-992abb6d-b727-44d8-938e-0b9104ed45af#ref=rss"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
-      "takeaway": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen …",
-      "topic": "Bundesbehörde",
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
+      "headline": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
+      "takeaway": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
+      "topic": "Cyberversicherer",
       "tags": [
-        "Bundesbehörde",
-        "Überwachung",
-        "OpenAI-CEO",
-        "Altman"
+        "Cyberversicherer",
+        "Versicherung",
+        "Preise",
+        "kalkuliert"
       ],
       "sources": [
         {
-          "src": "t3n",
-          "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
-      "headline": "(g+) Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC",
-      "takeaway": "Der Mini-PC mit SteamOS ist leise und sparsam, schafft Spiele in Full HD und WQHD, kostet aber mehr als 1.000 Euro. Ein Test von Marius Quabeck ( Steam Machine , Steam )",
-      "topic": "Linux-PC",
+      "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
+      "headline": "(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird",
+      "takeaway": "GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner ( Datenschutz  …",
+      "topic": "Fingerabdruck",
       "tags": [
-        "Linux-PC",
-        "Machine",
-        "Valves",
-        "Steam"
+        "Fingerabdruck",
+        "Datenschutz",
+        "Grafikkarte",
+        "WebGPU"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html"
+          "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/erfolg/management/erholung-zwischen-den-jahren-so-schalten-sie-wirklich-ab/100278406.html",
+      "headline": "Freie Tage: So gelingt Erholung zwischen den Jahren",
+      "takeaway": "Freie Tage ohne Leistungsdruck: Wie Sie zwischen den Jahren den Kopf freibekommen, die Produktivitätsfalle vermeiden und Gelassenheit in den Alltag retten.",
+      "topic": "Erholung",
+      "tags": [
+        "Erholung",
+        "Freie",
+        "Tage",
+        "zwischen"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/erfolg/management/erholung-zwischen-den-jahren-so-schalten-sie-wirklich-ab/100278406.html"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "thedecoder",
+      "url": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/",
+      "headline": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
+      "takeaway": "Forscher Fang Wu berichtet, Claude Opus 5.6 habe wegen Sicherheitsbestimmungen stillschweigend Proteinsequenzen aus Trainingsdaten entfernt. Anthropic-Forscher Sholto Douglas stimmt zu: Das Modell …",
+      "topic": "Forschungsdaten",
+      "tags": [
+        "Forschungsdaten",
+        "Regel-Eifer",
+        "Opus",
+        "stillschweigend"
+      ],
+      "sources": [
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "headline": "Western public opinion towards AI defined by distrust, survey finds",
+      "takeaway": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply …",
+      "topic": "Western",
+      "tags": [
+        "Western",
+        "distrust",
+        "opinion",
+        "towards"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "headline": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "takeaway": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI …",
+      "topic": "threats",
+      "tags": [
+        "threats",
+        "economy",
+        "global",
+        "crash"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/home-assistant-installieren-raspberry-pi-nas-pc-1763505/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Home Assistant installieren: So klappt der Einstieg auf Raspberry Pi, NAS und PC",
+      "takeaway": "Home Assistant ist ein vielseitiger Grundstein für dein Smarthome. Allerdings kann die Installation gerade Laien vor schier unüberwindbare Hindernisse stellen. weiterlesen auf t3n.de",
+      "topic": "Assistant",
+      "tags": [
+        "Assistant",
+        "Raspberry",
+        "Einstieg",
+        "Home"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/home-assistant-installieren-raspberry-pi-nas-pc-1763505/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     }
