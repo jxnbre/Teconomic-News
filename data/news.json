@@ -1,309 +1,312 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T10:42:26.264159+01:00",
-  "updatedAtLabel": "26.12.2026, 10:42 Uhr",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T08:00:34.814469+01:00",
+  "updatedAtLabel": "27.12.2026, 08:00 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
-      "headline": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-      "takeaway": "Doch keine Waffenruhe im Handelsstreit? US-Präsident Trump will ein Gesetz für strengere Kontrollen von Chipexporten unterschreiben. China kritisiert die Entscheidung scharf und erwägt eigene …",
-      "topic": "Gegenmaßnahmen",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-karsten-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
+      "headline": "Künstliche Intelligenz: Digitalminister Karsten Wildberger hält Handwerk für zukunftssicher",
+      "takeaway": "Künstliche Intelligenz wird den Arbeitsmarkt verändern. Digitalminister Karsten Wildberger hat für junge Menschen einen Rat. Zugleich warnt er davor, bei KI von den USA und China abhängig zu werden.",
+      "topic": "Digitalminister",
       "tags": [
-        "Gegenmaßnahmen",
-        "KI-Chips",
-        "Donald",
-        "Gesetz"
+        "Digitalminister",
+        "Intelligenz",
+        "Künstliche",
+        "Wildberger"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-karsten-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/politik/deutschland/kuenstliche-intelligenz-digitalminister-sieht-jobs-im-handwerk-als-zukunftssicher/100280310.html"
         },
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-1798187381-a-62a40bd1-807e-45b2-aee9-02ca3f536de7#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
-      "headline": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
-      "takeaway": "Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. ( Windows 11 , Microsoft )",
-      "topic": "Windows-Treiber",
-      "tags": [
-        "Windows-Treiber",
-        "Speichermedien",
-        "SSDs",
-        "schneller"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html"
+          "url": "https://www.manager-magazin.de/unternehmen/tech/digitalminister-karsten-wildberger-empfiehlt-jugend-jobs-im-handwerk-a-bccd567f-fc16-49c1-b7a6-fd5b6fd89ecb#ref=rss"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/",
-      "headline": "KW 52: Die Woche, in der uns Optimismus angesteckt hat",
-      "takeaway": "– : Fraktal, generiert mit MandelBrowser von Tomasz Śmigielski Die 52. Kalenderwoche geht zu Ende. Wir haben 16 neue Texte mit insgesamt 169.961 Zeichen veröffentlicht. Willkommen zum netzpolitischen …",
-      "topic": "Optimismus",
+      "url": "https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/",
+      "headline": "Breakpoint: Zukunft ist ein Verb",
+      "takeaway": "Wohin geht die Zukunft und wer bestimmt das? – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Javier Allegue Barros 2026 war das Jahr des Tech-Doomerismus. Doch die Zukunft liegt in unserer Hand …",
+      "topic": "Breakpoint",
       "tags": [
-        "Optimismus",
-        "Woche",
-        "angesteckt",
-        "uns"
+        "Breakpoint",
+        "Zukunft",
+        "Verb"
       ],
       "sources": [
         {
           "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/kw-52-die-woche-in-der-uns-optimismus-angesteckt-hat/"
+          "url": "https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao",
-      "headline": "Schokolade: Und ab wann verzichten Sie auf Schokolade?",
-      "takeaway": "Lindt, Ritter Sport und Milka haben die Preise so stark erhöht, dass viele Kunden nicht mehr mitmachen. Nun sollen Sonderangebote helfen. Dabei steht mehr auf dem Spiel.",
-      "topic": "Schokolade",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss",
+      "headline": "Krankenkassen halten Sieben-Tage-Garantie für Facharzttermin für unzureichend",
+      "takeaway": "Kassenpatienten sollen schneller an Facharzttermine kommen, Gesundheitsminister Linnemann strebt eine Sieben-Tage-Garantie an. Aus Sicht des GKV-Spitzenverbands reicht das nicht aus.",
+      "topic": "Sieben-Tage-Garantie",
       "tags": [
-        "Schokolade",
-        "verzichten",
-        "wann"
+        "Sieben-Tage-Garantie",
+        "Facharzttermin",
+        "Krankenkassen",
+        "unzureichend"
       ],
       "sources": [
         {
-          "src": "zeit",
-          "url": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao"
-        }
-      ]
-    },
-    {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/",
-      "headline": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
-      "takeaway": "Ein Update von Mistrals Agentensoftware Vibe hebt das Modell Mistral 5 Nano im Coding Agent Index von Artificial Analysis von 31 auf 42 Punkte. Der Artikel Mistrals aktuelle Modelle programmieren …",
-      "topic": "Harness-Update",
-      "tags": [
-        "Harness-Update",
-        "Mistrals",
-        "Modelle",
-        "programmieren"
-      ],
-      "sources": [
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/"
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
-      "headline": "Standort: Lage in der Industrie spitzt sich zu – Produktion geht zurück",
-      "takeaway": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Immer mehr Betriebe schließen und jetzt stellen sich große Fragen um den Produktionsstandort Deutschland.",
-      "topic": "Produktion",
+      "url": "https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html",
+      "headline": "Kampf um die Zukunft der EU: Superwahljahr 2027: Wohin steuert Europa?",
+      "takeaway": "Wahlen in Frankreich, Italien und Polen: Für Europa könnte 2027 zum Schicksalsjahr werden. Besonders viel steht für die von Russland angegriffene Ukraine auf dem Spiel.",
+      "topic": "Superwahljahr",
       "tags": [
-        "Produktion",
-        "Industrie",
-        "Standort",
-        "Lage"
+        "Superwahljahr",
+        "Zukunft",
+        "Europa",
+        "Kampf"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
-      "headline": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
-      "takeaway": "»Einmal verlorene Produktion kommt nicht mehr zurück«: Der BDI sieht die deutsche Industrie in einer Existenzkrise. Die Produktion ging das fünfte Mal in Folge zurück.",
-      "topic": "Industrieverband",
-      "tags": [
-        "Industrieverband",
-        "Abwanderung",
-        "Produktion",
-        "Industrie"
-      ],
-      "sources": [
-        {
-          "src": "zeit",
-          "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/lifestyle/leute/restaurants-warum-so-viele-sternerestaurants-ums-ueberleben-kaempfen-a-992abb6d-b727-44d8-938e-0b9104ed45af#ref=rss",
-      "headline": "Restaurants: Warum so viele Sternerestaurants ums Überleben kämpfen",
-      "takeaway": "Kulinarische Exzellenz garantiert keinen wirtschaftlichen Erfolg, etliche Sterneköche geben auf. Die Kosten steigen, kreative Konzepte sind rar: Die extravagante Szene mit Stars wie Alexander …",
-      "topic": "Sternerestaurants",
-      "tags": [
-        "Sternerestaurants",
-        "Restaurants",
-        "Überleben",
-        "kämpfen"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/lifestyle/leute/restaurants-warum-so-viele-sternerestaurants-ums-ueberleben-kaempfen-a-992abb6d-b727-44d8-938e-0b9104ed45af#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-      "headline": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
-      "takeaway": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
-      "topic": "Cyberversicherer",
-      "tags": [
-        "Cyberversicherer",
-        "Versicherung",
-        "Preise",
-        "kalkuliert"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html"
+          "url": "https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
-      "headline": "(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird",
-      "takeaway": "GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner ( Datenschutz  …",
-      "topic": "Fingerabdruck",
+      "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html",
+      "headline": "Widerstand in Wenzenbach: Wie sich ein Dorf gegen ein KI-Rechenzentrum wehrte",
+      "takeaway": "In Wenzenbach ist ein 300-Megawatt-Rechenzentrum vorerst gescheitert. Warum der Protest in Deutschland immer lauter wird und welche Rolle die Bürgerinitiative in Wenzenbach spielte. Ein Bericht von …",
+      "topic": "KI-Rechenzentrum",
       "tags": [
-        "Fingerabdruck",
-        "Datenschutz",
-        "Grafikkarte",
-        "WebGPU"
+        "KI-Rechenzentrum",
+        "Widerstand",
+        "Wenzenbach",
+        "Dorf"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html"
+          "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/erfolg/management/erholung-zwischen-den-jahren-so-schalten-sie-wirklich-ab/100278406.html",
-      "headline": "Freie Tage: So gelingt Erholung zwischen den Jahren",
-      "takeaway": "Freie Tage ohne Leistungsdruck: Wie Sie zwischen den Jahren den Kopf freibekommen, die Produktivitätsfalle vermeiden und Gelassenheit in den Alltag retten.",
-      "topic": "Erholung",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html",
+      "headline": "Preiskampf ruiniert Exportboom: Gewinne chinesischer Autobauer brechen um 30 Prozent ein",
+      "takeaway": "China exportiert so viele Autos wie nie zuvor. In den Büchern der Autobauer spiegelt sich der Boom jedoch nicht wider. Auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Eine …",
+      "topic": "Preiskampf",
       "tags": [
-        "Erholung",
-        "Freie",
-        "Tage",
-        "zwischen"
+        "Preiskampf",
+        "Exportboom",
+        "Autobauer",
+        "Gewinne"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/erfolg/management/erholung-zwischen-den-jahren-so-schalten-sie-wirklich-ab/100278406.html"
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html"
         }
       ]
     },
     {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/",
-      "headline": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
-      "takeaway": "Forscher Fang Wu berichtet, Claude Opus 5.6 habe wegen Sicherheitsbestimmungen stillschweigend Proteinsequenzen aus Trainingsdaten entfernt. Anthropic-Forscher Sholto Douglas stimmt zu: Das Modell …",
-      "topic": "Forschungsdaten",
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-berliner-koalitionsgespraeche-gehen-in-die-schlussphase/100280393.html",
+      "headline": "Regierungsbildung: Berliner Koalitionsgespräche gehen in die Schlussphase",
+      "takeaway": "Linke, Grüne und SPD in Berlin haben nur noch wenige Tage, um sich auf den angekündigten Koalitionsvertrag zu einigen. Ob Rot-Grün-Rot tatsächlich regieren kann, steht noch auf einem anderen Blatt.",
+      "topic": "Koalitionsgespräche",
       "tags": [
-        "Forschungsdaten",
-        "Regel-Eifer",
-        "Opus",
-        "stillschweigend"
+        "Koalitionsgespräche",
+        "Regierungsbildung",
+        "Schlussphase",
+        "Berliner"
       ],
       "sources": [
         {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-berliner-koalitionsgespraeche-gehen-in-die-schlussphase/100280393.html"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "headline": "Western public opinion towards AI defined by distrust, survey finds",
-      "takeaway": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply …",
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "headline": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "takeaway": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
       "topic": "Western",
       "tags": [
         "Western",
-        "distrust",
-        "opinion",
-        "towards"
+        "China",
+        "automakers",
+        "lookalike"
       ],
       "sources": [
         {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "headline": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "takeaway": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI …",
-      "topic": "threats",
-      "tags": [
-        "threats",
-        "economy",
-        "global",
-        "crash"
-      ],
-      "sources": [
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/home-assistant-installieren-raspberry-pi-nas-pc-1763505/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Home Assistant installieren: So klappt der Einstieg auf Raspberry Pi, NAS und PC",
-      "takeaway": "Home Assistant ist ein vielseitiger Grundstein für dein Smarthome. Allerdings kann die Installation gerade Laien vor schier unüberwindbare Hindernisse stellen. weiterlesen auf t3n.de",
-      "topic": "Assistant",
+      "url": "https://t3n.de/news/kleinanzeigen-betrug-warnsignale-erkennen-1724757/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Betrug auf Kleinanzeigen: An diesen 4 Warnsignalen erkennst du Kriminelle sofort",
+      "takeaway": "Kleinanzeigen.de ist als reichweitenstarke Plattform ein vermeintlich unkomplizierter Weg für privaten Handel – aber diese Beliebtheit bringt auch Gefahren mit sich. Ein unbedachter Klick oder ein zu …",
+      "topic": "Kleinanzeigen",
       "tags": [
-        "Assistant",
-        "Raspberry",
-        "Einstieg",
-        "Home"
+        "Kleinanzeigen",
+        "Warnsignalen",
+        "Kriminelle",
+        "Betrug"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/home-assistant-installieren-raspberry-pi-nas-pc-1763505/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://t3n.de/news/kleinanzeigen-betrug-warnsignale-erkennen-1724757/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Das-hat-Deutschland-aus-dem-Riester-Debakel-gelernt-id31627218.html",
+      "headline": "Mehr Chancen, weniger Kosten: Das hat Deutschland aus dem Riester-Debakel gelernt",
+      "takeaway": "Die Riester-Rente war für die meisten Sparer ein teurer Flop. Das neue Altersvorsorgedepot soll nun die Lehren aus ihrem Scheitern ziehen. Ein wichtiger Baustein dafür fehlt allerdings bisher.",
+      "topic": "Riester-Debakel",
+      "tags": [
+        "Riester-Debakel",
+        "Deutschland",
+        "Chancen",
+        "Kosten"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Das-hat-Deutschland-aus-dem-Riester-Debakel-gelernt-id31627218.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/2026/56/kirche-schweiz-mitgliedschaft-gottesdienst-immobilien-anlage",
+      "headline": "Kirche in der Schweiz: Mehr Haus, weniger Gott",
+      "takeaway": "Die Einnahmen der Kirchen sinken, das Geld für den Erhalt der schlecht besuchten Gotteshäuser ist knapp. Und jetzt? Die Schweizer entdecken Kirchen als Immobilienanlage.",
+      "topic": "Schweiz",
+      "tags": [
+        "Schweiz",
+        "Kirche",
+        "Haus",
+        "Gott"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/2026/56/kirche-schweiz-mitgliedschaft-gottesdienst-immobilien-anlage"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "takeaway": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto …",
+      "topic": "Korean",
+      "tags": [
+        "Korean",
+        "North",
+        "engineering",
+        "reportedly"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "headline": "It’s a tough time for influencers",
+      "takeaway": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "topic": "influencers",
+      "tags": [
+        "influencers",
+        "tough",
+        "time"
+      ],
+      "sources": [
+        {
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/lokale-ki-chatgpt-abo-1780025/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "KI auf dem eigenen Rechner wird immer besser – und fällt trotzdem weiter zurück",
+      "takeaway": "Wer ChatGPT Plus abonniert, zahlt dafür im Jahr rund 276 EUR. Dabei lassen sich leistungsfähige Sprachmodelle inzwischen kostenlos auf dem eigenen Laptop betrei weiterlesen auf t3n.de",
+      "topic": "Rechner",
+      "tags": [
+        "Rechner",
+        "trotzdem",
+        "eigenen",
+        "besser"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/lokale-ki-chatgpt-abo-1780025/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "ki",
+      "src": "thedecoder",
+      "url": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/",
+      "headline": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
+      "takeaway": "Anthropics noch unveröffentlichtes Model 7 löst schwierige Matheaufgaben und schreibt Angriffscode unter 320 Zeichen und zwar ohne ausgeschriebene Gedankenkette. Weil es komplexe Aufgaben verdeckt …",
+      "topic": "Verborgenen",
+      "tags": [
+        "Verborgenen",
+        "Anthropics",
+        "KI-Gehirn",
+        "Einblick"
+      ],
+      "sources": [
+        {
+          "src": "thedecoder",
+          "url": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/"
         }
       ]
     }
