@@ -1,74 +1,26 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T17:16:07.636462+01:00",
-  "updatedAtLabel": "28.12.2026, 17:16 Uhr",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T09:05:26.923499+01:00",
+  "updatedAtLabel": "29.12.2026, 09:05 Uhr",
   "ai": false,
   "topStories": [
     {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html",
-      "headline": "Zu magere Gehaltszuwächse?: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
-      "takeaway": "20.000 Angestellte der größten deutschen Fluggesellschaft sollen mehr Geld bekommen und entlastet werden. Das empfindet zwei Drittel von ihnen als zu wenig. Sie lehnen die Einigung ab. Jetzt geht der …",
-      "topic": "Lufthansa-Kabinenpersonal",
+      "cat": "technologie",
+      "src": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "headline": "Megaspeed now faces criminal charges in Singapore",
+      "takeaway": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. …",
+      "topic": "Megaspeed",
       "tags": [
-        "Lufthansa-Kabinenpersonal",
-        "Gehaltszuwächse",
-        "Tarifpaket",
-        "scheitern"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/dienstleister/lufthansa-kabinenpersonal-laesst-tarifkompromiss-scheitern/100280637.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "headline": "Trump says he will let export control bill become law without his signature",
-      "takeaway": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "topic": "Trump",
-      "tags": [
-        "Trump",
-        "signature",
-        "control",
-        "without"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        },
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "takeaway": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "topic": "Singapore",
-      "tags": [
-        "Singapore",
         "Megaspeed",
-        "Nvidia",
-        "becomes"
+        "Singapore",
+        "criminal",
+        "charges"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          "src": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
         },
         {
           "src": "guardian",
@@ -77,269 +29,294 @@
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss",
-      "headline": "Lufthansa: Flugbegleiter lehnen vereinbartes Tarifpaket ab",
-      "takeaway": "Nur gut ein Drittel der Ufo-Mitglieder stimmt für das mit der Lufthansa vereinbarte Tarifpaket. Jetzt lotet die Kabinengewerkschaft weitere Möglichkeiten aus.",
-      "topic": "Flugbegleiter",
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html",
+      "headline": "Cloudsouveränität und Migration: Rack & Stack 2027 zeigt praxisnahe Wege aus Cloudabhängigkeiten",
+      "takeaway": "Auf der Golem-Konferenz könnt ihr erfahren, wie Netzwerke, Identitäten und offene Standards einen kontrollierbaren Cloudbetrieb ermöglichen. ( Souveränität , Datenschutz )",
+      "topic": "Cloudabhängigkeiten",
       "tags": [
-        "Flugbegleiter",
-        "Tarifpaket",
-        "Lufthansa",
-        "vereinbartes"
+        "Cloudabhängigkeiten",
+        "Cloudsouveränität",
+        "Migration",
+        "Stack"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/lufthansa-flugbegleiter-lehnen-vereinbarten-tarifvertrag-ab-a-8485e3e7-7de7-442a-89b3-ea6019b588e9#ref=rss"
+          "src": "golem",
+          "url": "https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss",
-      "headline": "Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?",
-      "takeaway": "Immer wieder warnt er vor den Gefahren künstlicher Intelligenz. Nun schildert die »New York Times«, wie OpenAI-Chef Sam Altman sein Anwesen in Kalifornien offenbar zu einer Prepper-Burg macht.",
-      "topic": "Doomsday-Festung",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html",
+      "headline": "Konflikt in der Karibik: Trumps riskantes Spiel um Kuba",
+      "takeaway": "Trump versprach im Wahlkampf, keine Kriege mehr zu beginnen - und ordnet nun erneut Luftangriffe an. Der Militärschlag auf Kuba bringt ihm viel Kritik ein. Ein Gefolgsmann schweigt jedoch auffällig.",
+      "topic": "Konflikt",
       "tags": [
-        "Doomsday-Festung",
-        "OpenAI-Chef",
-        "Kalifornien",
-        "Altman"
+        "Konflikt",
+        "Karibik",
+        "Trumps",
+        "Spiel"
       ],
       "sources": [
         {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/tech/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-09f8e6c2-9e50-4c3e-a33e-92bc27711cca#ref=rss"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "takeaway": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "topic": "Trump",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-dieser-gehaltsrechner-zeigt-wie-sie-im-vergleich-abschneiden/100272003.html",
+      "headline": "Gehaltsvergleich: Verdienen Sie genug? Berechnen Sie es!",
+      "takeaway": "Ab einem Gehalt von etwa 70.000 Euro zählt man in Deutschland zu den bestverdienenden 30 Prozent. Finden Sie mit unserem Rechner heraus, wie Sie im Vergleich zu anderen Gutverdienern dastehen.",
+      "topic": "Gehaltsvergleich",
       "tags": [
-        "Trump",
-        "exports",
-        "limits",
-        "tight"
+        "Gehaltsvergleich",
+        "Verdienen",
+        "Berechnen",
+        "genug"
       ],
       "sources": [
         {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-dieser-gehaltsrechner-zeigt-wie-sie-im-vergleich-abschneiden/100272003.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "takeaway": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "topic": "Vodafone",
+      "src": "golem",
+      "url": "https://www.golem.de/news/us-angriff-auf-kuba-trumps-kubanische-drohnen-sind-teilweise-spielzeug-2612-216786.html",
+      "headline": "US-Angriff auf Kuba: Trumps kubanische Drohnen sind teilweise Spielzeug",
+      "takeaway": "Die US-Regierung will mit Bildern kubanischer Waffen den Angriff auf das Land rechtfertigen. Die Fotos zeigen praktisch nur teure Spielzeuge. Ein Bericht von Andreas Donath ( Drohne , Politik )",
+      "topic": "US-Angriff",
       "tags": [
-        "Vodafone",
-        "cyberattack",
-        "information",
-        "customers"
+        "US-Angriff",
+        "Spielzeug",
+        "Drohnen",
+        "Trumps"
       ],
       "sources": [
         {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "headline": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "takeaway": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer …",
-      "topic": "Springer",
-      "tags": [
-        "Springer",
-        "Nature",
-        "cyberattack",
-        "websites"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+          "src": "golem",
+          "url": "https://www.golem.de/news/us-angriff-auf-kuba-trumps-kubanische-drohnen-sind-teilweise-spielzeug-2612-216786.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "wiwo",
-      "url": "https://www.wiwo.de/technologie/forschung/stabiler-und-mobiler-ruecken-staerken-schmerzen-vermeiden-3-uebungen-fuer-zu-hause/100280611.html",
-      "headline": "Fitness: Rücken stärken, Schmerzen vermeiden – drei Übungen fürs Homeoffice",
-      "takeaway": "Rückenschmerzen können den Alltag stark einschränken. Ein Orthopäde erklärt, welche einfachen Bewegungen Schmerzen lindern und Rückenproblemen vorbeugen können.",
-      "topic": "Homeoffice",
+      "url": "https://www.wiwo.de/finanzen/boerse/turnaround-aktien-diese-11-dax-konzerne-haben-aufholpotenzial/100272326.html",
+      "headline": "Dax-Aktien im Check III: Elf spekulative Wende-Aktien für das Depot",
+      "takeaway": "Ein Viertel aller Dax-Werte steckt jetzt oder perspektivisch in Turnarounds. Klappen diese, sind nachhaltige und hohe Kursgewinne möglich.",
+      "topic": "Wende-Aktien",
       "tags": [
-        "Homeoffice",
-        "Schmerzen",
-        "Fitness",
-        "Übungen"
+        "Wende-Aktien",
+        "Dax-Aktien",
+        "Check",
+        "Depot"
       ],
       "sources": [
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/technologie/forschung/stabiler-und-mobiler-ruecken-staerken-schmerzen-vermeiden-3-uebungen-fuer-zu-hause/100280611.html"
+          "url": "https://www.wiwo.de/finanzen/boerse/turnaround-aktien-diese-11-dax-konzerne-haben-aufholpotenzial/100272326.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "wiwo",
+      "url": "https://www.wiwo.de/unternehmen/energie/rwe-uniper-co.-energiekonzerne-kaempfen-um-neue-gaskraftwerke/100272187.html",
+      "headline": "Energie: Der Erfolg von Leag verändert die Ausschreibung von Kraftwerken",
+      "takeaway": "Kurz vor Silvester endet die zweite Auktion für zusätzliche Gaskraftwerke. Können kühne Bieter wieder mit alten Anlagen triumphieren?",
+      "topic": "Ausschreibung",
+      "tags": [
+        "Ausschreibung",
+        "Kraftwerken",
+        "Energie",
+        "Erfolg"
+      ],
+      "sources": [
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/energie/rwe-uniper-co.-energiekonzerne-kaempfen-um-neue-gaskraftwerke/100272187.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/boerse-apple-ist-wertvollster-konzern-der-welt-sap-rutscht-ab-a-912b85e7-7bf4-46af-91ba-442bb774f2b0#ref=rss",
+      "headline": "Börse: Apple ist wertvollster Konzern der Welt, SAP rutscht ab",
+      "takeaway": "Neun der zehn wertvollsten Unternehmen der Welt haben ihren Sitz in den USA und auch auf den hinteren Plätzen dominieren die US-Konzerne. Deutsche Firmen wie SAP verlieren im internationalen …",
+      "topic": "Konzern",
+      "tags": [
+        "Konzern",
+        "Börse",
+        "Apple",
+        "Welt"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/boerse-apple-ist-wertvollster-konzern-der-welt-sap-rutscht-ab-a-912b85e7-7bf4-46af-91ba-442bb774f2b0#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss",
+      "headline": "Wohnungen und Häuser sind überwiegend günstiger",
+      "takeaway": "Höhere Zinsen machen die Finanzierung von Eigentumswohnungen teurer. In den Metropolen und im Osten sind sie trotzdem erschwinglicher als vor einem Jahr.",
+      "topic": "Wohnungen",
+      "tags": [
+        "Wohnungen",
+        "Häuser",
+        "überwiegend",
+        "günstiger"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss",
+      "headline": "Reform des Gesundheitswesens: Ärztechef warnt vor Terminknappheiten",
+      "takeaway": "Ab Januar greift die Reform, die ausufernde Kosten im Gesundheitswesen begrenzen soll. Patienten dürften sie bei der Terminsuche zu spüren bekommen. KBV-Chef Gassen sieht das aber nicht als Drohung.",
+      "topic": "Gesundheitswesens",
+      "tags": [
+        "Gesundheitswesens",
+        "Terminknappheiten",
+        "Ärztechef",
+        "Reform"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "headline": "Man who sofa surfed for two years calls for housing action",
+      "takeaway": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+      "topic": "Man",
+      "tags": [
+        "Man",
+        "housing",
+        "surfed",
+        "action"
+      ],
+      "sources": [
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/jamming-mit-95-zeilen-python-code-auf-gps-satellitenjagd-2612-216780.html",
-      "headline": "Jamming: Mit 95 Zeilen Python-Code auf GPS-Satellitenjagd",
-      "takeaway": "Mit Hardware für weniger als 50 US-Dollar lassen sich extrem schwache Satellitensignale aufspüren und Angriffe auf das Navigationssystem erkennen. ( GPS , Python )",
-      "topic": "GPS-Satellitenjagd",
+      "src": "t3n",
+      "url": "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Standortwahl für Tech-Unternehmen: Diese 5 Kriterien helfen bei der Entscheidung",
+      "takeaway": "Steht die Wahl für einen neuen Standort des Unternehmens an, spielen verschiedene Faktoren mit ein. Unsere Gastautorin liefert fünf Kriterien für Gründer:innen und Tech-Verantwortliche, Standorte für …",
+      "topic": "Tech-Unternehmen",
       "tags": [
-        "GPS-Satellitenjagd",
-        "Python-Code",
-        "Jamming",
-        "Zeilen"
+        "Tech-Unternehmen",
+        "Standortwahl",
+        "Entscheidung",
+        "Kriterien"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/jamming-mit-95-zeilen-python-code-auf-gps-satellitenjagd-2612-216780.html"
+          "src": "t3n",
+          "url": "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "t3n",
+      "url": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Diktieren statt tippen: Diese kostenlosen KI-Tools machen es möglich",
+      "takeaway": "Dank moderner KI-Modelle hat die Spracherkennung in den letzten Jahren massive Fortschritte gemacht. Wir stellen euch drei Open-Source-Tools vor, mit denen ihr weiterlesen auf t3n.de",
+      "topic": "Diktieren",
+      "tags": [
+        "Diktieren",
+        "KI-Tools",
+        "kostenlosen",
+        "möglich"
+      ],
+      "sources": [
+        {
+          "src": "t3n",
+          "url": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "takeaway": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees …",
-      "topic": "Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "takeaway": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "topic": "security",
       "tags": [
-        "Battlefield",
-        "Disrupt",
-        "Startup",
-        "entertainment"
+        "security",
+        "workers",
+        "could",
+        "holes"
       ],
       "sources": [
         {
           "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "headline": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "takeaway": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "cat": "technologie",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "headline": "Trump's attempts to prop up coal aren't working",
+      "takeaway": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
       "topic": "Trump",
       "tags": [
         "Trump",
-        "Cuba",
-        "homeland",
-        "attacks"
+        "attempts",
+        "working",
+        "prop"
       ],
       "sources": [
         {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/geothermie-im-pazifik-tonga-will-einen-vulkan-unter-dem-meer-anzapfen-2612-216760.html",
-      "headline": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen",
-      "takeaway": "Mit einem Geothermie-Kraftwerk will der pazifische Inselstaat auf dem Meeresboden autarker werden. Ein Test an anderer Stelle scheiterte nach wenigen Sekunden. ( Geothermie , Vulkan )",
-      "topic": "Geothermie",
-      "tags": [
-        "Geothermie",
-        "Pazifik",
-        "Vulkan",
-        "Tonga"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/geothermie-im-pazifik-tonga-will-einen-vulkan-unter-dem-meer-anzapfen-2612-216760.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "takeaway": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control …",
-      "topic": "Amazon",
-      "tags": [
-        "Amazon",
-        "Echo",
-        "Show",
-        "computer"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
-        }
-      ]
-    },
-    {
-      "cat": "ki",
-      "src": "thedecoder",
-      "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/",
-      "headline": "Anthropic gerät wegen versteckter Datensammlung in Claude-Apps in die Kritik",
-      "takeaway": "Anthropic hat einen Test zur Geräteüberprüfung in Claude Desktop abgeschaltet. Zuvor hatte ein Nutzer das Prüfmodul \"Umber Finch\" beschrieben, das in Tests 153 Systemabfragen ausführte sowie …",
-      "topic": "Datensammlung",
-      "tags": [
-        "Datensammlung",
-        "Claude-Apps",
-        "Anthropic",
-        "Kritik"
-      ],
-      "sources": [
-        {
-          "src": "thedecoder",
-          "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Mehr Produktion, weniger Jobs / Trump droht, Kuba trotzt",
-    "dateLabel": "Folge vom 28.12. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2273-neue-episode-28-12",
+    "title": "Droht Kuba der nächste Angriff? / Kuba: Ein Freibrief für Moskau und Peking?",
+    "dateLabel": "Folge vom 29.12. · 9 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2274-droht-kuba-der-nachste-angriff-kuba-ein-freibrief-fur-moskau-und-peking",
     "takeaways": [
-      "Der Maschinen- und Anlagenbau und die Elektroindustrie spüren Rückenwind – genauso wie der Luft- und Raumfahrzeugbau und der Groß- und Außenhandel.",
-      "Bei den Arbeitsplätzen sieht es Schlechter aus Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen z"
+      "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen.",
+      "Schon jetzt zeigen sich die geopolitischen Folgen.",
+      "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
 }
