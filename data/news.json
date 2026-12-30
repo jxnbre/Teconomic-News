@@ -1,321 +1,337 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T09:05:26.923499+01:00",
-  "updatedAtLabel": "29.12.2026, 09:05 Uhr",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T12:45:57.967126+01:00",
+  "updatedAtLabel": "30.12.2026, 12:45 Uhr",
   "ai": false,
   "topStories": [
     {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "headline": "Megaspeed now faces criminal charges in Singapore",
-      "takeaway": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. …",
-      "topic": "Megaspeed",
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-stellantis-verkauft-anteil-an-us-batterie-joint-venture/100281084.html",
+      "headline": "Autobauer: Stellantis verkauft Anteil an US-Batterie Joint-Venture",
+      "takeaway": "Stellantis trennt sich von seinem Anteil an StarPlus Energy. Das Geld soll den Umbau finanzieren, mit dem der Konzern unter anderem seine teure Elektrifizierungsstrategie zurückfährt.",
+      "topic": "Joint-Venture",
       "tags": [
-        "Megaspeed",
-        "Singapore",
-        "criminal",
-        "charges"
+        "Joint-Venture",
+        "US-Batterie",
+        "Stellantis",
+        "Autobauer"
       ],
       "sources": [
         {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-stellantis-verkauft-anteil-an-us-batterie-joint-venture/100281084.html"
+        },
+        {
+          "src": "wiwo",
+          "url": "https://www.wiwo.de/unternehmen/auto/stellantis-stellantis-verkauft-anteil-an-us-batterie-joint-venture-fuer-812-millionen-dollar/100281083.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/spacex-lunarlink-satelliten-internet-mond-gxe",
+      "headline": "Lunarlink: SpaceX plant Satelliteninternet für den Mond",
+      "takeaway": "Der US-Konzern SpaceX will Satelliten ins All schicken, um den Mond mit Internet zu versorgen. Das Netzwerk namens Lunarlink soll ähnlich wie Starlink funktionieren.",
+      "topic": "Satelliteninternet",
+      "tags": [
+        "Satelliteninternet",
+        "Lunarlink",
+        "SpaceX",
+        "Mond"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/spacex-lunarlink-satelliten-internet-mond-gxe"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/tech/elon-musk-spacex-plant-satelliten-internet-fuer-mond-a-ea64f642-01f3-4d2f-be69-3c9e07955e01#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
+      "headline": "Benzin und Diesel: Verband erwartet Preissprung zum Jahreswechsel",
+      "takeaway": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte spätestens bis zum Mittag des 31. Dezember noch einmal volltanken, rät der Tankstellen-Interessenverband.",
+      "topic": "Jahreswechsel",
+      "tags": [
+        "Jahreswechsel",
+        "Preissprung",
+        "Verband",
+        "Benzin"
+      ],
+      "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/deutschland/benzin-und-diesel-verband-erwartet-preissprung-zum-jahreswechsel-a-4ddb9be6-eccc-4526-a560-ec9c47b1fa0d#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+      "headline": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+      "takeaway": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält …",
+      "topic": "Wirtschaftsweiser",
+      "tags": [
+        "Wirtschaftsweiser",
+        "Steuern",
+        "Truger",
+        "erwartet"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
+        },
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "takeaway": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "topic": "Google",
+      "tags": [
+        "Google",
+        "Gemini",
+        "attacker",
+        "models"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
         },
         {
           "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/Tankstellenverband-erwartet-drastischen-Preissprung-fuer-Autofahrer-id31689456.html",
+      "headline": "Sprit wird deutlich teurer: Tankstellenverband erwartet drastischen Preissprung für Autofahrer",
+      "takeaway": "Zum Ende des Jahres läuft der Tankrabatt aus. Danach dürften die Preise für den Sprit an der Zapfsäule deutlich nach oben springen. Der Chef des Tankstellen-Interessenverbands hat einen Tipp für …",
+      "topic": "Tankstellenverband",
+      "tags": [
+        "Tankstellenverband",
+        "Preissprung",
+        "Autofahrer",
+        "Sprit"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/Tankstellenverband-erwartet-drastischen-Preissprung-fuer-Autofahrer-id31689456.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html",
-      "headline": "Cloudsouveränität und Migration: Rack & Stack 2027 zeigt praxisnahe Wege aus Cloudabhängigkeiten",
-      "takeaway": "Auf der Golem-Konferenz könnt ihr erfahren, wie Netzwerke, Identitäten und offene Standards einen kontrollierbaren Cloudbetrieb ermöglichen. ( Souveränität , Datenschutz )",
-      "topic": "Cloudabhängigkeiten",
+      "src": "wired",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "headline": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "takeaway": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "topic": "Promised",
       "tags": [
-        "Cloudabhängigkeiten",
-        "Cloudsouveränität",
-        "Migration",
-        "Stack"
+        "Promised",
+        "Release",
+        "Results",
+        "Pretty"
       ],
       "sources": [
         {
-          "src": "golem",
-          "url": "https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html"
+          "src": "wired",
+          "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "headline": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "takeaway": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "topic": "Cordless",
+      "tags": [
+        "Cordless",
+        "Handheld",
+        "Vacuum",
+        "Robot"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/best-pet-hair-vacuums/"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html",
-      "headline": "Konflikt in der Karibik: Trumps riskantes Spiel um Kuba",
-      "takeaway": "Trump versprach im Wahlkampf, keine Kriege mehr zu beginnen - und ordnet nun erneut Luftangriffe an. Der Militärschlag auf Kuba bringt ihm viel Kritik ein. Ein Gefolgsmann schweigt jedoch auffällig.",
-      "topic": "Konflikt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/autofahren-teurerer-sprit-autofahrern-droht-preissprung-ab-neujahr/100281037.html",
+      "headline": "Autofahren: Teurerer Sprit: Autofahrern droht Preissprung ab Neujahr",
+      "takeaway": "Der Tankrabatt läuft zum Jahresende aus, und schon jetzt steigen die Spritpreise etwas. Wie stark Benzin und Diesel ab Neujahr teurer werden könnten – und was der neue Spritpreisdeckel leisten kann.",
+      "topic": "Autofahrern",
       "tags": [
-        "Konflikt",
-        "Karibik",
-        "Trumps",
-        "Spiel"
+        "Autofahrern",
+        "Preissprung",
+        "Autofahren",
+        "Teurerer"
       ],
       "sources": [
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-dieser-gehaltsrechner-zeigt-wie-sie-im-vergleich-abschneiden/100272003.html",
-      "headline": "Gehaltsvergleich: Verdienen Sie genug? Berechnen Sie es!",
-      "takeaway": "Ab einem Gehalt von etwa 70.000 Euro zählt man in Deutschland zu den bestverdienenden 30 Prozent. Finden Sie mit unserem Rechner heraus, wie Sie im Vergleich zu anderen Gutverdienern dastehen.",
-      "topic": "Gehaltsvergleich",
-      "tags": [
-        "Gehaltsvergleich",
-        "Verdienen",
-        "Berechnen",
-        "genug"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-dieser-gehaltsrechner-zeigt-wie-sie-im-vergleich-abschneiden/100272003.html"
+          "url": "https://www.handelsblatt.com/politik/deutschland/autofahren-teurerer-sprit-autofahrern-droht-preissprung-ab-neujahr/100281037.html"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/us-angriff-auf-kuba-trumps-kubanische-drohnen-sind-teilweise-spielzeug-2612-216786.html",
-      "headline": "US-Angriff auf Kuba: Trumps kubanische Drohnen sind teilweise Spielzeug",
-      "takeaway": "Die US-Regierung will mit Bildern kubanischer Waffen den Angriff auf das Land rechtfertigen. Die Fotos zeigen praktisch nur teure Spielzeuge. Ein Bericht von Andreas Donath ( Drohne , Politik )",
-      "topic": "US-Angriff",
+      "url": "https://www.golem.de/news/hydrogel-ei-uebersteht-aufprall-aus-13-metern-2612-216833.html",
+      "headline": "Hydrogel: Ei übersteht Aufprall aus 13 Metern",
+      "takeaway": "Nach dem Aufschlag auf Pflastersteinen blieb ein in das neuartige Hydrogel eingebettetes Ei intakt, bei fünf von sechs Versuchen. ( Wissenschaft , Wissen )",
+      "topic": "Hydrogel",
       "tags": [
-        "US-Angriff",
-        "Spielzeug",
-        "Drohnen",
-        "Trumps"
+        "Hydrogel",
+        "Aufprall",
+        "Metern",
+        "übersteht"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/us-angriff-auf-kuba-trumps-kubanische-drohnen-sind-teilweise-spielzeug-2612-216786.html"
+          "url": "https://www.golem.de/news/hydrogel-ei-uebersteht-aufprall-aus-13-metern-2612-216833.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/finanzen/boerse/turnaround-aktien-diese-11-dax-konzerne-haben-aufholpotenzial/100272326.html",
-      "headline": "Dax-Aktien im Check III: Elf spekulative Wende-Aktien für das Depot",
-      "takeaway": "Ein Viertel aller Dax-Werte steckt jetzt oder perspektivisch in Turnarounds. Klappen diese, sind nachhaltige und hohe Kursgewinne möglich.",
-      "topic": "Wende-Aktien",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+      "headline": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+      "takeaway": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von …",
+      "topic": "Verlierer",
       "tags": [
-        "Wende-Aktien",
-        "Dax-Aktien",
-        "Check",
-        "Depot"
+        "Verlierer",
+        "Gewinner",
+        "Jahres",
+        "DAX"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/finanzen/boerse/turnaround-aktien-diese-11-dax-konzerne-haben-aufholpotenzial/100272326.html"
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/unternehmen/energie/rwe-uniper-co.-energiekonzerne-kaempfen-um-neue-gaskraftwerke/100272187.html",
-      "headline": "Energie: Der Erfolg von Leag verändert die Ausschreibung von Kraftwerken",
-      "takeaway": "Kurz vor Silvester endet die zweite Auktion für zusätzliche Gaskraftwerke. Können kühne Bieter wieder mit alten Anlagen triumphieren?",
-      "topic": "Ausschreibung",
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/digitale-brieftasche-warum-ich-die-eudi-wallet-d-you-nicht-nutzen-werde-2612-216831.html",
+      "headline": "Digitale Brieftasche: Warum ich die EUDI-Wallet D-You nicht nutzen werde",
+      "takeaway": "Trotz eingeschränkter Funktionen und Sicherheitsdefiziten geht die digitale Brieftasche D-You an den Start. Doch die Nutzung ist mir noch zu riskant. Ein IMHO von Friedhelm Greis ( EUDI-Wallet  …",
+      "topic": "Brieftasche",
       "tags": [
-        "Ausschreibung",
-        "Kraftwerken",
-        "Energie",
-        "Erfolg"
+        "Brieftasche",
+        "EUDI-Wallet",
+        "Digitale",
+        "D-You"
       ],
       "sources": [
         {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/energie/rwe-uniper-co.-energiekonzerne-kaempfen-um-neue-gaskraftwerke/100272187.html"
+          "src": "golem",
+          "url": "https://www.golem.de/news/digitale-brieftasche-warum-ich-die-eudi-wallet-d-you-nicht-nutzen-werde-2612-216831.html"
         }
       ]
     },
     {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/boerse-apple-ist-wertvollster-konzern-der-welt-sap-rutscht-ab-a-912b85e7-7bf4-46af-91ba-442bb774f2b0#ref=rss",
-      "headline": "Börse: Apple ist wertvollster Konzern der Welt, SAP rutscht ab",
-      "takeaway": "Neun der zehn wertvollsten Unternehmen der Welt haben ihren Sitz in den USA und auch auf den hinteren Plätzen dominieren die US-Konzerne. Deutsche Firmen wie SAP verlieren im internationalen …",
-      "topic": "Konzern",
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "takeaway": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera …",
+      "topic": "Google",
       "tags": [
-        "Konzern",
-        "Börse",
-        "Apple",
-        "Welt"
+        "Google",
+        "Pixel",
+        "another",
+        "feature"
       ],
       "sources": [
         {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/boerse-apple-ist-wertvollster-konzern-der-welt-sap-rutscht-ab-a-912b85e7-7bf4-46af-91ba-442bb774f2b0#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss",
-      "headline": "Wohnungen und Häuser sind überwiegend günstiger",
-      "takeaway": "Höhere Zinsen machen die Finanzierung von Eigentumswohnungen teurer. In den Metropolen und im Osten sind sie trotzdem erschwinglicher als vor einem Jahr.",
-      "topic": "Wohnungen",
-      "tags": [
-        "Wohnungen",
-        "Häuser",
-        "überwiegend",
-        "günstiger"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss",
-      "headline": "Reform des Gesundheitswesens: Ärztechef warnt vor Terminknappheiten",
-      "takeaway": "Ab Januar greift die Reform, die ausufernde Kosten im Gesundheitswesen begrenzen soll. Patienten dürften sie bei der Terminsuche zu spüren bekommen. KBV-Chef Gassen sieht das aber nicht als Drohung.",
-      "topic": "Gesundheitswesens",
-      "tags": [
-        "Gesundheitswesens",
-        "Terminknappheiten",
-        "Ärztechef",
-        "Reform"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
-      "headline": "Man who sofa surfed for two years calls for housing action",
-      "takeaway": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
-      "topic": "Man",
-      "tags": [
-        "Man",
-        "housing",
-        "surfed",
-        "action"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Standortwahl für Tech-Unternehmen: Diese 5 Kriterien helfen bei der Entscheidung",
-      "takeaway": "Steht die Wahl für einen neuen Standort des Unternehmens an, spielen verschiedene Faktoren mit ein. Unsere Gastautorin liefert fünf Kriterien für Gründer:innen und Tech-Verantwortliche, Standorte für …",
-      "topic": "Tech-Unternehmen",
+      "url": "https://t3n.de/news/jobsuche-bewerbungen-gratis-app-1780216/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Gratis-App für Jobsuchende: Bewerbungen, Termine und Absagen in einem Tool",
+      "takeaway": "Verschickte Bewerbungen, Termine für Vorstellungsgespräche, Absagen: Über all das behaltet ihr mit dem kostenlosen Programm Two Weeks den Überblick. Wir haben das Programm für euch angeschaut. …",
+      "topic": "Jobsuchende",
       "tags": [
-        "Tech-Unternehmen",
-        "Standortwahl",
-        "Entscheidung",
-        "Kriterien"
+        "Jobsuchende",
+        "Bewerbungen",
+        "Gratis-App",
+        "Termine"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://t3n.de/news/jobsuche-bewerbungen-gratis-app-1780216/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Diktieren statt tippen: Diese kostenlosen KI-Tools machen es möglich",
-      "takeaway": "Dank moderner KI-Modelle hat die Spracherkennung in den letzten Jahren massive Fortschritte gemacht. Wir stellen euch drei Open-Source-Tools vor, mit denen ihr weiterlesen auf t3n.de",
-      "topic": "Diktieren",
+      "url": "https://t3n.de/news/finanzfallen-alltag-harmlose-gewohnheiten-kosten-1740900/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Finanzfallen im Alltag: Diese harmlosen Gewohnheiten kosten dich langfristig viel Geld",
+      "takeaway": "Wenn der Lebensstandard mit dem Einkommen wächst, Konsum in Monatsraten bezahlt wird und Geld einfach auf dem Konto liegen bleibt, summiert sich das schnell. Warum gerade diese harmlos wirkenden …",
+      "topic": "Finanzfallen",
       "tags": [
-        "Diktieren",
-        "KI-Tools",
-        "kostenlosen",
-        "möglich"
+        "Finanzfallen",
+        "Gewohnheiten",
+        "Alltag",
+        "Geld"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "takeaway": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "topic": "security",
-      "tags": [
-        "security",
-        "workers",
-        "could",
-        "holes"
-      ],
-      "sources": [
-        {
-          "src": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "headline": "Trump's attempts to prop up coal aren't working",
-      "takeaway": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "topic": "Trump",
-      "tags": [
-        "Trump",
-        "attempts",
-        "working",
-        "prop"
-      ],
-      "sources": [
-        {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+          "url": "https://t3n.de/news/finanzfallen-alltag-harmlose-gewohnheiten-kosten-1740900/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     }
   ],
   "podcastEpisode": {
-    "title": "Droht Kuba der nächste Angriff? / Kuba: Ein Freibrief für Moskau und Peking?",
-    "dateLabel": "Folge vom 29.12. · 9 Min.",
-    "url": "https://handelsblatt-morningbriefing.podigee.io/2274-droht-kuba-der-nachste-angriff-kuba-ein-freibrief-fur-moskau-und-peking",
+    "title": "Reformstau mit Ansage / Wie Chefs Zeit gewinnen",
+    "dateLabel": "Folge vom 30.12. · 8 Min.",
+    "url": "https://handelsblatt-morningbriefing.podigee.io/2275-reformstau-mit-ansage-wie-chefs-zeit-gewinnen",
     "takeaways": [
-      "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen.",
-      "Schon jetzt zeigen sich die geopolitischen Folgen.",
+      "Von der Renten- bis zur Steuerreform: Viele alte, neue Probleme warten auf den Kanzler im neuen Jahr.",
+      "Die Lösungen werden deutlich komplizierter.",
       "Das exklusive Abo-Angebot für alle Hörerinnen und Hörer des Handelsblatt Morning Briefings: https://www.handelsblatt.com/winter26 Weitere Informationen zu Werbeeinblendungen"
     ]
   }
