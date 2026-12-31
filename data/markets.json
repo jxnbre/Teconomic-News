@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T01:58:52.022436+01:00",
-  "updatedAtLabel": "31.12.2026, 01:58 Uhr",
+  "updatedAt": "2026-12-31T08:52:01.935086+01:00",
+  "updatedAtLabel": "31.12.2026, 08:52 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -18,51 +18,21 @@
   },
   "quotes": {
     "btc": {
-      "price": "48.082 €",
+      "price": "48.367 €",
       "change": {
-        "week": 4.39,
-        "month": 10.33,
-        "year": -35.58
+        "week": 5.01,
+        "month": 10.98,
+        "year": -35.2
       },
       "asOf": "2026-12-31",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.541,04 €",
+      "price": "1.555,19 €",
       "change": {
-        "week": 4.53,
-        "month": 14.48,
-        "year": -39.12
-      },
-      "asOf": "2026-12-31",
-      "src": "CoinGecko"
-    },
-    "sol": {
-      "price": "57,93 €",
-      "change": {
-        "week": 3.49,
-        "month": 7.58,
-        "year": -45.42
-      },
-      "asOf": "2026-12-31",
-      "src": "CoinGecko"
-    },
-    "xrp": {
-      "price": "0,7233 €",
-      "change": {
-        "week": -3.73,
-        "month": -0.29,
-        "year": -53.89
-      },
-      "asOf": "2026-12-31",
-      "src": "CoinGecko"
-    },
-    "bnb": {
-      "price": "443,25 €",
-      "change": {
-        "week": 1.69,
-        "month": 8.28,
-        "year": -39.72
+        "week": 5.49,
+        "month": 15.53,
+        "year": -38.57
       },
       "asOf": "2026-12-31",
       "src": "CoinGecko"
@@ -108,33 +78,33 @@
       "src": "EZB"
     },
     "dax": {
-      "price": "26.494 Pkt.",
+      "price": "26.585 Pkt.",
       "change": {
-        "week": 4.04,
-        "month": 5.07,
-        "year": 8.18
+        "week": 3.09,
+        "month": 4.5,
+        "year": 8.55
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "src": "Yahoo"
     },
     "mdax": {
-      "price": "31.508 Pkt.",
+      "price": "31.511 Pkt.",
       "change": {
-        "week": 4.27,
-        "month": 7.67,
-        "year": 2.91
+        "week": 2.97,
+        "month": 6.08,
+        "year": 2.92
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "src": "Yahoo"
     },
     "sdax": {
-      "price": "18.166 Pkt.",
+      "price": "18.130 Pkt.",
       "change": {
-        "week": 2.47,
-        "month": 5.37,
-        "year": 5.77
+        "week": 1.84,
+        "month": 4.07,
+        "year": 5.56
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "src": "Yahoo"
     },
     "dow": {
@@ -168,33 +138,33 @@
       "src": "Yahoo"
     },
     "stoxx": {
-      "price": "6.297 Pkt.",
+      "price": "6.311 Pkt.",
       "change": {
-        "week": 2.88,
-        "month": 4.69,
-        "year": 8.64
+        "week": 2.45,
+        "month": 3.65,
+        "year": 8.89
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "src": "Yahoo"
     },
     "ftse": {
-      "price": "10.946 Pkt.",
+      "price": "10.949 Pkt.",
       "change": {
-        "week": 2.44,
-        "month": 3.17,
-        "year": 10.11
+        "week": 1.81,
+        "month": 2.33,
+        "year": 10.14
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "src": "Yahoo"
     },
     "nikkei": {
-      "price": "60.756 Pkt.",
+      "price": "61.060 Pkt.",
       "change": {
-        "week": -0.42,
-        "month": 1.14,
-        "year": 20.69
+        "week": 1.44,
+        "month": 1.17,
+        "year": 21.3
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "src": "Yahoo"
     },
     "adidas": {
@@ -868,13 +838,43 @@
       "src": "Yahoo"
     },
     "novartis": {
-      "price": "130,72 CHF",
+      "price": "130,92 CHF",
       "change": {
-        "week": 0.52,
-        "month": 1.93,
-        "year": 19.27
+        "week": 2.96,
+        "month": 1.88,
+        "year": 19.45
       },
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
+      "src": "Yahoo"
+    },
+    "sol": {
+      "price": "57,85 €",
+      "change": {
+        "week": 3.33,
+        "month": 7.56,
+        "year": -45.48
+      },
+      "asOf": "2026-12-31",
+      "src": "Yahoo"
+    },
+    "xrp": {
+      "price": "0,7254 €",
+      "change": {
+        "week": -3.41,
+        "month": 0.02,
+        "year": -53.75
+      },
+      "asOf": "2026-12-31",
+      "src": "Yahoo"
+    },
+    "bnb": {
+      "price": "450,37 €",
+      "change": {
+        "week": 3.32,
+        "month": 10.1,
+        "year": -38.79
+      },
+      "asOf": "2026-12-31",
       "src": "Yahoo"
     },
     "covestro": {
