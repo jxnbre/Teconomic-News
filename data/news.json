@@ -1,322 +1,326 @@
 {
-  "date": "2026-12-31",
-  "updatedAt": "2026-12-31T08:52:23.313513+01:00",
-  "updatedAtLabel": "31.12.2026, 08:52 Uhr",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T13:31:52.523453+01:00",
+  "updatedAtLabel": "01.01.2027, 13:31 Uhr",
   "ai": false,
   "topStories": [
     {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "headline": "Trump signs ban on prediction market gambling involving war and death",
-      "takeaway": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets …",
-      "topic": "Trump",
-      "tags": [
-        "Trump",
-        "prediction",
-        "involving",
-        "gambling"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
-        },
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "bbc",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "takeaway": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "topic": "Meta",
-      "tags": [
-        "Meta",
-        "apologises",
-        "calling",
-        "humans"
-      ],
-      "sources": [
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
-        }
-      ]
-    },
-    {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
-      "headline": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
-      "takeaway": "»Es muss eine Art Pathologie vorliegen«: Was Luca de Meo über die elitären Vorzeigekunden von Gucci sagt, ist nicht schmeichelhaft. Und offenbar geschäftsschädigend.",
-      "topic": "Gucci-Konzernchef",
+      "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
+      "headline": "Spritpreise: Ende des Tankrabatts lässt Preise über Nacht steigen",
+      "takeaway": "Die Preise für Benzin und Diesel sind laut ADAC mit dem Jahreswechsel um etwa 17 Cent pro Liter gestiegen. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen »Abzocke« vor.",
+      "topic": "Spritpreise",
       "tags": [
-        "Gucci-Konzernchef",
-        "Kunden",
-        "Luca",
-        "Meo"
+        "Spritpreise",
+        "Tankrabatts",
+        "Preise",
+        "Nacht"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss"
+        },
+        {
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+      "headline": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+      "takeaway": "25 Prozent Zoll gelten auf Autos und Teilen, die aus Kanada in die USA kommen. Trump kündigt an, diesen Satz verdoppeln zu wollen. Jetzt macht er Ernst, aber nicht ganz so wie geplant.",
+      "topic": "Zugesicherte",
+      "tags": [
+        "Zugesicherte",
+        "US-Präsident",
+        "Zerstörung",
+        "Autozölle"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/trump-erhoeht-zoll-auf-pkw-und-autoteile-aus-kanada-a-e67f25bf-2f8d-4a3f-85bc-dd51d5febdc1#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "ntv",
+      "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
+      "headline": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
+      "takeaway": "Die USA verbieten den Import chinesischer Autos. Die Volksrepublik will das nicht hinnehmen. Der Streit dürfte auch den Druck auf die europäischen Automärkte erhöhen.",
+      "topic": "US-Autoverbot",
+      "tags": [
+        "US-Autoverbot",
+        "China-Autos",
+        "Reaktion",
+        "China"
+      ],
+      "sources": [
+        {
+          "src": "ntv",
+          "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html"
+        },
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/handelsstreit-china-kuendigt-vergeltung-gegen-us-autoverbot-an-a-5f887917-df07-4b3b-9448-389f7e62b0c1#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "zeit",
+      "url": "https://www.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe",
+      "headline": "Rückruf in China: BMW und Mercedes rufen in China mehr als 700.000 Autos zurück",
+      "takeaway": "Wegen möglicher Sicherheitsmängel rufen BMW und Mercedes in China rund 770.000 Fahrzeuge zurück. Mercedes weitet dabei einen bereits im März angekündigten Rückruf aus.",
+      "topic": "Mercedes",
+      "tags": [
+        "Mercedes",
+        "Rückruf",
+        "China",
+        "Autos"
+      ],
+      "sources": [
+        {
+          "src": "zeit",
+          "url": "https://www.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe"
         },
         {
           "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/dienstleister/kering-aktie-unter-druck-eklat-um-gucci-kunden-belastet-kurs/100281159.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "t3n",
-      "url": "https://t3n.de/news/lunarlink-spacex-mond-internet-1780252/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Lunarlink: SpaceX plant Satelliteninternet für den Mond",
-      "takeaway": "SpaceX plant mit Lunarlink offenbar ein Starlink-ähnliches Satelliteninternet für den Mond. Das geht aus einem Antrag an die US-Telekommunikationsaufsicht FCC hervor. Informationen zum Starttermin …",
-      "topic": "Satelliteninternet",
-      "tags": [
-        "Satelliteninternet",
-        "Lunarlink",
-        "SpaceX",
-        "Mond"
-      ],
-      "sources": [
-        {
-          "src": "t3n",
-          "url": "https://t3n.de/news/lunarlink-spacex-mond-internet-1780252/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        },
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss",
-      "headline": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
-      "takeaway": "Die Vereinigten Staaten wollen Fahrzeuge aus China aus dem US-Markt verbannen. US-Präsident Trump hat ein entsprechendes Gesetz nun abgesegnet. Peking reagiert empört und zitiert amerikanische …",
-      "topic": "US-Markt",
-      "tags": [
-        "US-Markt",
-        "Donald",
-        "Gesetz",
-        "Verbot"
-      ],
-      "sources": [
-        {
-          "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/it-internet/jahresend-rally-bitcoin-ueber-50000-dollar-hoffnung-auf-quantenschutz/100281233.html",
-      "headline": "Jahresend-Rally: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
-      "takeaway": "Nach Warnungen vor Quantencomputern war der Bitcoin Anfang Dezember deutlich gefallen. Nun steigt der Kurs wieder – welche Rolle spielt der geplante Schutz des Netzwerks?",
-      "topic": "Jahresend-Rally",
-      "tags": [
-        "Jahresend-Rally",
-        "Quantenschutz",
-        "Hoffnung",
-        "Bitcoin"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/it-internet/jahresend-rally-bitcoin-ueber-50000-dollar-hoffnung-auf-quantenschutz/100281233.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "handelsblatt",
-      "url": "https://www.handelsblatt.com/technik/forschung-innovation/bier-wein-und-co-kann-der-dry-january-weg-wie-sich-alkoholkonsum-wandelt/100281210.html",
-      "headline": "Bier, Wein und Co.: Kann der „Dry January“ weg? Wie sich Alkoholkonsum wandelt",
-      "takeaway": "Bierabsatz sinkt, alkoholfreie Alternativen werden beliebter – und immer mehr Menschen verzichten ganz auf Alkohol. Doch die Entwicklung geht in zwei Richtungen.",
-      "topic": "Alkoholkonsum",
-      "tags": [
-        "Alkoholkonsum",
-        "January",
-        "Bier",
-        "Wein"
-      ],
-      "sources": [
-        {
-          "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/forschung-innovation/bier-wein-und-co-kann-der-dry-january-weg-wie-sich-alkoholkonsum-wandelt/100281210.html"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "netzpolitik",
-      "url": "https://netzpolitik.org/2026/spendenaktion-ihr-seid-die-beste-community-der-welt/",
-      "headline": "Spendenaktion: Ihr seid die beste Community der Welt!",
-      "takeaway": "– : Andreas Rasmussen - Unsplash Wir haben unser Spendenziel erreicht! Für uns ist das eine riesengroße Erleichterung und Ansporn zugleich. Wir danken euch von Herzen für eure Unterstützung, euren …",
-      "topic": "Spendenaktion",
-      "tags": [
-        "Spendenaktion",
-        "Community",
-        "Welt",
-        "beste"
-      ],
-      "sources": [
-        {
-          "src": "netzpolitik",
-          "url": "https://netzpolitik.org/2026/spendenaktion-ihr-seid-die-beste-community-der-welt/"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/erfolg/trends/watchlist-2027-die-vielleicht-wichtigsten-menschen-fuer-das-jahr-2027/100278669.html",
-      "headline": "Watchlist 2027: Diese Köpfe sollten sie dieses Jahr im Blick behalten",
-      "takeaway": "Vom OpenAI-Börsengang über Biontech-Gründer bis zum neuen Generalinspekteur: Welche Persönlichkeiten 2027 die Weichen in Wirtschaft und Politik stellen.",
-      "topic": "Watchlist",
-      "tags": [
-        "Watchlist",
-        "Köpfe",
-        "Blick",
-        "behalten"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/erfolg/trends/watchlist-2027-die-vielleicht-wichtigsten-menschen-fuer-das-jahr-2027/100278669.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "wiwo",
-      "url": "https://www.wiwo.de/erfolg/beruf/winzer-in-der-krise-wie-eine-seelsorgerin-betroffenen-hilft/100278874.html",
-      "headline": "Winzer in Not: „Sie schämen sich, das Lebenswerk des Vaters, des Großvaters, abwickeln zu müssen“",
-      "takeaway": "In Rheinhessen gibt es eine Seelsorgerin speziell für Winzer. Welche Sorgen plagen gerade diese Berufsgruppe? Was hilft ihr – und vielleicht auch anderen?",
-      "topic": "Lebenswerk",
-      "tags": [
-        "Lebenswerk",
-        "Großvaters",
-        "Winzer",
-        "Vaters"
-      ],
-      "sources": [
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/erfolg/beruf/winzer-in-der-krise-wie-eine-seelsorgerin-betroffenen-hilft/100278874.html"
+          "url": "https://www.wiwo.de/unternehmen/auto/moegliche-brandgefahr-bmw-und-mercedes-rufen-in-china-rund-772.000-autos-zurueck/100281365.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "takeaway": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-      "topic": "Booming",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "headline": "Trump hikes Canada auto tariffs to 35%",
+      "takeaway": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "topic": "Canada",
       "tags": [
-        "Booming",
-        "GLP-1s",
-        "testing",
-        "cheaper"
+        "Canada",
+        "Trump",
+        "tariffs",
+        "hikes"
       ],
       "sources": [
         {
           "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        },
+        {
+          "src": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/industrie/china-immobilienkonzern-country-garden-stoppt-zahlungen-im-ausland-a-e51e4796-790a-424d-b838-0512f0a39ec4#ref=rss",
+      "headline": "China: Immobilienkonzern Country Garden stoppt Zahlungen im Ausland",
+      "takeaway": "Die Krise am chinesischen Immobilienmarkt bleibt virulent. An Silvester erklärte ein Gericht die wichtigste Immobilientochter des einstigen Branchenriesen Evergrande formell für bankrott. Ex …",
+      "topic": "Immobilienkonzern",
+      "tags": [
+        "Immobilienkonzern",
+        "Zahlungen",
+        "Country",
+        "Ausland"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/industrie/china-immobilienkonzern-country-garden-stoppt-zahlungen-im-ausland-a-e51e4796-790a-424d-b838-0512f0a39ec4#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+      "headline": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+      "takeaway": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
+      "topic": "Tankrabatts",
+      "tags": [
+        "Tankrabatts",
+        "Auslaufen",
+        "Preise",
+        "Benzin"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "takeaway": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "topic": "Physical",
+      "tags": [
+        "Physical",
+        "possible",
+        "slowdown",
+        "warning"
+      ],
+      "sources": [
+        {
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "headline": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "takeaway": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "topic": "Endless",
+      "tags": [
+        "Endless",
+        "Review",
+        "Hyte",
+        "Case"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/review/hyte-y50/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
+      "headline": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
+      "takeaway": "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. ( Jugendschutz , Zensur )",
+      "topic": "Ausgerechnet",
+      "tags": [
+        "Ausgerechnet",
+        "Menschen",
+        "Pornos",
+        "Netz"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "managermagazin",
+      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/byd-absatz-stagniert-expansion-nach-europa-a-42609e12-ae25-4706-b1cb-e26d2417d9cf#ref=rss",
+      "headline": "BYD: Absatz stagniert – Exporte stabilisieren Geschäft",
+      "takeaway": "Der chinesische Autobauer BYD hat nur aufgrund massiv wachsender Exporte seinen Absatz im abgelaufenen Jahr stabil halten können. Nun will er nach Europa expandieren.",
+      "topic": "Geschäft",
+      "tags": [
+        "Geschäft",
+        "Exporte",
+        "Absatz",
+        "BYD"
+      ],
+      "sources": [
+        {
+          "src": "managermagazin",
+          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/byd-absatz-stagniert-expansion-nach-europa-a-42609e12-ae25-4706-b1cb-e26d2417d9cf#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "headline": "Best Humidifier for Home, Travel & More (2026)",
+      "takeaway": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "topic": "Humidifier",
+      "tags": [
+        "Humidifier",
+        "Travel",
+        "Best",
+        "Home"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/best-humidifiers/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "golem",
+      "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
+      "headline": "NSA: US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen",
+      "takeaway": "Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. ( NSA , Datenschutz )",
+      "topic": "Kryptografieverfahren",
+      "tags": [
+        "Kryptografieverfahren",
+        "US-Behörden",
+        "NSA",
+        "verbreitete"
+      ],
+      "sources": [
+        {
+          "src": "golem",
+          "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "headline": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "takeaway": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper …",
+      "topic": "Secondhand",
+      "tags": [
+        "Secondhand",
+        "marketplaces",
+        "electronics",
+        "boomed"
+      ],
+      "sources": [
+        {
+          "src": "guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/survival-llm-katastrophen-ki-1773996/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat",
-      "takeaway": "Survival LLM ist ein lokales KI-Modell, das euch im Katastrophenfall mit möglicherweise überlebenswichtigen Informationen versorgt. Warum das in der Praxis weni weiterlesen auf t3n.de",
-      "topic": "Überlebenstipps",
+      "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Neue Hinweise deuten darauf hin, dass KI-Modelle zu echter Theoriebildung fähig sind",
+      "takeaway": "Noch vor wenigen Monaten bezweifelten viele, dass KI neue Ideen hervorbringen kann. Inzwischen haben selbst Skeptiker:innen ihre Meinung geändert. Ein Grund dafür ist die sogenannte Tensorgeometrie. …",
+      "topic": "Theoriebildung",
       "tags": [
-        "Überlebenstipps",
-        "Katastrophen-KI",
-        "Schwächen",
-        "Fast"
+        "Theoriebildung",
+        "KI-Modelle",
+        "Hinweise",
+        "deuten"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/survival-llm-katastrophen-ki-1773996/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-      "headline": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-      "takeaway": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about …",
-      "topic": "Garfield",
-      "tags": [
-        "Garfield",
-        "Andrew",
-        "Our",
-        "intimacy"
-      ],
-      "sources": [
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "theverge",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "headline": "The EPA won’t pull the plug on its online archive just yet",
-      "takeaway": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of …",
-      "topic": "EPA",
-      "tags": [
-        "EPA",
-        "archive",
-        "online",
-        "pull"
-      ],
-      "sources": [
-        {
-          "src": "theverge",
-          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
-      "headline": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
-      "takeaway": "Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email …",
-      "topic": "Monkey",
-      "tags": [
-        "Monkey",
-        "internet",
-        "minutes",
-        "become"
-      ],
-      "sources": [
-        {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal"
+          "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
         }
       ]
     }
