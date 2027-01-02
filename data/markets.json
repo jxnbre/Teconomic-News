@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T09:59:22.979265+01:00",
-  "updatedAtLabel": "02.01.2027, 09:59 Uhr",
+  "updatedAt": "2027-01-02T17:07:37.695237+01:00",
+  "updatedAtLabel": "02.01.2027, 17:07 Uhr",
   "source": "CoinGecko, EZB, Yahoo",
   "status": {
     "total": 87,
@@ -18,51 +18,51 @@
   },
   "quotes": {
     "btc": {
-      "price": "44.436 €",
+      "price": "44.332 €",
       "change": {
-        "week": -3.19,
-        "month": 0.62,
-        "year": -42.09
+        "week": -3.42,
+        "month": 0.39,
+        "year": -42.23
       },
       "asOf": "2027-01-02",
       "src": "CoinGecko"
     },
     "eth": {
-      "price": "1.441,74 €",
+      "price": "1.432,28 €",
       "change": {
-        "week": -2.21,
-        "month": 6.62,
-        "year": -45.94
+        "week": -2.85,
+        "month": 5.92,
+        "year": -46.29
       },
       "asOf": "2027-01-02",
       "src": "CoinGecko"
     },
     "sol": {
-      "price": "54,46 €",
+      "price": "54,14 €",
       "change": {
-        "week": -3.19,
-        "month": 2.85,
-        "year": -51.73
+        "week": -3.77,
+        "month": 2.24,
+        "year": -52.02
       },
       "asOf": "2027-01-02",
       "src": "CoinGecko"
     },
     "xrp": {
-      "price": "0,6790 €",
+      "price": "0,6792 €",
       "change": {
-        "week": -6.19,
-        "month": -5.83,
-        "year": -60.37
+        "week": -6.16,
+        "month": -5.8,
+        "year": -60.35
       },
       "asOf": "2027-01-02",
       "src": "CoinGecko"
     },
     "bnb": {
-      "price": "422,58 €",
+      "price": "421,98 €",
       "change": {
-        "week": -2.48,
-        "month": 1.32,
-        "year": -43.78
+        "week": -2.62,
+        "month": 1.17,
+        "year": -43.86
       },
       "asOf": "2027-01-02",
       "src": "CoinGecko"
