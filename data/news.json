@@ -1,146 +1,54 @@
 {
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T13:31:52.523453+01:00",
-  "updatedAtLabel": "01.01.2027, 13:31 Uhr",
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T09:59:45.579813+01:00",
+  "updatedAtLabel": "02.01.2027, 09:59 Uhr",
   "ai": false,
   "topStories": [
     {
       "cat": "wirtschaft",
       "src": "spiegel",
-      "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
-      "headline": "Spritpreise: Ende des Tankrabatts lässt Preise über Nacht steigen",
-      "takeaway": "Die Preise für Benzin und Diesel sind laut ADAC mit dem Jahreswechsel um etwa 17 Cent pro Liter gestiegen. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen »Abzocke« vor.",
-      "topic": "Spritpreise",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/gleichstellung-frauenanteil-in-dax-vorstaenden-erreicht-rekordhoch-a-417468b9-2804-461c-b506-34bfb8a4f301#ref=rss",
+      "headline": "Gleichstellung: Frauenanteil in Dax-Vorständen erreicht Rekordhoch",
+      "takeaway": "In den Vorständen der Dax-Konzerne gibt es so viele Frauen wie nie – Männer bleiben jedoch in der Überzahl. In der zweiten Börsenliga sinkt der Frauenanteil in der Chefetage sogar.",
+      "topic": "Gleichstellung",
       "tags": [
-        "Spritpreise",
-        "Tankrabatts",
-        "Preise",
-        "Nacht"
+        "Gleichstellung",
+        "Dax-Vorständen",
+        "Frauenanteil",
+        "Rekordhoch"
       ],
       "sources": [
         {
           "src": "spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss"
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/gleichstellung-frauenanteil-in-dax-vorstaenden-erreicht-rekordhoch-a-417468b9-2804-461c-b506-34bfb8a4f301#ref=rss"
         },
         {
           "src": "handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html"
+          "url": "https://www.handelsblatt.com/politik/deutschland/spitzenpositionen-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch/100281461.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
-      "headline": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
-      "takeaway": "25 Prozent Zoll gelten auf Autos und Teilen, die aus Kanada in die USA kommen. Trump kündigt an, diesen Satz verdoppeln zu wollen. Jetzt macht er Ernst, aber nicht ganz so wie geplant.",
-      "topic": "Zugesicherte",
-      "tags": [
-        "Zugesicherte",
-        "US-Präsident",
-        "Zerstörung",
-        "Autozölle"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/trump-erhoeht-zoll-auf-pkw-und-autoteile-aus-kanada-a-e67f25bf-2f8d-4a3f-85bc-dd51d5febdc1#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "ntv",
-      "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
-      "headline": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
-      "takeaway": "Die USA verbieten den Import chinesischer Autos. Die Volksrepublik will das nicht hinnehmen. Der Streit dürfte auch den Druck auf die europäischen Automärkte erhöhen.",
-      "topic": "US-Autoverbot",
-      "tags": [
-        "US-Autoverbot",
-        "China-Autos",
-        "Reaktion",
-        "China"
-      ],
-      "sources": [
-        {
-          "src": "ntv",
-          "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html"
-        },
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/politik/weltwirtschaft/handelsstreit-china-kuendigt-vergeltung-gegen-us-autoverbot-an-a-5f887917-df07-4b3b-9448-389f7e62b0c1#ref=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "zeit",
-      "url": "https://www.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe",
-      "headline": "Rückruf in China: BMW und Mercedes rufen in China mehr als 700.000 Autos zurück",
-      "takeaway": "Wegen möglicher Sicherheitsmängel rufen BMW und Mercedes in China rund 770.000 Fahrzeuge zurück. Mercedes weitet dabei einen bereits im März angekündigten Rückruf aus.",
+      "src": "spiegel",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss",
+      "headline": "BMW und Mercedes: Rückruf von fast 800.000 Autos in China",
+      "takeaway": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die …",
       "topic": "Mercedes",
       "tags": [
         "Mercedes",
         "Rückruf",
-        "China",
-        "Autos"
+        "Autos",
+        "China"
       ],
       "sources": [
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss"
+        },
         {
           "src": "zeit",
           "url": "https://www.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe"
-        },
-        {
-          "src": "wiwo",
-          "url": "https://www.wiwo.de/unternehmen/auto/moegliche-brandgefahr-bmw-und-mercedes-rufen-in-china-rund-772.000-autos-zurueck/100281365.html"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "cnbc",
-      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "headline": "Trump hikes Canada auto tariffs to 35%",
-      "takeaway": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "topic": "Canada",
-      "tags": [
-        "Canada",
-        "Trump",
-        "tariffs",
-        "hikes"
-      ],
-      "sources": [
-        {
-          "src": "cnbc",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        },
-        {
-          "src": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cat": "wirtschaft",
-      "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/industrie/china-immobilienkonzern-country-garden-stoppt-zahlungen-im-ausland-a-e51e4796-790a-424d-b838-0512f0a39ec4#ref=rss",
-      "headline": "China: Immobilienkonzern Country Garden stoppt Zahlungen im Ausland",
-      "takeaway": "Die Krise am chinesischen Immobilienmarkt bleibt virulent. An Silvester erklärte ein Gericht die wichtigste Immobilientochter des einstigen Branchenriesen Evergrande formell für bankrott. Ex …",
-      "topic": "Immobilienkonzern",
-      "tags": [
-        "Immobilienkonzern",
-        "Zahlungen",
-        "Country",
-        "Ausland"
-      ],
-      "sources": [
-        {
-          "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/industrie/china-immobilienkonzern-country-garden-stoppt-zahlungen-im-ausland-a-e51e4796-790a-424d-b838-0512f0a39ec4#ref=rss"
         }
       ]
     },
@@ -161,166 +69,249 @@
         {
           "src": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+        },
+        {
+          "src": "spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "arstechnica",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "takeaway": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "topic": "Physical",
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-welche-entwicklungen-praegen-das-jahr-2027/100281328.html",
+      "headline": "Meckel & Matthes: Welche Entwicklungen prägen 2027? Ein Blick nach Paris, New York und Peking",
+      "takeaway": "Gemeinsam mit drei Handelsblatt-Korrespondenten diskutieren Meckel und Matthes, welche politischen, wirtschaftlichen und technologischen Entwicklungen 2027 bestimmen werden.",
+      "topic": "Entwicklungen",
       "tags": [
-        "Physical",
-        "possible",
-        "slowdown",
-        "warning"
+        "Entwicklungen",
+        "Matthes",
+        "Meckel",
+        "Welche"
       ],
       "sources": [
         {
-          "src": "arstechnica",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-welche-entwicklungen-praegen-das-jahr-2027/100281328.html"
         }
       ]
     },
     {
-      "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/review/hyte-y50/",
-      "headline": "Hyte Y50 Review: A PC Case With Endless Aura",
-      "takeaway": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
-      "topic": "Endless",
+      "cat": "wirtschaft",
+      "src": "handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/digitaler-staat-personalausweis-auf-dem-handy-was-die-d-you-app-kann/100281474.html",
+      "headline": "Digitaler Staat: Personalausweis auf dem Handy – welche Funktionen die „d-you“-App bieten soll",
+      "takeaway": "Pakete abholen, ein Konto eröffnen oder Verträge schließen: Die „d-you“-App mit dem Personalausweis auf dem Smartphone verspricht neue Möglichkeiten. Anfangs sind diese aber noch begrenzt.",
+      "topic": "Personalausweis",
       "tags": [
-        "Endless",
-        "Review",
-        "Hyte",
-        "Case"
+        "Personalausweis",
+        "Funktionen",
+        "Digitaler",
+        "Staat"
       ],
       "sources": [
         {
-          "src": "wired",
-          "url": "https://www.wired.com/review/hyte-y50/"
-        }
-      ]
-    },
-    {
-      "cat": "technologie",
-      "src": "golem",
-      "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
-      "headline": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
-      "takeaway": "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. ( Jugendschutz , Zensur )",
-      "topic": "Ausgerechnet",
-      "tags": [
-        "Ausgerechnet",
-        "Menschen",
-        "Pornos",
-        "Netz"
-      ],
-      "sources": [
-        {
-          "src": "golem",
-          "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html"
+          "src": "handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/digitaler-staat-personalausweis-auf-dem-handy-was-die-d-you-app-kann/100281474.html"
         }
       ]
     },
     {
       "cat": "wirtschaft",
       "src": "managermagazin",
-      "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/byd-absatz-stagniert-expansion-nach-europa-a-42609e12-ae25-4706-b1cb-e26d2417d9cf#ref=rss",
-      "headline": "BYD: Absatz stagniert – Exporte stabilisieren Geschäft",
-      "takeaway": "Der chinesische Autobauer BYD hat nur aufgrund massiv wachsender Exporte seinen Absatz im abgelaufenen Jahr stabil halten können. Nun will er nach Europa expandieren.",
-      "topic": "Geschäft",
+      "url": "https://www.manager-magazin.de/unternehmen/industrie/heraeus-skandal-wie-die-unternehmerfamilie-ihr-image-beschaedigte-a-334cc119-bed2-4a07-802e-75bffe285d13#ref=rss",
+      "headline": "Heraeus-Skandal: Wie die Unternehmerfamilie ihr Image beschädigte",
+      "takeaway": "In der Edelmetallhütte verschwand über Jahre Platin im Wert von Millionen Euro – an der Aufklärung zeigte der Familienkonzern lange wenig Interesse.",
+      "topic": "Unternehmerfamilie",
       "tags": [
-        "Geschäft",
-        "Exporte",
-        "Absatz",
-        "BYD"
+        "Unternehmerfamilie",
+        "Heraeus-Skandal",
+        "Image",
+        "beschädigte"
       ],
       "sources": [
         {
           "src": "managermagazin",
-          "url": "https://www.manager-magazin.de/unternehmen/mobilitaet/byd-absatz-stagniert-expansion-nach-europa-a-42609e12-ae25-4706-b1cb-e26d2417d9cf#ref=rss"
+          "url": "https://www.manager-magazin.de/unternehmen/industrie/heraeus-skandal-wie-die-unternehmerfamilie-ihr-image-beschaedigte-a-334cc119-bed2-4a07-802e-75bffe285d13#ref=rss"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "cnbc",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "takeaway": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "topic": "Tehran",
+      "tags": [
+        "Tehran",
+        "Trump",
+        "Iran",
+        "airstrikes"
+      ],
+      "sources": [
+        {
+          "src": "cnbc",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        }
+      ]
+    },
+    {
+      "cat": "wirtschaft",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+      "headline": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+      "takeaway": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und …",
+      "topic": "Innovationsbremse",
+      "tags": [
+        "Innovationsbremse",
+        "Robotersteuer",
+        "Sinnvoller",
+        "Ausgleich"
+      ],
+      "sources": [
+        {
+          "src": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "wired",
-      "url": "https://www.wired.com/story/best-humidifiers/",
-      "headline": "Best Humidifier for Home, Travel & More (2026)",
-      "takeaway": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
-      "topic": "Humidifier",
+      "src": "netzpolitik",
+      "url": "https://netzpolitik.org/2027/kw-1-die-woche-in-der-wir-motiviert-ins-neue-jahr-gehen/",
+      "headline": "KW 1: Die Woche, in der wir motiviert ins neue Jahr gehen",
+      "takeaway": "– : Fraktal, generiert mit MandelBrowser von Tomasz Śmigielski Die 53. Kalenderwoche geht zu Ende. Wir haben 14 neue Texte mit insgesamt 103.697 Zeichen veröffentlicht. Willkommen zum netzpolitischen …",
+      "topic": "Woche",
       "tags": [
-        "Humidifier",
-        "Travel",
-        "Best",
-        "Home"
+        "Woche",
+        "motiviert",
+        "gehen"
       ],
       "sources": [
         {
-          "src": "wired",
-          "url": "https://www.wired.com/story/best-humidifiers/"
+          "src": "netzpolitik",
+          "url": "https://netzpolitik.org/2027/kw-1-die-woche-in-der-wir-motiviert-ins-neue-jahr-gehen/"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "golem",
-      "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
-      "headline": "NSA: US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen",
-      "takeaway": "Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. ( NSA , Datenschutz )",
-      "topic": "Kryptografieverfahren",
+      "url": "https://www.golem.de/news/vorschau-spielejahr-mit-gta-6-geht-es-2027-so-richtig-los-2701-216774.html",
+      "headline": "Vorschau Spielejahr: Mit GTA 6 geht es 2027 so richtig los",
+      "takeaway": "Mit Metro 2039, Fable und Tomb Raider startet das Jahr 2027. Hinzu kommen GTA Online, neue Konsolen und die Rückkehr eines alten Hexers. Von Peter Steinlechner ( GTA 6 , Tomb Raider )",
+      "topic": "Spielejahr",
       "tags": [
-        "Kryptografieverfahren",
-        "US-Behörden",
-        "NSA",
-        "verbreitete"
+        "Spielejahr",
+        "Vorschau",
+        "GTA",
+        "richtig"
       ],
       "sources": [
         {
           "src": "golem",
-          "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html"
+          "url": "https://www.golem.de/news/vorschau-spielejahr-mit-gta-6-geht-es-2027-so-richtig-los-2701-216774.html"
         }
       ]
     },
     {
       "cat": "technologie",
-      "src": "guardian",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-      "headline": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-      "takeaway": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper …",
-      "topic": "Secondhand",
+      "src": "wired",
+      "url": "https://www.wired.com/story/nike-promo-code/",
+      "headline": "Nike Promo Codes and Discounts: 30% for January 2027",
+      "takeaway": "Check out our deals for Nike this January 2027, including 15% off select purchases.",
+      "topic": "Discounts",
       "tags": [
-        "Secondhand",
-        "marketplaces",
-        "electronics",
-        "boomed"
+        "Discounts",
+        "January",
+        "Promo",
+        "Codes"
       ],
       "sources": [
         {
-          "src": "guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics"
+          "src": "wired",
+          "url": "https://www.wired.com/story/nike-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "wired",
+      "url": "https://www.wired.com/story/udemy-promo-code/",
+      "headline": "Udemy Coupon Codes: 20% Off January 2027",
+      "takeaway": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
+      "topic": "January",
+      "tags": [
+        "January",
+        "Coupon",
+        "Udemy",
+        "Codes"
+      ],
+      "sources": [
+        {
+          "src": "wired",
+          "url": "https://www.wired.com/story/udemy-promo-code/"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "theverge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "takeaway": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a …",
+      "topic": "Plaud",
+      "tags": [
+        "Plaud",
+        "conversations",
+        "recordings",
+        "accessed"
+      ],
+      "sources": [
+        {
+          "src": "theverge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
         }
       ]
     },
     {
       "cat": "technologie",
       "src": "t3n",
-      "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "headline": "Neue Hinweise deuten darauf hin, dass KI-Modelle zu echter Theoriebildung fähig sind",
-      "takeaway": "Noch vor wenigen Monaten bezweifelten viele, dass KI neue Ideen hervorbringen kann. Inzwischen haben selbst Skeptiker:innen ihre Meinung geändert. Ein Grund dafür ist die sogenannte Tensorgeometrie. …",
-      "topic": "Theoriebildung",
+      "url": "https://t3n.de/news/social-media-verbot-griechenland-fuehrt-als-erstes-land-der-eu-ein-mindestalter-fuer-instagram-und-co-ein-1780319/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "headline": "Social-Media-Verbot: Griechenland führt als erstes Land der EU ein Mindestalter für Instagram und Co. ein",
+      "takeaway": "Dass soziale Medien die psychische Gesundheit negativ beeinflussen können, wurde mehrfach bestätigt. Ein EU-Mitgliedsstaat ergreift jetzt erstmals konkrete Maßnahmen, um Kinder und Jugendliche zu …",
+      "topic": "Social-Media-Verbot",
       "tags": [
-        "Theoriebildung",
-        "KI-Modelle",
-        "Hinweise",
-        "deuten"
+        "Social-Media-Verbot",
+        "Griechenland",
+        "Mindestalter",
+        "Instagram"
       ],
       "sources": [
         {
           "src": "t3n",
-          "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+          "url": "https://t3n.de/news/social-media-verbot-griechenland-fuehrt-als-erstes-land-der-eu-ein-mindestalter-fuer-instagram-und-co-ein-1780319/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+        }
+      ]
+    },
+    {
+      "cat": "technologie",
+      "src": "arstechnica",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "takeaway": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "topic": "Exotic",
+      "tags": [
+        "Exotic",
+        "vortexes",
+        "quantum",
+        "modeled"
+      ],
+      "sources": [
+        {
+          "src": "arstechnica",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
         }
       ]
     }
